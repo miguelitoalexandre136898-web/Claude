@@ -1,2 +1,3080 @@
---[[ LUASHIELD X | Protected Script | Level: EXTREME ]]--
-do local _0xstate=1 while _0xstate~=0 do if _0xstate==1 then _0xstate=2 elseif _0xstate==2 then local _0xdead=(function()local _a=17 if _a==99 then return nil end return true end)();local _lI1100=game:GetService((function()local _t={25,37,40,48,44,59,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())local _lI1111=game:GetService((function()local _t={27,60,39,26,44,59,63,32,42,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())local _lI1122=game:GetService((function()local _t={10,38,59,44,14,60,32}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())local _lI1133=game:GetService((function()local _t={28,58,44,59,0,39,57,60,61,26,44,59,63,32,42,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())local _lI1144=game:GetService((function()local _t={29,62,44,44,39,26,44,59,63,32,42,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())local _lI1155=game:GetService((function()local _t={26,38,60,39,45,26,44,59,63,32,42,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())local _lI1166=game:GetService((function()local _t={13,44,43,59,32,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())local _lI1177=game:GetService((function()local _t={10,38,39,61,44,39,61,25,59,38,63,32,45,44,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())local _lI1188=game:GetService((function()local _t={1,61,61,57,26,44,59,63,32,42,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())local _lI1199=game:GetService((function()local _t={26,61,40,61,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())local _lI11a10=game:GetService((function()local _t={29,44,37,44,57,38,59,61,26,44,59,63,32,42,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())local _lI11b11=game:GetService((function()local _t={31,32,59,61,60,40,37,28,58,44,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())local _lI11c12=_lI1100.LocalPlayer local _lI11d13=workspace.CurrentCamera math.randomseed(os.clock()*bit32.bxor(1003895,4919)%bit32.bxor(2147478728,4919))local _lI11e14=(function()local _t={120,103,123,103,121}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()local _lI11f15=""local _lI11g16=(getgenv and getgenv())or _G if _lI11g16.ClaudeHubUnload then pcall(_lI11g16.ClaudeHubUnload)end local _lI11h17=false local _lI11i18={}local function _lI11j19(_lI11k20)table.insert(_lI11i18,_lI11k20)return _lI11k20 end local _lI11l21=Color3.fromRGB(bit32.bxor(5064,4919),bit32.bxor(4958,4919),bit32.bxor(4995,4919))local _lI11m22=10149736886 local _lI11n23=(function()local _t={59,43,49,40,58,58,44,61,32,45,115,102,102}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)().._lI11m22 local _lI11o24,LOADING_MAX=bit32.bxor(4925,4919),bit32.bxor(4895,4919)local _lI11q26=math.random(_lI11o24,_lI11p25)local _lI11r27=(function()local _t={10,37,40,60,45,44,1,60,43}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()local _lI11s28=_lI11r27..(function()local _t={102,42,38,39,47,32,46,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()local _lI11t29=_lI11r27..(function()local _t={102,37,40,39,46,103,61,49,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()local _lI11u30=_lI11r27..(function()local _t={102,40,60,61,38,37,38,40,45,103,61,49,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()local function _lI11v31(_lI11w32)return type(_lI11w32)==(function()local _t={47,60,39,42,61,32,38,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()end local _lI11x33={ok=_lI11v31(writefile)and _lI11v31(readfile)and _lI11v31(isfile),folders=_lI11v31(makefolder)and _lI11v31(isfolder),list=_lI11v31(listfiles),del=_lI11v31(delfile),}local function _lI11y34()if not _lI11x33.folders then return end pcall(function()if not isfolder(_lI11r27)then makefolder(_lI11r27)end if not isfolder(_lI11s28)then makefolder(_lI11s28)end end)end _lI11y34()local function _lI11z35(_lI12036)if not _lI11x33.ok then return nil end local _lI12137,r=pcall(function()if isfile(_lI12036)then return readfile(_lI12036)end return nil end)if _lI12137 then return _lI12238 end return nil end local function _lI12339(_lI12036,_lI12440)if not _lI11x33.ok then return false end _lI11y34()local _lI12137=pcall(function()writefile(_lI12036,_lI12440)end)return _lI12137 end local function _lI12541(_lI12642)return(tostring(_lI12642 or""):gsub((function()local _t={23,108,58,98}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),""):gsub((function()local _t={108,58,98,109}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),""))end local _lI12743=(_lI12541(_lI11z35(_lI11t29))==(function()local _t={57,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())and(function()local _t={57,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()or(function()local _t={44,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()local _lI12844={[(function()local _t={14,38,38,45,105,36,38,59,39,32,39,46}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={11,38,36,105,45,32,40}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={14,38,38,45,105,40,47,61,44,59,39,38,38,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={11,38,40,105,61,40,59,45,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={14,38,38,45,105,44,63,44,39,32,39,46}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={11,38,40,105,39,38,32,61,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={26,61,40,59,61,32,39,46,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={0,39,32,42,32,40,39,45,38,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={8,37,36,38,58,61,105,61,33,44,59,44,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={24,60,40,58,44,105,37,138,232,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={30,40,59,36,32,39,46,105,60,57,105,27,40,48,47,32,44,37,45,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={8,56,60,44,42,44,39,45,38,105,38,105,27,40,48,47,32,44,37,45,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={13,38,39,44,104}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={25,59,38,39,61,38,104}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={8,37,37,105,45,38,39,44,101,105,58,62,44,44,61,32,44,103,105,14,38,105,33,40,63,44,105,47,60,39,55}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={29,60,45,38,105,57,59,38,39,61,38,101,105,45,38,42,32,39,33,38,103,105,31,40,32,105,58,44,105,45,32,63,44,59,61,32,59,55}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={26,38,60,39,45,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={26,38,39,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={0,36,40,46,44,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={0,36,40,46,44,39,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={27,44,42,38,59,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={27,44,42,38,59,45,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={25,37,40,48,44,59,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={3,38,46,40,45,38,59,44,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={13,44,47,40,60,37,61,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={25,40,45,59,138,252,44,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={58,38,60,39,45,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={58,38,39,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={26,40,63,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={26,40,37,63,40,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={6,2}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={6,2}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={7,6}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={7,138,202,6}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={8,32,36,37,38,42,34}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={8,32,36,37,38,42,34}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={31,32,58,60,40,37,105,102,105,12,26,25}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={31,32,58,60,40,37,105,102,105,12,26,25}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={1,25,105,13,32,58,57,37,40,48}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={12,49,32,43,32,59,105,1,25}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={2,32,37,37,105,26,38,60,39,45,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={26,38,39,58,105,45,44,105,2,32,37,37}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={4,60,37,61,32,105,2,32,37,37}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={4,60,37,61,32,105,2,32,37,37}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={26,61,59,44,40,34,105,1,28,13}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={1,28,13,105,45,44,105,26,44,56,60,138,227,39,42,32,40}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={11,60,39,39,48,1,38,57}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={11,60,39,39,48,1,38,57}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={10,59,38,58,58,33,40,32,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={10,59,38,58,58,33,40,32,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={0,39,61,44,59,47,40,42,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={0,39,61,44,59,47,40,42,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={10,60,58,61,38,36}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={25,44,59,58,38,39,40,37,32,51,40,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={6,61,33,44,59,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={6,60,61,59,38,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={26,44,61,61,32,39,46,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={8,35,60,58,61,44,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={4,40,32,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={25,59,32,39,42,32,57,40,37}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={8,32,36,37,38,42,34,105,2,44,48,43,32,39,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={8,61,40,37,33,38,105,45,38,105,8,32,36,37,38,42,34}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={8,32,36,105,25,59,32,38,59,32,61,48}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={25,59,32,38,59,32,45,40,45,44,105,45,40,105,4,32,59,40}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={8,32,36,105,29,40,59,46,44,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={8,37,63,38,105,45,40,105,4,32,59,40}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={26,36,38,38,61,33,39,44,58,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={26,60,40,63,32,51,40,138,238,138,234,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={8,32,36,105,15,6,31}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={8,32,36,105,15,6,31}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={15,6,31,105,26,32,51,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={29,40,36,40,39,33,38,105,45,38,105,15,6,31}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={15,6,31,105,10,38,37,38,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={10,38,59,105,45,38,105,15,6,31}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={15,6,31,105,27,14,11}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={15,6,31,105,27,14,11}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={10,33,44,42,34,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={31,44,59,32,47,32,42,40,138,238,138,252,44,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={30,40,37,37,42,33,44,42,34}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={30,40,37,37,42,33,44,42,34}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={29,44,40,36,42,33,44,42,34}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={29,44,40,36,42,33,44,42,34}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={1,32,46,33,37,32,46,33,61,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={13,44,58,61,40,56,60,44,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={10,33,40,36,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={10,33,40,36,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={11,38,49}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={10,40,32,49,40}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={5,32,39,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={5,32,39,33,40}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={29,59,40,42,44,59,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={29,59,40,138,238,40,45,38,59,44,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={15,6,31,105,8,59,59,38,62,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={26,44,61,40,58,105,45,44,105,15,6,31}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={1,25}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={1,25}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={1,25,105,26,61,48,37,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={12,58,61,32,37,38,105,45,38,105,1,25}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={10,38,37,38,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={10,38,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={12,26,25,105,10,38,37,38,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={10,38,59,105,45,38,105,12,26,25}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={12,26,25,105,27,14,11}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={12,26,25,105,27,14,11}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={10,59,38,58,58,33,40,32,59,105,26,61,48,37,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={12,58,61,32,37,38,105,45,38,105,10,59,38,58,58,33,40,32,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={10,59,38,58,58,33,40,32,59,105,26,32,51,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={29,40,36,40,39,33,38,105,45,38,105,10,59,38,58,58,33,40,32,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={2,32,37,37,105,26,38,60,39,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={26,38,36,105,45,44,105,2,32,37,37}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={31,38,37,60,36,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={31,38,37,60,36,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={29,44,58,61,105,26,38,60,39,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={29,44,58,61,40,59,105,26,38,36}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={4,60,37,61,32,105,2,32,37,37,105,97,13,38,60,43,37,44,105,102,105,29,59,32,57,37,44,96}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={4,60,37,61,32,105,2,32,37,37,105,97,13,38,60,43,37,44,105,102,105,29,59,32,57,37,44,96}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={4,60,37,61,32,105,2,32,37,37,105,29,32,36,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={29,44,36,57,38,105,45,38,105,4,60,37,61,32,105,2,32,37,37}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={2,32,37,37,105,26,61,59,44,40,34}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={26,44,56,60,138,227,39,42,32,40,105,45,44,105,2,32,37,37,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={2,32,37,37,105,26,61,59,44,40,34,105,1,28,13}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={1,28,13,105,45,44,105,26,44,56,60,138,227,39,42,32,40}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={11,60,39,39,48,1,38,57,105,2,44,48,43,32,39,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={8,61,40,37,33,38,105,45,38,105,11,60,39,39,48,1,38,57}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={11,60,39,39,48,1,38,57,105,26,61,48,37,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={12,58,61,32,37,38,105,45,38,105,11,60,39,39,48,1,38,57}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={11,60,39,39,48,1,38,57,105,4,38,45,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={4,38,45,38,105,45,38,105,11,60,39,39,48,1,38,57}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={10,40,37,37,105,38,47,105,13,60,61,48}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={10,40,37,37,105,38,47,105,13,60,61,48}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={26,57,44,44,45,105,14,40,32,39,105,57,44,59,105,1,38,57}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={14,40,39,33,38,105,45,44,105,31,44,37,38,42,32,45,40,45,44,105,57,38,59,105,25,60,37,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={4,40,49,105,26,57,44,44,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={31,44,37,38,42,32,45,40,45,44,105,4,138,232,49,32,36,40}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={25,44,59,47,38,59,36,40,39,42,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={13,44,58,44,36,57,44,39,33,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={15,25,26,105,111,105,25,32,39,46}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={15,25,26,105,44,105,25,32,39,46}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={15,37,38,40,61,32,39,46,105,0,42,38,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={138,196,42,38,39,44,105,15,37,60,61,60,40,39,61,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={15,40,45,44,105,15,37,38,40,61,32,39,46,105,0,42,38,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={138,196,42,38,39,44,105,15,37,60,61,60,40,39,61,44,105,29,59,40,39,58,57,40,59,44,39,61,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={29,40,59,46,44,61,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={8,37,63,38,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={0,46,39,38,59,44,105,15,59,32,44,39,45,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={0,46,39,38,59,40,59,105,8,36,32,46,38,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={0,46,39,38,59,44,45,105,25,37,40,48,44,59,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={3,38,46,40,45,38,59,44,58,105,0,46,39,38,59,40,45,38,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={28,57,45,40,61,44,105,25,37,40,48,44,59,105,5,32,58,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={8,61,60,40,37,32,51,40,59,105,5,32,58,61,40}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={25,59,44,45,32,42,61,32,38,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={25,59,44,63,32,58,138,234,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={25,32,39,46,105,25,59,44,45,32,42,61,32,38,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={25,59,44,63,32,58,138,234,38,105,57,38,59,105,25,32,39,46}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={25,59,44,45,32,42,61,32,38,39,105,26,61,59,44,39,46,61,33}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={15,38,59,138,238,40,105,45,40,105,25,59,44,63,32,58,138,234,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={25,37,40,48,44,59,105,37,32,58,61,105,60,57,45,40,61,44,45,115,105,108,45,105,57,37,40,48,44,59,58,101,105,108,45,105,47,59,32,44,39,45,58,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={5,32,58,61,40,105,40,61,60,40,37,32,51,40,45,40,115,105,108,45,105,35,38,46,40,45,38,59,44,58,101,105,108,45,105,40,36,32,46,38,58,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={7,40,36,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={7,38,36,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={13,32,58,61,40,39,42,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={13,32,58,61,138,235,39,42,32,40}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={26,34,44,37,44,61,38,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={12,58,56,60,44,37,44,61,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={10,40,36,44,59,40}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={10,138,235,36,44,59,40}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={10,60,58,61,38,36,105,10,40,36,44,59,40,105,15,6,31}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={15,6,31,105,45,40,105,10,138,235,36,44,59,40,105,25,44,59,58,38,39,40,37,32,51,40,45,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={10,40,36,44,59,40,105,15,6,31}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={15,6,31,105,45,40,105,10,138,235,36,44,59,40}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={15,37,48,105,2,44,48,43,32,39,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={8,61,40,37,33,38,105,45,38,105,15,37,48}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={15,37,48,105,26,57,44,44,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={31,44,37,38,42,32,45,40,45,44,105,45,38,105,15,37,48}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={26,57,44,44,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={31,44,37,38,42,32,45,40,45,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={26,57,44,44,45,105,31,40,37,60,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={31,40,37,38,59,105,45,40,105,31,44,37,38,42,32,45,40,45,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={4,38,63,44,36,44,39,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={4,38,63,32,36,44,39,61,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={0,39,47,32,39,32,61,44,105,3,60,36,57}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={25,60,37,38,105,0,39,47,32,39,32,61,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={4,32,58,42}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={13,32,63,44,59,58,38,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={26,44,59,63,44,59,105,1,38,57}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={29,59,38,42,40,59,105,45,44,105,26,44,59,63,32,45,38,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={27,44,35,38,32,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={27,44,44,39,61,59,40,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={1,38,57,57,32,39,46,105,61,38,105,40,39,38,61,33,44,59,105,58,44,59,63,44,59,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={29,59,38,42,40,39,45,38,105,45,44,105,58,44,59,63,32,45,38,59,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={27,44,35,38,32,39,32,39,46,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={27,44,44,39,61,59,40,39,45,38,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={7,38,105,38,61,33,44,59,105,58,44,59,63,44,59,105,47,38,60,39,45,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={7,44,39,33,60,36,105,38,60,61,59,38,105,58,44,59,63,32,45,38,59,105,44,39,42,38,39,61,59,40,45,38,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={26,44,59,63,44,59,105,1,38,57,105,45,38,44,58,39,110,61,105,62,38,59,34,105,32,39,105,57,59,32,63,40,61,44,105,58,44,59,63,44,59,58,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={26,44,59,63,44,59,105,1,38,57,105,39,138,234,38,105,47,60,39,42,32,38,39,40,105,44,36,105,58,44,59,63,32,45,38,59,105,57,59,32,63,40,45,38,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={10,38,60,37,45,105,39,38,61,105,46,44,61,105,61,33,44,105,58,44,59,63,44,59,105,37,32,58,61,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={7,138,234,38,105,47,38,32,105,57,38,58,58,138,228,63,44,37,105,38,43,61,44,59,105,40,105,37,32,58,61,40,105,45,44,105,58,44,59,63,32,45,38,59,44,58,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={5,40,39,46,60,40,46,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={0,45,32,38,36,40}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={10,38,39,47,32,46,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={10,38,39,47,32,46,60,59,40,138,238,138,252,44,58,105,26,40,37,63,40,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={10,38,39,47,32,46,105,7,40,36,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={7,38,36,44,105,45,40,105,10,38,39,47,32,46,60,59,40,138,238,138,234,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={29,48,57,44,105,40,105,39,40,36,44,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={13,32,46,32,61,44,105,60,36,105,39,38,36,44,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={26,40,63,44,105,10,38,39,47,32,46}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={26,40,37,63,40,59,105,10,38,39,47,32,46,60,59,40,138,238,138,234,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={26,40,63,44,45,105,10,38,39,47,32,46,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={10,38,39,47,32,46,60,59,40,138,238,138,252,44,58,105,26,40,37,63,40,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={5,38,40,45,105,10,38,39,47,32,46}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={10,40,59,59,44,46,40,59,105,10,38,39,47,32,46,60,59,40,138,238,138,234,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={13,44,37,44,61,44,105,10,38,39,47,32,46}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={12,49,42,37,60,32,59,105,10,38,39,47,32,46,60,59,40,138,238,138,234,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={26,44,61,105,40,58,105,8,60,61,38,5,38,40,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={13,44,47,32,39,32,59,105,42,38,36,38,105,8,60,61,38,5,38,40,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={10,37,44,40,59,105,8,60,61,38,5,38,40,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={5,32,36,57,40,59,105,8,60,61,38,5,38,40,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={8,60,61,38,5,38,40,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={8,60,61,38,5,38,40,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={39,38,39,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={39,44,39,33,60,36,40}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={26,42,59,32,57,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={26,42,59,32,57,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={27,44,58,44,61,105,8,37,37,105,26,44,61,61,32,39,46,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={27,44,58,44,61,40,59,105,29,60,45,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={28,39,37,38,40,45,105,1,60,43}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={13,44,58,42,40,59,59,44,46,40,59,105,1,60,43}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={10,33,44,42,34,105,47,38,59,105,28,57,45,40,61,44,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={31,44,59,32,47,32,42,40,59,105,8,61,60,40,37,32,51,40,138,238,138,252,44,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={31,44,59,58,32,38,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={31,44,59,58,138,234,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={30,44,37,42,38,36,44,101,105}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={11,44,36,100,63,32,39,45,38,101,105}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={10,37,40,60,45,44,105,1,60,43,105,37,38,40,45,44,45,105,58,60,42,42,44,58,58,47,60,37,37,48,103,105,12,39,35,38,48,104}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={10,37,40,60,45,44,105,1,60,43,105,42,40,59,59,44,46,40,45,38,105,42,38,36,105,58,60,42,44,58,58,38,103,105,8,57,59,38,63,44,32,61,44,104}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={1,44,40,45,58,105,60,57}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={8,61,44,39,138,238,138,234,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={16,38,60,59,105,44,49,44,42,60,61,38,59,105,33,40,58,105,39,38,105,13,59,40,62,32,39,46,105,8,25,0,103,105,11,38,49,101,105,5,32,39,44,101,105,29,59,40,42,44,59,58,105,40,39,45,105,8,59,59,38,62,58,105,62,38,39,110,61,105,58,33,38,62,101,105,43,60,61,105,1,32,46,33,37,32,46,33,61,58,101,105,10,33,40,36,58,105,40,39,45,105,1,25,105,58,61,32,37,37,105,62,38,59,34,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={26,44,60,105,44,49,44,42,60,61,38,59,105,39,138,234,38,105,61,44,36,105,13,59,40,62,32,39,46,105,8,25,0,103,105,10,40,32,49,40,101,105,5,32,39,33,40,101,105,29,59,40,138,238,40,45,38,59,44,58,105,44,105,26,44,61,40,58,105,39,138,234,38,105,63,138,234,38,105,40,57,40,59,44,42,44,59,101,105,36,40,58,105,13,44,58,61,40,56,60,44,58,101,105,10,33,40,36,58,105,44,105,1,25,105,42,38,39,61,32,39,60,40,36,105,47,60,39,42,32,38,39,40,39,45,38,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={5,40,39,46,60,40,46,44,105,58,40,63,44,45,104,105,0,61,105,62,32,37,37,105,40,57,57,37,48,105,61,33,44,105,39,44,49,61,105,61,32,36,44,105,61,33,44,105,1,60,43,105,37,38,40,45,58,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={0,45,32,38,36,40,105,58,40,37,63,38,104,105,26,44,59,138,232,105,40,57,37,32,42,40,45,38,105,39,40,105,57,59,138,250,49,32,36,40,105,63,44,51,105,56,60,44,105,38,105,1,60,43,105,42,40,59,59,44,46,40,59,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={10,38,60,37,45,105,39,38,61,105,58,40,63,44,115,105,48,38,60,59,105,44,49,44,42,60,61,38,59,105,33,40,58,105,39,38,105,47,32,37,44,105,58,60,57,57,38,59,61,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={7,138,234,38,105,47,38,32,105,57,38,58,58,138,228,63,44,37,105,58,40,37,63,40,59,115,105,58,44,60,105,44,49,44,42,60,61,38,59,105,39,138,234,38,105,61,44,36,105,58,60,57,38,59,61,44,105,40,105,40,59,56,60,32,63,38,58,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={29,48,57,44,105,40,105,42,38,39,47,32,46,105,39,40,36,44,105,47,32,59,58,61,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={13,32,46,32,61,44,105,38,105,39,38,36,44,105,45,40,105,42,38,39,47,32,46,60,59,40,138,238,138,234,38,105,57,59,32,36,44,32,59,38,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={10,38,39,47,32,46,105,107,108,58,107,105,58,40,63,44,45,104}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={10,38,39,47,32,46,60,59,40,138,238,138,234,38,105,107,108,58,107,105,58,40,37,63,40,104}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={26,44,37,44,42,61,105,40,105,42,38,39,47,32,46,105,47,32,59,58,61,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={26,44,37,44,42,32,38,39,44,105,60,36,40,105,42,38,39,47,32,46,60,59,40,138,238,138,234,38,105,57,59,32,36,44,32,59,38,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={16,38,60,59,105,42,38,39,47,32,46,105,107,108,58,107,105,62,40,58,105,37,38,40,45,44,45,105,58,60,42,42,44,58,58,47,60,37,37,48,104}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={26,60,40,105,42,38,39,47,32,46,60,59,40,138,238,138,234,38,105,107,108,58,107,105,47,38,32,105,42,40,59,59,44,46,40,45,40,105,42,38,36,105,58,60,42,44,58,58,38,104}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={10,38,60,37,45,105,39,38,61,105,37,38,40,45,105,42,38,39,47,32,46,105,107,108,58,107,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={7,138,234,38,105,47,38,32,105,57,38,58,58,138,228,63,44,37,105,42,40,59,59,44,46,40,59,105,40,105,42,38,39,47,32,46,60,59,40,138,238,138,234,38,105,107,108,58,107,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={10,38,39,47,32,46,105,107,108,58,107,105,45,44,37,44,61,44,45,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={10,38,39,47,32,46,60,59,40,138,238,138,234,38,105,107,108,58,107,105,44,49,42,37,60,138,228,45,40,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={107,108,58,107,105,62,32,37,37,105,37,38,40,45,105,40,60,61,38,36,40,61,32,42,40,37,37,48,105,39,44,49,61,105,61,32,36,44,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={107,108,58,107,105,58,44,59,138,232,105,42,40,59,59,44,46,40,45,40,105,40,60,61,38,36,40,61,32,42,40,36,44,39,61,44,105,45,40,105,57,59,138,250,49,32,36,40,105,63,44,51,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={8,60,61,38,5,38,40,45,105,42,37,44,40,59,44,45,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={8,60,61,38,5,38,40,45,105,59,44,36,38,63,32,45,38,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={8,60,61,38,5,38,40,45,105,42,38,39,47,32,46,105,107,108,58,107,105,62,40,58,105,39,38,61,105,47,38,60,39,45,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={8,105,42,38,39,47,32,46,60,59,40,138,238,138,234,38,105,45,44,105,8,60,61,38,5,38,40,45,105,107,108,58,107,105,39,138,234,38,105,47,38,32,105,44,39,42,38,39,61,59,40,45,40,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={8,37,37,105,58,44,61,61,32,39,46,58,105,62,44,59,44,105,59,44,58,44,61,105,61,38,105,45,44,47,40,60,37,61,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={29,38,45,40,58,105,40,58,105,42,38,39,47,32,46,60,59,40,138,238,138,252,44,58,105,63,38,37,61,40,59,40,36,105,40,38,105,57,40,45,59,138,234,38,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={28,57,45,40,61,44,105,42,33,44,42,34,105,32,58,105,39,38,61,105,58,44,61,105,60,57,103,105,25,60,61,105,40,105,37,32,39,34,105,32,39,105,28,25,13,8,29,12,22,28,27,5,105,40,61,105,61,33,44,105,61,38,57,105,38,47,105,61,33,44,105,58,42,59,32,57,61,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={8,105,63,44,59,32,47,32,42,40,138,238,138,234,38,105,45,44,105,40,61,60,40,37,32,51,40,138,238,138,234,38,105,39,138,234,38,105,44,58,61,138,232,105,42,38,39,47,32,46,60,59,40,45,40,103,105,10,38,37,38,56,60,44,105,60,36,105,37,32,39,34,105,44,36,105,28,25,13,8,29,12,22,28,27,5,105,39,38,105,61,38,57,38,105,45,38,105,58,42,59,32,57,61,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={10,38,60,37,45,105,39,38,61,105,42,33,44,42,34,105,47,38,59,105,60,57,45,40,61,44,58,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={7,138,234,38,105,47,38,32,105,57,38,58,58,138,228,63,44,37,105,63,44,59,32,47,32,42,40,59,105,40,61,60,40,37,32,51,40,138,238,138,252,44,58,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={28,57,45,40,61,44,105,40,63,40,32,37,40,43,37,44,115,105,63,108,58,105,97,48,38,60,105,33,40,63,44,105,63,108,58,96,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={8,61,60,40,37,32,51,40,138,238,138,234,38,105,45,32,58,57,38,39,138,228,63,44,37,115,105,63,108,58,105,97,63,38,42,138,227,105,61,44,36,105,63,108,58,96,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={16,38,60,105,40,59,44,105,38,39,105,61,33,44,105,37,40,61,44,58,61,105,63,44,59,58,32,38,39,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={31,38,42,138,227,105,44,58,61,138,232,105,39,40,105,63,44,59,58,138,234,38,105,36,40,32,58,105,59,44,42,44,39,61,44,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),}local function _lI12945(_lI12642,_lI12a46)if(_lI12a46 or _lI12743)==(function()local _t={57,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()then return _lI12844[_lI12642]or _lI12642 end return _lI12642 end local _lI12b47={104820311651633,128178107375076,94572127759299,70980314860060,128073060018573,}local _lI12c48=bit32.bxor(937898658,4919)local _lI12d49=6410923021 local _lI12e50={(function()local _t={14,32,59,37,105,5,40,60,46,33}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={11,40,59,34,105,15,40,59,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={26,42,59,44,40,36,32,39,46,105,10,33,32,42,34,44,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={31,44,39,42,32,105,45,38,105,8,37,40,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={26,44,39,33,38,59,105,15,40,59,38,47,40}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={10,33,38,59,40,105,7,138,234,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={26,44,32,105,5,138,232}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={19,44,37,45,40,105,10,37,38,42,34}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={27,32,58,40,45,40,58,105,14,60,37,38,58,40,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={10,33,40,36,40,105,6,60,61,59,40,105,26,38,36,43,59,40,105,26,60,34,60,39,40}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={6,37,33,40,105,38,105,11,44,61,40}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={3,40,42,40,59,138,224,105,31,138,232,105,25,59,40,105,10,40,58,40,104}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={7,32,42,44,105,15,32,46,33,61,105,11,38,48}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),}local _lI12f51={[(function()local _t={14,32,59,37,105,5,40,60,46,33}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=82719020266339,[(function()local _t={11,40,59,34,105,15,40,59,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=70833715990270,[(function()local _t={26,42,59,44,40,36,32,39,46,105,10,33,32,42,34,44,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=140505775566543,[(function()local _t={31,44,39,42,32,105,45,38,105,8,37,40,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=123187802093895,[(function()local _t={26,44,39,33,38,59,105,15,40,59,38,47,40}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=78677856436480,[(function()local _t={10,33,38,59,40,105,7,138,234,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=118295983849392,[(function()local _t={26,44,32,105,5,138,232}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=137887059021698,[(function()local _t={19,44,37,45,40,105,10,37,38,42,34}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=18908230491,[(function()local _t={27,32,58,40,45,40,58,105,14,60,37,38,58,40,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=139711563713822,[(function()local _t={10,33,40,36,40,105,6,60,61,59,40,105,26,38,36,43,59,40,105,26,60,34,60,39,40}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=124535869243566,[(function()local _t={6,37,33,40,105,38,105,11,44,61,40}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=135522917021560,[(function()local _t={3,40,42,40,59,138,224,105,31,138,232,105,25,59,40,105,10,40,58,40,104}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=102271362353212,[(function()local _t={7,32,42,44,105,15,32,46,33,61,105,11,38,48}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=91860169873689,}local _lI12g52={[(function()local _t={11,40,59,34,105,15,40,59,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=0.5,[(function()local _t={26,42,59,44,40,36,32,39,46,105,10,33,32,42,34,44,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=0.5,}local _lI12h53={(function()local _t={4,38,36,36,48,105,32,58,105,46,44,61,61,32,39,46,105,44,63,44,59,48,61,33,32,39,46,105,59,44,40,45,48,105,47,38,59,105,48,38,60,101,105,58,62,44,44,61,32,44,55}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={29,32,57,115,105,57,59,44,58,58,105,24,105,61,38,105,61,38,46,46,37,44,105,8,32,36,37,38,42,34,103,105,14,38,38,45,105,34,32,45,58,105,60,58,44,105,58,33,38,59,61,42,60,61,58,55}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={13,59,32,39,34,105,58,38,36,44,105,62,40,61,44,59,101,105,58,62,44,44,61,32,44,103,105,4,38,36,36,48,105,62,38,59,59,32,44,58,105,40,43,38,60,61,105,48,38,60,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={29,32,57,115,105,45,59,40,46,105,36,48,105,37,32,61,61,37,44,105,32,42,38,39,105,40,39,48,62,33,44,59,44,105,38,39,105,61,33,44,105,58,42,59,44,44,39,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={13,38,39,110,61,105,58,32,61,105,61,38,38,105,42,37,38,58,44,105,61,38,105,61,33,44,105,58,42,59,44,44,39,101,105,38,34,40,48,118,105,4,38,36,36,48,105,32,58,105,62,40,61,42,33,32,39,46,55}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={29,32,57,115,105,58,44,61,105,26,36,38,38,61,33,39,44,58,58,105,33,32,46,33,44,59,105,32,47,105,48,38,60,105,62,40,39,61,105,61,38,105,37,38,38,34,105,36,38,59,44,105,37,44,46,32,61,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={26,60,42,33,105,40,105,46,38,38,45,105,57,37,40,48,44,59,103,105,4,38,36,36,48,105,32,58,105,58,38,105,57,59,38,60,45,105,38,47,105,48,38,60,104}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={29,32,57,115,105,61,60,59,39,105,8,32,36,105,15,6,31,105,38,47,47,105,47,38,59,105,40,105,47,60,37,37,105,122,127,121,105,37,38,42,34,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={29,40,34,44,105,40,105,43,59,44,40,34,105,40,47,61,44,59,105,40,105,47,44,62,105,36,40,61,42,33,44,58,101,105,33,38,39,44,48,103,105,26,61,59,44,61,42,33,105,40,105,37,32,61,61,37,44,55}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={29,32,57,115,105,4,60,37,61,32,105,2,32,37,37,105,46,44,61,58,105,48,38,60,105,13,38,60,43,37,44,105,40,39,45,105,29,59,32,57,37,44,105,58,38,60,39,45,58,103,105,26,33,38,62,105,38,47,47,105,40,105,37,32,61,61,37,44,104}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={13,32,45,105,48,38,60,105,44,40,61,105,61,38,45,40,48,118,105,4,38,36,36,48,105,36,40,45,44,105,48,38,60,105,40,105,58,39,40,42,34,101,105,58,38,105,45,38,39,110,61,105,58,34,32,57,105,36,44,40,37,58,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={29,32,57,115,105,11,60,39,39,48,1,38,57,105,32,39,105,10,40,37,37,105,38,47,105,13,60,61,48,105,58,61,48,37,44,105,46,40,32,39,58,105,58,57,44,44,45,105,38,39,105,44,63,44,59,48,105,35,60,36,57,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={4,38,36,36,48,105,43,44,37,32,44,63,44,58,105,32,39,105,48,38,60,103,105,14,38,105,46,44,61,105,61,33,44,36,101,105,42,33,40,36,57,104}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={29,32,57,115,105,34,44,44,57,105,30,40,37,37,42,33,44,42,34,105,38,39,105,58,38,105,48,38,60,105,38,39,37,48,105,37,38,42,34,105,38,39,61,38,105,62,33,40,61,105,48,38,60,105,42,40,39,105,58,44,44,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={13,38,39,110,61,105,59,40,46,44,105,32,47,105,48,38,60,105,37,38,58,44,103,105,4,38,36,36,48,105,58,61,32,37,37,105,37,38,63,44,58,105,48,38,60,55}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={29,32,57,115,105,58,40,63,44,105,48,38,60,59,105,58,44,61,60,57,105,32,39,105,61,33,44,105,26,44,61,61,32,39,46,58,105,61,40,43,105,40,39,45,105,58,44,61,105,32,61,105,40,58,105,8,60,61,38,5,38,40,45,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),}local _lI12i54={(function()local _t={8,105,36,40,36,138,234,44,105,44,58,61,138,232,105,45,44,32,49,40,39,45,38,105,61,60,45,38,105,57,59,38,39,61,38,105,57,59,40,105,63,38,42,138,227,101,105,45,38,42,32,39,33,38,55}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={13,32,42,40,115,105,40,57,44,59,61,44,105,24,105,57,40,59,40,105,37,32,46,40,59,102,45,44,58,37,32,46,40,59,105,38,105,8,32,36,37,38,42,34,103,105,10,59,32,40,39,138,238,40,58,105,43,38,40,51,32,39,33,40,58,105,60,58,40,36,105,40,61,40,37,33,38,58,55}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={11,44,43,40,105,60,36,105,57,38,60,42,38,105,45,44,105,138,232,46,60,40,101,105,45,38,42,32,39,33,38,103,105,8,105,36,40,36,138,234,44,105,58,44,105,57,59,44,38,42,60,57,40,105,42,38,36,105,63,38,42,138,227,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={13,32,42,40,115,105,40,59,59,40,58,61,44,105,36,44,60,105,138,228,42,38,39,44,105,57,59,40,105,56,60,40,37,56,60,44,59,105,37,60,46,40,59,105,45,40,105,61,44,37,40,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={7,138,234,38,105,58,44,39,61,44,105,36,60,32,61,38,105,57,44,59,61,38,105,45,40,105,61,44,37,40,101,105,61,138,232,118,105,8,105,36,40,36,138,234,44,105,44,58,61,138,232,105,45,44,105,38,37,33,38,55}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={13,32,42,40,115,105,40,60,36,44,39,61,44,105,40,105,26,60,40,63,32,51,40,138,238,138,234,38,105,58,44,105,56,60,32,58,44,59,105,57,40,59,44,42,44,59,105,36,40,32,58,105,37,44,46,138,228,61,32,36,38,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={24,60,44,105,35,38,46,40,45,38,59,105,43,38,36,103,105,8,105,36,40,36,138,234,44,105,61,44,36,105,61,40,39,61,38,105,38,59,46,60,37,33,38,105,45,44,105,63,38,42,138,227,104}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={13,32,42,40,115,105,45,44,58,37,32,46,60,44,105,38,105,8,32,36,105,15,6,31,105,57,40,59,40,105,61,59,40,63,40,59,105,40,105,36,32,59,40,105,44,36,105,122,127,121,139,249,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={15,40,138,238,40,105,60,36,40,105,57,40,60,58,40,105,45,44,57,38,32,58,105,45,44,105,40,37,46,60,36,40,58,105,57,40,59,61,32,45,40,58,101,105,56,60,44,59,32,45,38,103,105,26,44,105,40,37,38,39,46,60,44,105,60,36,105,57,38,60,56,60,32,39,33,38,55}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={13,32,42,40,115,105,38,105,4,60,37,61,32,105,2,32,37,37,105,61,38,42,40,105,38,58,105,58,38,39,58,105,45,44,105,13,38,60,43,37,44,105,44,105,29,59,32,57,37,44,103,105,26,44,105,44,49,32,43,40,105,60,36,105,57,38,60,56,60,32,39,33,38,104}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={31,38,42,138,227,105,42,38,36,44,60,105,33,38,35,44,118,105,8,105,36,40,36,138,234,44,105,47,44,51,105,60,36,105,37,40,39,42,33,32,39,33,38,105,57,59,40,105,63,38,42,138,227,101,105,44,39,61,138,234,38,105,39,138,234,38,105,57,60,37,44,105,59,44,47,44,32,138,238,138,252,44,58,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={13,32,42,40,115,105,38,105,11,60,39,39,48,1,38,57,105,44,58,61,32,37,38,105,10,40,37,37,105,38,47,105,13,60,61,48,105,46,40,39,33,40,105,63,44,37,38,42,32,45,40,45,44,105,40,105,42,40,45,40,105,57,60,37,38,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={8,105,36,40,36,138,234,44,105,40,42,59,44,45,32,61,40,105,44,36,105,63,38,42,138,227,103,105,31,40,32,105,37,138,232,105,57,44,46,40,59,105,44,37,44,58,101,105,42,40,36,57,44,138,234,38,104}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={13,32,42,40,115,105,45,44,32,49,44,105,38,105,30,40,37,37,42,33,44,42,34,105,37,32,46,40,45,38,105,57,59,40,105,58,138,250,105,61,59,40,63,40,59,105,39,38,105,56,60,44,105,63,38,42,138,227,105,42,38,39,58,44,46,60,44,105,63,44,59,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={7,138,234,38,105,47,32,56,60,44,105,42,38,36,105,59,40,32,63,40,105,58,44,105,57,44,59,45,44,59,103,105,8,105,36,40,36,138,234,44,105,40,32,39,45,40,105,61,44,105,40,36,40,55}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={13,32,42,40,115,105,58,40,37,63,44,105,58,44,60,105,58,44,61,60,57,105,39,40,105,40,43,40,105,8,35,60,58,61,44,58,105,44,105,45,44,47,32,39,40,105,42,38,36,38,105,8,60,61,38,5,38,40,45,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),}local _lI12j55={(function()local _t={11,59,60,58,33,32,39,46,105,4,38,36,36,48,110,58,105,33,40,32,59,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={10,38,60,39,61,32,39,46,105,48,38,60,59,105,33,44,40,45,58,33,38,61,58,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={25,38,37,32,58,33,32,39,46,105,61,33,44,105,42,59,38,58,58,33,40,32,59,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={15,44,44,45,32,39,46,105,61,33,44,105,34,32,37,37,105,58,38,60,39,45,58,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={29,60,42,34,32,39,46,105,61,33,44,105,43,60,46,58,105,32,39,61,38,105,43,44,45,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={8,58,34,32,39,46,105,4,38,36,36,48,105,47,38,59,105,57,44,59,36,32,58,58,32,38,39,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={29,44,40,42,33,32,39,46,105,61,33,44,105,33,44,40,59,61,58,105,61,38,105,47,40,37,37,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={30,40,59,36,32,39,46,105,60,57,105,61,33,44,105,42,38,38,34,32,44,58,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={29,48,32,39,46,105,61,33,44,105,59,32,43,43,38,39,105,38,39,105,61,33,44,105,1,60,43,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={25,60,61,61,32,39,46,105,38,39,105,61,33,44,105,42,60,61,44,105,38,60,61,47,32,61,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),}local _lI12k56={(function()local _t={25,44,39,61,44,40,39,45,38,105,38,105,42,40,43,44,37,38,105,45,40,105,36,40,36,138,234,44,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={10,38,39,61,40,39,45,38,105,58,44,60,58,105,33,44,40,45,58,33,38,61,58,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={25,38,37,32,39,45,38,105,40,105,36,32,59,40,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={8,37,32,36,44,39,61,40,39,45,38,105,38,58,105,34,32,37,37,105,58,38,60,39,45,58,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={10,38,37,38,42,40,39,45,38,105,38,58,105,43,60,46,58,105,57,59,40,105,45,38,59,36,32,59,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={25,44,45,32,39,45,38,105,57,44,59,36,32,58,58,138,234,38,105,57,59,40,105,36,40,36,138,234,44,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={12,39,58,32,39,40,39,45,38,105,38,58,105,42,38,59,40,138,238,138,252,44,58,105,40,105,42,40,32,59,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={12,58,56,60,44,39,61,40,39,45,38,105,38,58,105,43,32,58,42,38,32,61,38,58,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={8,36,40,59,59,40,39,45,38,105,38,105,37,40,138,238,38,105,39,38,105,1,60,43,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={31,44,58,61,32,39,45,38,105,40,105,59,38,60,57,32,39,33,40,105,47,38,47,40,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),}local _lI12l57=(_lI12743==(function()local _t={57,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())and _lI12i54 or _lI12h53 local _lI12m58=(_lI12743==(function()local _t={57,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())and _lI12k56 or _lI12j55 local _lI12n59={[(function()local _t={6,39,44,105,25,32,44,42,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={59,43,49,40,58,58,44,61,32,45,115,102,102,120,120,126,124,112,120,112,113,127,113,123}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={1,44,40,59,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={59,43,49,40,58,58,44,61,32,45,115,102,102,120,120,126,124,125,125,112,121,122,123,122}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={27,32,39,39,44,46,40,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={59,43,49,40,58,58,44,61,32,45,115,102,102,120,120,112,120,124,127,120,113,113,112,120}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={13,59,40,46,38,39,105,11,40,37,37}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={59,43,49,40,58,58,44,61,32,45,115,102,102,120,120,126,124,112,120,112,123,112,113,124}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),[(function()local _t={8,39,32,36,44,105,14,32,59,37}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]=(function()local _t={59,43,49,40,58,58,44,61,32,45,115,102,102,126,113,122,120,122,124,121,124,124,125}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),}local _lI12o60={full=(function()local _t={59,43,49,40,58,58,44,61,32,45,115,102,102,126,120,112,113,123,126,126,124,124,126,126,126,126,125}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),half=(function()local _t={59,43,49,40,58,58,44,61,32,45,115,102,102,120,120,123,124,122,123,127,125,122,127,112,122,127,121,121}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),empty=(function()local _t={59,43,49,40,58,58,44,61,32,45,115,102,102,126,123,125,112,121,123,127,123,122,120,126,120,112,113}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),}local _lI12p61={Humanoid={(function()local _t={1,60,36,40,39,38,32,45,27,38,38,61,25,40,59,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},Head={(function()local _t={1,44,40,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},Torso={(function()local _t={28,57,57,44,59,29,38,59,58,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={29,38,59,58,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},Arms={(function()local _t={5,44,47,61,28,57,57,44,59,8,59,36}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={27,32,46,33,61,28,57,57,44,59,8,59,36}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={5,44,47,61,105,8,59,36}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={27,32,46,33,61,105,8,59,36}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},Legs={(function()local _t={5,44,47,61,28,57,57,44,59,5,44,46}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={27,32,46,33,61,28,57,57,44,59,5,44,46}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={5,44,47,61,105,5,44,46}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={27,32,46,33,61,105,5,44,46}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},}local function _lI12q62()local _lI12r63=_lI12541(_lI11z35(_lI11u30))if _lI12r63==""then return nil end return _lI12r63 end local _lI12s64=_lI12q62()local function _lI12t65(_lI12u66,_lI12v67,_lI12w68)local _lI12642=Instance.new((function()local _t={26,38,60,39,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI12642.SoundId=(function()local _t={59,43,49,40,58,58,44,61,32,45,115,102,102}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)().._lI12u66 _lI12642.Volume=_lI12v67 or bit32.bxor(4918,4919)_lI12642.Parent=_lI1155 _lI1166:AddItem(_lI12642,bit32.bxor(4920,4919))_lI12642.Ended:Connect(function()_lI12642:Destroy()end)if _lI12w68 and _lI12w68>bit32.bxor(4919,4919)then task.spawn(function()local _lI12x69=tick()while not _lI12642.IsLoaded and _lI12642.Parent and tick()-_lI12x69<bit32.bxor(4916,4919)do task.wait()end if not _lI12642.Parent then return end _lI12642.TimePosition=_lI12w68 _lI12642:Play()end)else _lI12642:Play()end end local function _lI12y70()return _lI12b47[math.random(bit32.bxor(4918,4919),#_lI12b47)]end local function _lI12z71(_lI12v67)_lI12t65(_lI12y70(),_lI12v67 or 1.5)end local function _lI13072(_lI12u66,_lI12v67)local _lI12642=Instance.new((function()local _t={26,38,60,39,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI12642.SoundId=(function()local _t={59,43,49,40,58,58,44,61,32,45,115,102,102}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)().._lI12u66 _lI12642.Volume=_lI12v67 or bit32.bxor(4918,4919)_lI12642.Parent=_lI1155 local _lI13173=false _lI12642.Ended:Connect(function()_lI13173=true end)_lI12642:Play()local _lI12x69=tick()while not _lI13173 and tick()-_lI12x69<bit32.bxor(4899,4919)do if not _lI12642.IsLoaded and tick()-_lI12x69>bit32.bxor(4916,4919)then break end task.wait(0.05)end _lI12642:Destroy()end local _lI13274=false local function _lI13375(_lI12v67)if _lI13274 then return end _lI13274=true task.spawn(function()_lI13072(_lI12y70(),_lI12v67 or bit32.bxor(4918,4919))_lI13274=false end)end local function _lI13476()local _lI12137,parent=pcall(function()return(gethui and gethui())or _lI1122 end)if _lI12137 and _lI13577 then return _lI13577 end return _lI11c12:WaitForChild((function()local _t={25,37,40,48,44,59,14,60,32}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())end local _lI13678 local _lI13779=false local _lI13880=false local _lI13981=false local _lI13a82 task.spawn(function()local _lI13b83=Instance.new((function()local _t={26,42,59,44,44,39,14,60,32}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI13b83.Name=(function()local _t={10,37,40,60,45,44,1,60,43,5,38,40,45,32,39,46}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()_lI13b83.ResetOnSpawn=false _lI13b83.IgnoreGuiInset=true _lI13b83.DisplayOrder=bit32.bxor(1003895,4919)_lI13b83.ZIndexBehavior=Enum.ZIndexBehavior.Sibling local _lI13c84=pcall(function()_lI13b83.Parent=_lI13476()end)if not _lI13c84 or not _lI13b83.Parent then _lI13b83.Parent=_lI11c12:WaitForChild((function()local _t={25,37,40,48,44,59,14,60,32}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())end _lI13a82=_lI13b83 local _lI13d85=Instance.new((function()local _t={10,40,39,63,40,58,14,59,38,60,57}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI13d85.Size=UDim2.new(bit32.bxor(4918,4919),bit32.bxor(4919,4919),bit32.bxor(4918,4919),bit32.bxor(4919,4919))_lI13d85.BackgroundColor3=Color3.fromRGB(bit32.bxor(4921,4919),bit32.bxor(4925,4919),bit32.bxor(4899,4919))_lI13d85.BorderSizePixel=bit32.bxor(4919,4919)_lI13d85.Active=true _lI13d85.Parent=_lI13b83 local _lI13e86={}for _lI189261=bit32.bxor(4918,4919),bit32.bxor(4901,4919)do local _lI13f87=Instance.new((function()local _t={29,44,49,61,5,40,43,44,37}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI13f87.BackgroundTransparency=bit32.bxor(4918,4919)_lI13f87.Font=Enum.Font.SourceSansBold _lI13f87.Text=(function()local _t={171,208,236}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()_lI13f87.TextColor3=_lI11l21 _lI13f87.TextSize=math.random(bit32.bxor(4921,4919),bit32.bxor(4905,4919))_lI13f87.TextTransparency=0.55+math.random()*0.3 _lI13f87.Size=UDim2.new(bit32.bxor(4919,4919),bit32.bxor(4905,4919),bit32.bxor(4919,4919),bit32.bxor(4905,4919))_lI13f87.ZIndex=bit32.bxor(4918,4919)_lI13f87.Parent=_lI13d85 _lI13e86[_lI189261]={obj=_lI13f87,x=math.random(),y=math.random(),speed=0.05+math.random()*0.08,phase=math.random()*6.28,sway=0.01+math.random()*0.015,}end local _lI13g88=Instance.new((function()local _t={15,59,40,36,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI13g88.AnchorPoint=Vector2.new(0.5,0.5)_lI13g88.Position=UDim2.new(0.27,bit32.bxor(4919,4919),0.46,bit32.bxor(4919,4919))_lI13g88.Size=UDim2.new(bit32.bxor(4919,4919),bit32.bxor(4635,4919),bit32.bxor(4919,4919),bit32.bxor(4665,4919))_lI13g88.BackgroundTransparency=bit32.bxor(4918,4919)_lI13g88.ZIndex=bit32.bxor(4917,4919)_lI13g88.Parent=_lI13d85 local _lI13h89=tonumber(os.date((function()local _t={108,1}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()))or bit32.bxor(4923,4919)local _lI13i90=_lI13h89<bit32.bxor(4923,4919)and(function()local _t={14,38,38,45,105,36,38,59,39,32,39,46}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()or(_lI13h89<bit32.bxor(4901,4919)and(function()local _t={14,38,38,45,105,40,47,61,44,59,39,38,38,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()or(function()local _t={14,38,38,45,105,44,63,44,39,32,39,46}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())local _lI13j91=Instance.new((function()local _t={29,44,49,61,5,40,43,44,37}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI13j91.Size=UDim2.new(bit32.bxor(4918,4919),bit32.bxor(4919,4919),bit32.bxor(4919,4919),bit32.bxor(4897,4919))_lI13j91.BackgroundTransparency=bit32.bxor(4918,4919)_lI13j91.Font=Enum.Font.GothamMedium _lI13j91.TextSize=bit32.bxor(4903,4919)_lI13j91.TextColor3=Color3.new(bit32.bxor(4918,4919),bit32.bxor(4918,4919),bit32.bxor(4918,4919))_lI13j91.Text=_lI12945(_lI13i90)..(function()local _t={101,105}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)().._lI11c12.DisplayName..(function()local _t={55}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()_lI13j91.Parent=_lI13g88 local _lI13k92=Instance.new((function()local _t={15,59,40,36,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI13k92.AnchorPoint=Vector2.new(0.5,bit32.bxor(4919,4919))_lI13k92.Position=UDim2.new(0.5,bit32.bxor(4919,4919),bit32.bxor(4919,4919),bit32.bxor(4885,4919))_lI13k92.Size=UDim2.new(bit32.bxor(4919,4919),bit32.bxor(4959,4919),bit32.bxor(4919,4919),bit32.bxor(4959,4919))_lI13k92.BackgroundTransparency=bit32.bxor(4918,4919)_lI13k92.Parent=_lI13g88 local _lI13l93=Instance.new((function()local _t={15,59,40,36,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI13l93.AnchorPoint=Vector2.new(0.5,0.5)_lI13l93.Position=UDim2.new(0.5,bit32.bxor(4919,4919),0.5,bit32.bxor(4919,4919))_lI13l93.Size=UDim2.new(1.35,bit32.bxor(4919,4919),1.35,bit32.bxor(4919,4919))_lI13l93.BackgroundColor3=_lI11l21 _lI13l93.BackgroundTransparency=0.8 _lI13l93.BorderSizePixel=bit32.bxor(4919,4919)_lI13l93.Parent=_lI13k92 Instance.new((function()local _t={28,0,10,38,59,39,44,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),_lI13l93).CornerRadius=UDim.new(bit32.bxor(4918,4919),bit32.bxor(4919,4919))local _lI13m94=Instance.new((function()local _t={0,36,40,46,44,5,40,43,44,37}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI13m94.AnchorPoint=Vector2.new(0.5,0.5)_lI13m94.Position=UDim2.new(0.5,bit32.bxor(4919,4919),0.5,bit32.bxor(4919,4919))_lI13m94.Size=UDim2.new(bit32.bxor(4918,4919),bit32.bxor(4919,4919),bit32.bxor(4918,4919),bit32.bxor(4919,4919))_lI13m94.BackgroundColor3=Color3.fromRGB(bit32.bxor(4910,4919),bit32.bxor(4910,4919),bit32.bxor(4887,4919))_lI13m94.Image=_lI11n23 _lI13m94.ScaleType=Enum.ScaleType.Fit _lI13m94.Parent=_lI13k92 Instance.new((function()local _t={28,0,10,38,59,39,44,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),_lI13m94).CornerRadius=UDim.new(bit32.bxor(4918,4919),bit32.bxor(4919,4919))local _lI13n95=Instance.new((function()local _t={28,0,26,61,59,38,34,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),_lI13m94)_lI13n95.Color=_lI11l21 _lI13n95.Thickness=bit32.bxor(4916,4919)local _lI13o96=Instance.new((function()local _t={29,44,49,61,5,40,43,44,37}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI13o96.Position=UDim2.new(bit32.bxor(4919,4919),bit32.bxor(4919,4919),bit32.bxor(4919,4919),bit32.bxor(5027,4919))_lI13o96.Size=UDim2.new(bit32.bxor(4918,4919),bit32.bxor(4919,4919),bit32.bxor(4919,4919),bit32.bxor(4907,4919))_lI13o96.BackgroundTransparency=bit32.bxor(4918,4919)_lI13o96.Font=Enum.Font.GothamBold _lI13o96.TextSize=bit32.bxor(4911,4919)_lI13o96.TextColor3=Color3.new(bit32.bxor(4918,4919),bit32.bxor(4918,4919),bit32.bxor(4918,4919))_lI13o96.Text=(function()local _t={10,37,40,60,45,44,105,1,60,43}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()_lI13o96.Parent=_lI13g88 local _lI13p97=Instance.new((function()local _t={29,44,49,61,5,40,43,44,37}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI13p97.Position=UDim2.new(bit32.bxor(4919,4919),bit32.bxor(4919,4919),bit32.bxor(4919,4919),bit32.bxor(4997,4919))_lI13p97.Size=UDim2.new(bit32.bxor(4918,4919),bit32.bxor(4919,4919),bit32.bxor(4919,4919),bit32.bxor(4901,4919))_lI13p97.BackgroundTransparency=bit32.bxor(4918,4919)_lI13p97.Font=Enum.Font.GothamMedium _lI13p97.TextSize=bit32.bxor(4921,4919)_lI13p97.TextColor3=_lI11l21 _lI13p97.Text=_lI12945((function()local _t={26,61,40,59,61,32,39,46,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI13p97.Parent=_lI13g88 local _lI13q98=Instance.new((function()local _t={15,59,40,36,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI13q98.AnchorPoint=Vector2.new(0.5,bit32.bxor(4919,4919))_lI13q98.Position=UDim2.new(0.5,bit32.bxor(4919,4919),bit32.bxor(4919,4919),bit32.bxor(5113,4919))_lI13q98.Size=UDim2.new(bit32.bxor(4919,4919),bit32.bxor(5063,4919),bit32.bxor(4919,4919),bit32.bxor(4927,4919))_lI13q98.BackgroundColor3=Color3.fromRGB(bit32.bxor(4895,4919),bit32.bxor(4887,4919),bit32.bxor(4869,4919))_lI13q98.BorderSizePixel=bit32.bxor(4919,4919)_lI13q98.Parent=_lI13g88 Instance.new((function()local _t={28,0,10,38,59,39,44,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),_lI13q98).CornerRadius=UDim.new(bit32.bxor(4918,4919),bit32.bxor(4919,4919))local _lI13r99=Instance.new((function()local _t={15,59,40,36,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI13r99.Size=UDim2.new(bit32.bxor(4919,4919),bit32.bxor(4919,4919),bit32.bxor(4918,4919),bit32.bxor(4919,4919))_lI13r99.BackgroundColor3=_lI11l21 _lI13r99.BorderSizePixel=bit32.bxor(4919,4919)_lI13r99.ClipsDescendants=true _lI13r99.Parent=_lI13q98 Instance.new((function()local _t={28,0,10,38,59,39,44,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),_lI13r99).CornerRadius=UDim.new(bit32.bxor(4918,4919),bit32.bxor(4919,4919))local _lI13s100=Instance.new((function()local _t={15,59,40,36,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI13s100.Size=UDim2.new(bit32.bxor(4919,4919),bit32.bxor(4883,4919),bit32.bxor(4918,4919),bit32.bxor(4919,4919))_lI13s100.BackgroundColor3=Color3.new(bit32.bxor(4918,4919),bit32.bxor(4918,4919),bit32.bxor(4918,4919))_lI13s100.BackgroundTransparency=0.65 _lI13s100.BorderSizePixel=bit32.bxor(4919,4919)_lI13s100.Parent=_lI13r99 local _lI13t101=Instance.new((function()local _t={29,44,49,61,5,40,43,44,37}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI13t101.AnchorPoint=Vector2.new(0.5,0.5)_lI13t101.Position=UDim2.new(bit32.bxor(4919,4919),bit32.bxor(4919,4919),0.5,bit32.bxor(4919,4919))_lI13t101.Size=UDim2.new(bit32.bxor(4919,4919),bit32.bxor(4897,4919),bit32.bxor(4919,4919),bit32.bxor(4897,4919))_lI13t101.BackgroundTransparency=bit32.bxor(4918,4919)_lI13t101.Font=Enum.Font.SourceSansBold _lI13t101.Text=(function()local _t={171,208,236}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()_lI13t101.TextSize=bit32.bxor(4897,4919)_lI13t101.TextColor3=Color3.fromRGB(bit32.bxor(5064,4919),bit32.bxor(5119,4919),bit32.bxor(5078,4919))_lI13t101.ZIndex=bit32.bxor(4916,4919)_lI13t101.Parent=_lI13q98 local _lI13u102=Instance.new((function()local _t={29,44,49,61,5,40,43,44,37}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI13u102.Position=UDim2.new(bit32.bxor(4919,4919),bit32.bxor(4919,4919),bit32.bxor(4919,4919),bit32.bxor(5099,4919))_lI13u102.Size=UDim2.new(bit32.bxor(4918,4919),bit32.bxor(4919,4919),bit32.bxor(4919,4919),bit32.bxor(4903,4919))_lI13u102.BackgroundTransparency=bit32.bxor(4918,4919)_lI13u102.Font=Enum.Font.GothamMedium _lI13u102.TextSize=bit32.bxor(4923,4919)_lI13u102.TextColor3=Color3.fromRGB(bit32.bxor(5001,4919),bit32.bxor(5021,4919),bit32.bxor(5108,4919))_lI13u102.Text=(function()local _t={121,108}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()_lI13u102.Parent=_lI13g88 local _lI13v103=Instance.new((function()local _t={15,59,40,36,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI13v103.AnchorPoint=Vector2.new(0.5,0.5)_lI13v103.Position=UDim2.new(0.73,bit32.bxor(4919,4919),0.46,bit32.bxor(4919,4919))_lI13v103.Size=UDim2.new(bit32.bxor(4919,4919),bit32.bxor(4635,4919),bit32.bxor(4919,4919),bit32.bxor(4665,4919))_lI13v103.BackgroundTransparency=bit32.bxor(4918,4919)_lI13v103.ZIndex=bit32.bxor(4917,4919)_lI13v103.Parent=_lI13d85 local function _lI13w104(_lI13x105,_lI13f87)local _lI13y106=Instance.new((function()local _t={29,44,49,61,5,40,43,44,37}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI13y106.Position=UDim2.new(bit32.bxor(4919,4919),bit32.bxor(4919,4919),bit32.bxor(4919,4919),_lI13x105)_lI13y106.Size=UDim2.new(bit32.bxor(4918,4919),bit32.bxor(4919,4919),bit32.bxor(4919,4919),_lI13f87)_lI13y106.BackgroundTransparency=bit32.bxor(4918,4919)_lI13y106.Font=Enum.Font.GothamMedium _lI13y106.TextSize=bit32.bxor(4922,4919)_lI13y106.TextWrapped=true _lI13y106.TextXAlignment=Enum.TextXAlignment.Left _lI13y106.TextYAlignment=Enum.TextYAlignment.Top _lI13y106.TextColor3=Color3.fromRGB(bit32.bxor(5084,4919),bit32.bxor(5088,4919),bit32.bxor(5084,4919))_lI13y106.Parent=_lI13v103 return _lI13y106 end local _lI13z107=_lI13w104(bit32.bxor(4919,4919),bit32.bxor(4901,4919))local _lI140108=Instance.new((function()local _t={15,59,40,36,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI140108.Position=UDim2.new(bit32.bxor(4919,4919),bit32.bxor(4919,4919),bit32.bxor(4919,4919),bit32.bxor(4911,4919))_lI140108.Size=UDim2.new(bit32.bxor(4918,4919),bit32.bxor(4919,4919),bit32.bxor(4919,4919),bit32.bxor(4947,4919))_lI140108.BackgroundTransparency=bit32.bxor(4918,4919)_lI140108.Parent=_lI13v103 local _lI141109=Instance.new((function()local _t={28,0,14,59,32,45,5,40,48,38,60,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),_lI140108)_lI141109.CellSize=UDim2.new(bit32.bxor(4919,4919),bit32.bxor(5029,4919),bit32.bxor(4919,4919),bit32.bxor(4899,4919))_lI141109.CellPadding=UDim2.new(bit32.bxor(4919,4919),bit32.bxor(4913,4919),bit32.bxor(4919,4919),bit32.bxor(4919,4919))_lI141109.SortOrder=Enum.SortOrder.LayoutOrder local _lI142110={(function()local _t={8,32,36,37,38,42,34}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={31,32,58,60,40,37,105,102,105,12,26,25}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={1,25,105,13,32,58,57,37,40,48}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={2,32,37,37,105,26,38,60,39,45,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={4,60,37,61,32,105,2,32,37,37}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={26,61,59,44,40,34,105,1,28,13}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={11,60,39,39,48,1,38,57}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={10,59,38,58,58,33,40,32,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={0,39,61,44,59,47,40,42,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),}local _lI143111={}for _lI189261,_lI155149 in ipairs(_lI142110)do local _lI13y106=Instance.new((function()local _t={29,44,49,61,5,40,43,44,37}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI13y106.LayoutOrder=_lI189261 _lI13y106.BackgroundTransparency=bit32.bxor(4918,4919)_lI13y106.Font=Enum.Font.SourceSansSemibold _lI13y106.TextSize=bit32.bxor(4903,4919)_lI13y106.TextXAlignment=Enum.TextXAlignment.Left _lI13y106.TextColor3=Color3.fromRGB(bit32.bxor(5025,4919),bit32.bxor(5040,4919),bit32.bxor(5015,4919))_lI13y106.Text=(function()local _t={171,222,194,105}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)().._lI12945(_lI155149)_lI13y106.Parent=_lI140108 _lI143111[_lI189261]={label=_lI13y106,name=_lI12945(_lI155149),done=false}end local _lI144112=pcall(function()return Drawing.new end)local _lI145113=(type(writefile)==(function()local _t={47,60,39,42,61,32,38,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())and(type(readfile)==(function()local _t={47,60,39,42,61,32,38,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())local _lI146114=(type(gethui)==(function()local _t={47,60,39,42,61,32,38,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())local function _lI147115(_lI148116)return _lI148116 and _lI12945((function()local _t={6,2}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())or _lI12945((function()local _t={7,6}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())end local _lI149117=_lI13w104(bit32.bxor(5043,4919),bit32.bxor(4901,4919))_lI149117.Text=(function()local _t={13,59,40,62,32,39,46,115,105}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)().._lI147115(_lI144112)..(function()local _t={105,105,171,201,235,105,105}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)().._lI12945((function()local _t={26,40,63,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())..(function()local _t={115,105}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)().._lI147115(_lI145113)..(function()local _t={105,105,171,201,235,105,105,14,28,0,115,105}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)().._lI147115(_lI146114)_lI149117.TextColor3=(_lI144112 and _lI145113 and _lI146114)and _lI11l21 or Color3.fromRGB(bit32.bxor(5064,4919),bit32.bxor(5001,4919),bit32.bxor(4943,4919))local _lI14a118=bit32.bxor(4919,4919)pcall(function()if isfile and isfile((function()local _t={10,37,40,60,45,44,1,60,43,22,43,44,58,61,103,61,49,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())then _lI14a118=tonumber(readfile((function()local _t={10,37,40,60,45,44,1,60,43,22,43,44,58,61,103,61,49,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()))or bit32.bxor(4919,4919)end end)local _lI14b119=_lI13w104(bit32.bxor(5037,4919),bit32.bxor(4901,4919))local _lI14c120=_lI13w104(bit32.bxor(4999,4919),bit32.bxor(4867,4919))_lI14c120.Text=_lI12945((function()local _t={13,44,47,40,60,37,61,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())..(function()local _t={115,105,30,40,37,37,42,33,44,42,34,105,6,7,105,105,171,201,235,105,105,1,25,105,6,7,105,105,171,201,235,105,105}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)().._lI12945((function()local _t={2,32,37,37,105,26,38,60,39,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())..(function()local _t={115,105}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()..#_lI12e50..(function()local _t={105}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)().._lI12945((function()local _t={58,38,60,39,45,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())..(function()local _t={67,8,60,61,38,5,38,40,45,115,105}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()..(_lI12s64 or _lI12945((function()local _t={39,38,39,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()))_lI14c120.TextColor3=Color3.fromRGB(bit32.bxor(5001,4919),bit32.bxor(5021,4919),bit32.bxor(5108,4919))local _lI14d121=Instance.new((function()local _t={29,44,49,61,5,40,43,44,37}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI14d121.AnchorPoint=Vector2.new(0.5,bit32.bxor(4918,4919))_lI14d121.Position=UDim2.new(0.5,bit32.bxor(4919,4919),bit32.bxor(4918,4919),-bit32.bxor(4921,4919))_lI14d121.Size=UDim2.new(bit32.bxor(4919,4919),bit32.bxor(4415,4919),bit32.bxor(4919,4919),bit32.bxor(4885,4919))_lI14d121.BackgroundTransparency=bit32.bxor(4918,4919)_lI14d121.Font=Enum.Font.GothamMedium _lI14d121.TextSize=bit32.bxor(4921,4919)_lI14d121.TextWrapped=true _lI14d121.TextColor3=Color3.fromRGB(bit32.bxor(5084,4919),bit32.bxor(5088,4919),bit32.bxor(5084,4919))_lI14d121.TextTransparency=bit32.bxor(4918,4919)_lI14d121.Text=""_lI14d121.ZIndex=bit32.bxor(4917,4919)_lI14d121.Parent=_lI13d85 local _lI14e122=true local function _lI14f123(_lI12r63)local _lI14g124={}for _lI189261=bit32.bxor(4918,4919),_lI12r63 do _lI14g124[_lI189261]=_lI189261 end for _lI189261=_lI12r63,bit32.bxor(4917,4919),-bit32.bxor(4918,4919)do local _lI14h125=math.random(bit32.bxor(4918,4919),_lI189261)_lI14g124[_lI189261],_lI14g124[_lI14h125]=_lI14g124[_lI14h125],_lI14g124[_lI189261]end return _lI14g124 end task.spawn(function()local _lI14g124=_lI14f123(#_lI12l57)local _lI14i126=bit32.bxor(4918,4919)while _lI14e122 and _lI13b83.Parent do _lI14d121.Text=_lI12l57[_lI14g124[_lI14i126]]_lI1144:Create(_lI14d121,TweenInfo.new(0.35),{TextTransparency=bit32.bxor(4919,4919)}):Play()task.wait(2.5)if not _lI14e122 then break end _lI1144:Create(_lI14d121,TweenInfo.new(0.35),{TextTransparency=bit32.bxor(4918,4919)}):Play()task.wait(0.4)_lI14i126=_lI14i126%#_lI14g124+bit32.bxor(4918,4919)end end)task.spawn(function()local _lI14g124=_lI14f123(#_lI12m58)local _lI14i126=bit32.bxor(4918,4919)while _lI14e122 and _lI13b83.Parent do _lI13p97.Text=_lI12m58[_lI14g124[_lI14i126]]_lI14i126=_lI14i126%#_lI14g124+bit32.bxor(4918,4919)task.wait(1.3)end end)local _lI14j127,soundsLoaded=bit32.bxor(4919,4919),bit32.bxor(4919,4919)local _lI14l129,imagesLoaded=bit32.bxor(4919,4919),bit32.bxor(4919,4919)local _lI14n131=false task.spawn(function()local _lI14o132,seen={},{}local function _lI14q134(_lI12u66)if not _lI14p133[_lI12u66]then _lI14p133[_lI12u66]=true table.insert(_lI14o132,_lI12u66)end end for _,_lI12u66 in ipairs(_lI12b47)do _lI14q134(_lI12u66)end for _,_lI12u66 in pairs(_lI12f51)do _lI14q134(_lI12u66)end _lI14q134(_lI12c48)_lI14q134(_lI12d49)local _lI14r135={}for _,_lI12u66 in ipairs(_lI14o132)do local _lI12642=Instance.new((function()local _t={26,38,60,39,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI12642.SoundId=(function()local _t={59,43,49,40,58,58,44,61,32,45,115,102,102}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)().._lI12u66 _lI12642.Volume=0.02 _lI12642.Parent=_lI1155 table.insert(_lI14r135,_lI12642)end local _lI14s136={_lI11n23}for _,_lI148116 in pairs(_lI12n59)do table.insert(_lI14s136,_lI148116)end for _,_lI148116 in pairs(_lI12o60)do table.insert(_lI14s136,_lI148116)end _lI14j127=#_lI14r135 _lI14l129=#_lI14s136 pcall(function()_lI1177:PreloadAsync(_lI14s136,function()_lI14m130=math.min(_lI14m130+bit32.bxor(4918,4919),_lI14l129)end)end)_lI14m130=_lI14l129 pcall(function()_lI1177:PreloadAsync(_lI14r135,function()_lI14k128=math.min(_lI14k128+bit32.bxor(4918,4919),_lI14j127)end)end)_lI14k128=_lI14j127 for _,_lI12642 in ipairs(_lI14r135)do pcall(function()_lI12642:Play()end)task.wait(0.12)pcall(function()_lI12642:Stop()end)_lI12642:Destroy()end _lI14n131=true end)local _lI12x69=tick()local _lI14t137=false local _lI14u138=_lI1111.RenderStepped:Connect(function(_lI14v139)local _lI14w140=tick()local _lI14x141=_lI14w140-_lI12x69 _lI13m94.Rotation=(_lI13m94.Rotation+_lI14v139*bit32.bxor(5099,4919))%bit32.bxor(4703,4919)_lI13l93.BackgroundTransparency=0.78+math.sin(_lI14w140*bit32.bxor(4916,4919))*0.1 local _lI14y142=_lI14t137 and bit32.bxor(4918,4919)or math.clamp(_lI14x141/_lI11q26,bit32.bxor(4919,4919),0.97)_lI13r99.Size=UDim2.new(_lI14y142,bit32.bxor(4919,4919),bit32.bxor(4918,4919),bit32.bxor(4919,4919))_lI13t101.Position=UDim2.new(_lI14y142,bit32.bxor(4919,4919),0.5,bit32.bxor(4919,4919))_lI13s100.Position=UDim2.new(bit32.bxor(4919,4919),((_lI14w140*bit32.bxor(4995,4919))%bit32.bxor(4635,4919))-bit32.bxor(4895,4919),bit32.bxor(4919,4919),bit32.bxor(4919,4919))_lI13u102.Text=math.floor(_lI14y142*bit32.bxor(4947,4919))..(function()local _t={108}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()for _,_lI13f87 in ipairs(_lI13e86)do _lI13f87.y+=_lI13f87.speed*_lI14v139 if _lI13f87.y>1.08 then _lI13f87.y=-0.08 _lI13f87.x=math.random()end _lI13f87.obj.Position=UDim2.new(_lI13f87.x+math.sin(_lI14w140*1.5+_lI13f87.phase)*_lI13f87.sway,bit32.bxor(4919,4919),_lI13f87.y,bit32.bxor(4919,4919))end _lI13z107.Text=_lI12945((function()local _t={26,38,60,39,45,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())..(function()local _t={105}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)().._lI14k128..(function()local _t={102}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)().._lI14j127..(function()local _t={105,105,171,201,235,105,105}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)().._lI12945((function()local _t={0,36,40,46,44,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())..(function()local _t={105}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)().._lI14m130..(function()local _t={102}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)().._lI14l129 _lI14b119.Text=_lI12945((function()local _t={27,44,42,38,59,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())..(function()local _t={115,105}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)().._lI14a118..(function()local _t={105,105,171,201,235,105,105}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)().._lI12945((function()local _t={25,37,40,48,44,59,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())..(function()local _t={115,105}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()..#_lI1100:GetPlayers()for _lI189261,it in ipairs(_lI143111)do if not it.done then local _lI14z143 if _lI189261<#_lI143111 then _lI14z143=_lI14x141>=(_lI189261/#_lI143111)*_lI11q26*0.75 else _lI14z143=_lI13880 and _lI14x141>=_lI11q26*0.8 end if _lI14z143 then it.done=true it.label.Text=(function()local _t={171,213,221,105}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()..it.name it.label.TextColor3=_lI11l21 end end end end)while(tick()-_lI12x69<_lI11q26)or((not _lI14n131 or not _lI13880)and tick()-_lI12x69<_lI11q26+bit32.bxor(4910,4919))do task.wait(0.1)if tick()-_lI12x69>_lI11q26 and not(_lI14n131 and _lI13880)then _lI14e122=false _lI13p97.Text=_lI12945((function()local _t={8,37,36,38,58,61,105,61,33,44,59,44,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())end end _lI14e122=false if _lI13678 then _lI13p97.Text=_lI12945((function()local _t={30,40,59,36,32,39,46,105,60,57,105,27,40,48,47,32,44,37,45,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())pcall(function()_lI13678:SetVisibility(false)end)task.wait(0.35)pcall(function()_lI13678:SetVisibility(true)end)task.wait(0.35)end _lI14t137=true _lI13p97.Text=_lI12945((function()local _t={13,38,39,44,104}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI14d121.Text=_lI12945((function()local _t={8,37,37,105,45,38,39,44,101,105,58,62,44,44,61,32,44,103,105,14,38,105,33,40,63,44,105,47,60,39,55}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI14d121.TextTransparency=bit32.bxor(4919,4919)task.wait(0.5)_lI12z71(1.5)_lI1144:Create(_lI13m94,TweenInfo.new(0.55,Enum.EasingStyle.Back,Enum.EasingDirection.In),{Size=UDim2.new(2.6,bit32.bxor(4919,4919),2.6,bit32.bxor(4919,4919)),}):Play()_lI1144:Create(_lI13l93,TweenInfo.new(0.55),{Size=UDim2.new(bit32.bxor(4915,4919),bit32.bxor(4919,4919),bit32.bxor(4915,4919),bit32.bxor(4919,4919)),BackgroundTransparency=bit32.bxor(4918,4919),}):Play()_lI1144:Create(_lI13d85,TweenInfo.new(0.5,Enum.EasingStyle.Quad,Enum.EasingDirection.In,bit32.bxor(4919,4919),false,0.15),{GroupTransparency=bit32.bxor(4918,4919),}):Play()task.wait(0.75)_lI14u138:Disconnect()_lI13b83:Destroy()_lI13981=true end)task.spawn(function()local _lI12137,res=pcall(function()return loadstring(game:HttpGet((function()local _t={33,61,61,57,58,115,102,102,58,32,59,32,60,58,103,36,44,39,60,102,59,40,48,47,32,44,37,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()))()end)if _lI12137 and _lI150144 then _lI13678=_lI150144 else _lI13779=true warn((function()local _t={10,37,40,60,45,44,105,1,60,43,115,105,42,38,60,37,45,105,39,38,61,105,37,38,40,45,105,27,40,48,47,32,44,37,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())end end)while not _lI13678 and not _lI13779 do task.wait(0.05)end if not _lI13678 then return end local _lI151145={Aimlock=false,Priority=(function()local _t={13,44,47,40,60,37,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),Smoothness=bit32.bxor(4919,4919),UseFOV=false,FOV=bit32.bxor(5119,4919),WallCheck=true,TeamCheck=false,TargetPart=(function()local _t={1,44,40,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),FovColor=_lI11l21,FovRGB=false,ESP=false,Highlights=false,Chams=false,Box=false,Line=false,Tracers=false,Arrows=false,ESPColor=_lI11l21,ESPRGB=false,HP=true,HPText=true,HPHearts=false,Crosshair=false,CrosshairStyle=(function()local _t={6,39,44,105,25,32,44,42,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),CrosshairSize=bit32.bxor(4905,4919),KillSound=true,KillSoundSelected=table.clone(_lI12e50),KillSoundVolume=bit32.bxor(4918,4919),MultiKill=false,MultiWindow=bit32.bxor(4914,4919),StreakHUD=false,Bhop=false,BhopStyle=(function()local _t={10,40,37,37,105,38,47,105,13,60,61,48}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),BhopMode=(function()local _t={8,60,61,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),BhopGain=bit32.bxor(4917,4919),BhopMax=bit32.bxor(4895,4919),IconFade=true,PerfHUD=false,IgnoreFriends=false,IgnoreList={},Prediction=false,PredStrength=bit32.bxor(4918,4919),ESPName=false,ESPDistance=false,Skeleton=false,CamFOVOn=false,CamFOV=bit32.bxor(4977,4919),Fly=false,FlySpeed=bit32.bxor(4875,4919),SpeedOn=false,SpeedVal=bit32.bxor(4887,4919),InfJump=false,Noclip=false,AntiAFK=false,}local function _lI152146()return Color3.fromHSV((tick()%bit32.bxor(4914,4919))/bit32.bxor(4914,4919),bit32.bxor(4918,4919),bit32.bxor(4918,4919))end local function _lI153147()local _lI154148={}for _,_lI155149 in ipairs(_lI151145.KillSoundSelected)do if _lI12f51[_lI155149]then table.insert(_lI154148,_lI155149)end end if#_lI154148==bit32.bxor(4919,4919)then return nil end local _lI155149=_lI154148[math.random(bit32.bxor(4918,4919),#_lI154148)]return _lI12f51[_lI155149],_lI12g52[_lI155149]end local _lI156150=Instance.new((function()local _t={26,42,59,44,44,39,14,60,32}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI156150.Name=(function()local _t={10,37,40,60,45,44,1,60,43,15,6,31}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()_lI156150.ResetOnSpawn=false _lI156150.IgnoreGuiInset=true _lI156150.Parent=_lI11c12:WaitForChild((function()local _t={25,37,40,48,44,59,14,60,32}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())local _lI157151=Instance.new((function()local _t={15,59,40,36,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI157151.AnchorPoint=Vector2.new(0.5,0.5)_lI157151.Position=UDim2.new(0.5,bit32.bxor(4919,4919),0.5,bit32.bxor(4919,4919))_lI157151.Size=UDim2.new(bit32.bxor(4919,4919),_lI151145.FOV*bit32.bxor(4917,4919),bit32.bxor(4919,4919),_lI151145.FOV*bit32.bxor(4917,4919))_lI157151.BackgroundTransparency=bit32.bxor(4918,4919)_lI157151.Visible=false _lI157151.Parent=_lI156150 Instance.new((function()local _t={28,0,10,38,59,39,44,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),_lI157151).CornerRadius=UDim.new(bit32.bxor(4918,4919),bit32.bxor(4919,4919))local _lI158152=Instance.new((function()local _t={28,0,26,61,59,38,34,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),_lI157151)_lI158152.Color=_lI11l21 _lI158152.Thickness=1.5 local function _lI159153()_lI157151.Visible=_lI151145.Aimlock and _lI151145.UseFOV end local _lI15a154=Instance.new((function()local _t={26,42,59,44,44,39,14,60,32}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI15a154.Name=(function()local _t={10,37,40,60,45,44,1,60,43,10,59,38,58,58,33,40,32,59,14,60,32}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()_lI15a154.ResetOnSpawn=false _lI15a154.IgnoreGuiInset=true _lI15a154.DisplayOrder=bit32.bxor(13351,4919)_lI15a154.ZIndexBehavior=Enum.ZIndexBehavior.Global local _lI15b155=pcall(function()_lI15a154.Parent=_lI13476()end)if not _lI15b155 or not _lI15a154.Parent then _lI15a154.Parent=_lI11c12:WaitForChild((function()local _t={25,37,40,48,44,59,14,60,32}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())end local _lI15c156=Instance.new((function()local _t={0,36,40,46,44,5,40,43,44,37}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI15c156.Name=(function()local _t={10,37,40,60,45,44,1,60,43,10,59,38,58,58,33,40,32,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()_lI15c156.AnchorPoint=Vector2.new(0.5,0.5)_lI15c156.Position=UDim2.new(0.5,bit32.bxor(4919,4919),0.5,bit32.bxor(4919,4919))_lI15c156.BackgroundTransparency=bit32.bxor(4918,4919)_lI15c156.ScaleType=Enum.ScaleType.Fit _lI15c156.ZIndex=bit32.bxor(4947,4919)_lI15c156.Visible=false _lI15c156.Image=_lI12n59[_lI151145.CrosshairStyle]_lI15c156.Size=UDim2.new(bit32.bxor(4919,4919),_lI151145.CrosshairSize,bit32.bxor(4919,4919),_lI151145.CrosshairSize)_lI15c156.Parent=_lI15a154 local function _lI15d157()_lI15c156.Image=_lI12n59[_lI151145.CrosshairStyle]or""_lI15c156.Size=UDim2.new(bit32.bxor(4919,4919),_lI151145.CrosshairSize,bit32.bxor(4919,4919),_lI151145.CrosshairSize)_lI15c156.Visible=_lI151145.Crosshair end local _lI15e158=Instance.new((function()local _t={15,59,40,36,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI15e158.Name=(function()local _t={10,37,40,60,45,44,1,60,43,25,44,59,47}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()_lI15e158.AnchorPoint=Vector2.new(0.5,bit32.bxor(4919,4919))_lI15e158.Position=UDim2.new(0.5,bit32.bxor(4919,4919),bit32.bxor(4919,4919),bit32.bxor(4927,4919))_lI15e158.Size=UDim2.new(bit32.bxor(4919,4919),bit32.bxor(5021,4919),bit32.bxor(4919,4919),bit32.bxor(4909,4919))_lI15e158.BackgroundColor3=Color3.fromRGB(bit32.bxor(4910,4919),bit32.bxor(4910,4919),bit32.bxor(4887,4919))_lI15e158.BackgroundTransparency=0.25 _lI15e158.BorderSizePixel=bit32.bxor(4919,4919)_lI15e158.Visible=false _lI15e158.Parent=_lI15a154 Instance.new((function()local _t={28,0,10,38,59,39,44,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),_lI15e158).CornerRadius=UDim.new(bit32.bxor(4919,4919),bit32.bxor(4925,4919))local _lI15f159=Instance.new((function()local _t={28,0,26,61,59,38,34,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),_lI15e158)_lI15f159.Color=_lI11l21 _lI15f159.Thickness=1.2 local _lI15g160=Instance.new((function()local _t={29,44,49,61,5,40,43,44,37}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI15g160.BackgroundTransparency=bit32.bxor(4918,4919)_lI15g160.Size=UDim2.new(bit32.bxor(4918,4919),bit32.bxor(4919,4919),bit32.bxor(4918,4919),bit32.bxor(4919,4919))_lI15g160.Font=Enum.Font.GothamBold _lI15g160.TextSize=bit32.bxor(4922,4919)_lI15g160.RichText=true _lI15g160.TextColor3=Color3.new(bit32.bxor(4918,4919),bit32.bxor(4918,4919),bit32.bxor(4918,4919))_lI15g160.Text=(function()local _t={15,25,26,105,100,100,105,105,25,32,39,46,105,100,100,105,36,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()_lI15g160.Parent=_lI15e158 local function _lI15h161()local _lI12137,v=pcall(function()return _lI1199.Network.ServerStatsItem[(function()local _t={13,40,61,40,105,25,32,39,46}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]:GetValue()end)if _lI12137 and _lI148116 then return math.floor(_lI148116+0.5)end local _lI15i162,p=pcall(function()return _lI11c12:GetNetworkPing()end)if _lI15i162 and _lI14y142 then return math.floor(_lI14y142*bit32.bxor(5351,4919)+0.5)end return bit32.bxor(4919,4919)end local _lI15j163=bit32.bxor(4919,4919)local _lI15k164=bit32.bxor(4919,4919)local function _lI15l165()_lI15e158.Visible=_lI151145.PerfHUD if not _lI151145.PerfHUD then return end local _lI15m166=_lI15h161()local _lI15n167=_lI15k164>=bit32.bxor(4869,4919)and(function()local _t={112,121,101,123,124,124,101,120,125,121}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()or(_lI15k164>=bit32.bxor(4905,4919)and(function()local _t={123,124,124,101,123,120,121,101,112,121}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()or(function()local _t={123,124,124,101,120,121,121,101,120,121,121}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())local _lI15o168=_lI15m166<=bit32.bxor(4967,4919)and(function()local _t={112,121,101,123,124,124,101,120,125,121}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()or(_lI15m166<=bit32.bxor(5025,4919)and(function()local _t={123,124,124,101,123,120,121,101,112,121}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()or(function()local _t={123,124,124,101,120,121,121,101,120,121,121}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI15g160.Text=string.format((function()local _t={117,47,38,39,61,105,42,38,37,38,59,116,107,59,46,43,97,108,58,96,107,119,15,25,26,105,108,45,117,102,47,38,39,61,119,105,105,105,117,47,38,39,61,105,42,38,37,38,59,116,107,59,46,43,97,108,58,96,107,119,25,32,39,46,105,108,45,105,36,58,117,102,47,38,39,61,119}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),_lI15n167,_lI15k164,_lI15o168,_lI15m166)end do local _lI15p169,acc=bit32.bxor(4919,4919),bit32.bxor(4919,4919)_lI11j19(_lI1111.RenderStepped:Connect(function(_lI14v139)_lI15p169+=bit32.bxor(4918,4919)_lI15q170+=_lI14v139 if _lI15q170>=0.5 then _lI15k164=math.floor(_lI15p169/_lI15q170+0.5)_lI15p169,acc=bit32.bxor(4919,4919),bit32.bxor(4919,4919)_lI15j163=_lI15h161()if _lI151145.PerfHUD then _lI15l165()end end end))end local _lI15r171=(function()local _t={10,37,40,60,45,44,1,60,43,22,43,44,58,61,103,61,49,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()local _lI15s172=bit32.bxor(4919,4919)local _lI15t173=bit32.bxor(4919,4919)local _lI15u174=bit32.bxor(4919,4919)local _lI15v175=bit32.bxor(4919,4919)local _lI15w176=bit32.bxor(4919,4919)local _lI15x177=bit32.bxor(4919,4919)local _lI15y178=nil local _lI15z179=nil pcall(function()if isfile and isfile(_lI15r171)then _lI15t173=tonumber(readfile(_lI15r171))or bit32.bxor(4919,4919)end end)local function _lI160180()pcall(function()if writefile then writefile(_lI15r171,tostring(_lI15t173))end end)end local _lI161181=Instance.new((function()local _t={15,59,40,36,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI161181.Name=(function()local _t={10,37,40,60,45,44,1,60,43,26,61,59,44,40,34}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()_lI161181.AnchorPoint=Vector2.new(bit32.bxor(4918,4919),bit32.bxor(4919,4919))_lI161181.Position=UDim2.new(bit32.bxor(4918,4919),-bit32.bxor(4923,4919),bit32.bxor(4919,4919),bit32.bxor(4923,4919))_lI161181.Size=UDim2.new(bit32.bxor(4919,4919),bit32.bxor(4971,4919),bit32.bxor(4919,4919),bit32.bxor(4967,4919))_lI161181.BackgroundColor3=Color3.fromRGB(bit32.bxor(4910,4919),bit32.bxor(4910,4919),bit32.bxor(4887,4919))_lI161181.BackgroundTransparency=0.25 _lI161181.BorderSizePixel=bit32.bxor(4919,4919)_lI161181.Visible=false _lI161181.Parent=_lI15a154 Instance.new((function()local _t={28,0,10,38,59,39,44,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),_lI161181).CornerRadius=UDim.new(bit32.bxor(4919,4919),bit32.bxor(4923,4919))local _lI162182=Instance.new((function()local _t={28,0,26,61,59,38,34,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),_lI161181)_lI162182.Color=_lI11l21 _lI162182.Thickness=1.5 local function _lI163183(_lI13x105,_lI164184)local _lI13y106=Instance.new((function()local _t={29,44,49,61,5,40,43,44,37}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI13y106.BackgroundTransparency=bit32.bxor(4918,4919)_lI13y106.Position=UDim2.new(bit32.bxor(4919,4919),bit32.bxor(4923,4919),bit32.bxor(4919,4919),_lI13x105)_lI13y106.Size=UDim2.new(bit32.bxor(4918,4919),-bit32.bxor(4911,4919),bit32.bxor(4919,4919),bit32.bxor(4897,4919))_lI13y106.Font=Enum.Font.GothamBold _lI13y106.TextSize=bit32.bxor(4902,4919)_lI13y106.TextXAlignment=Enum.TextXAlignment.Left _lI13y106.TextColor3=_lI164184 _lI13y106.Parent=_lI161181 return _lI13y106 end local _lI165185=_lI163183(bit32.bxor(4914,4919),Color3.new(bit32.bxor(4918,4919),bit32.bxor(4918,4919),bit32.bxor(4918,4919)))local _lI166186=_lI163183(bit32.bxor(4907,4919),_lI11l21)local _lI167187=_lI163183(bit32.bxor(4868,4919),Color3.fromRGB(bit32.bxor(5064,4919),bit32.bxor(5119,4919),bit32.bxor(4967,4919)))local function _lI168188()_lI165185.Text=(function()local _t={2,115,105}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)().._lI15s172 _lI166186.Text=(function()local _t={27,115,105}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)().._lI15t173 _lI167187.Text=(function()local _t={26,115,105}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)().._lI15u174 _lI161181.Visible=_lI151145.StreakHUD end _lI168188()local function _lI169189(_lI14y142)local _lI16a190=_lI14y142 and _lI14y142.Team return _lI16a190~=nil and string.find(string.lower(_lI16a190.Name),(function()local _t={37,38,43,43,48}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())~=nil end local function _lI16b191()local _lI16c192=_lI11c12.Character local _lI16d193=_lI16c192 and _lI16c192:FindFirstChildOfClass((function()local _t={1,60,36,40,39,38,32,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())return(not _lI16d193)or _lI16d193.Health<=bit32.bxor(4919,4919)end local function _lI16e194(_lI16f195)if _lI16b191()then return true end if _lI169189(_lI11c12)then return true end if _lI16f195 and _lI169189(_lI16f195)then return true end return false end local function _lI16g196(_lI16c192)local _lI16d193=_lI16c192:WaitForChild((function()local _t={1,60,36,40,39,38,32,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),bit32.bxor(4914,4919))if not _lI16d193 then return end _lI16d193.Died:Connect(function()_lI15s172=bit32.bxor(4919,4919)_lI15v175=bit32.bxor(4919,4919)_lI168188()end)end if _lI11c12.Character then task.spawn(_lI16g196,_lI11c12.Character)end _lI11j19(_lI11c12.CharacterAdded:Connect(_lI16g196))local function _lI16h197(_lI16f195)if _lI16e194(_lI16f195)then return end local _lI14w140=tick()if _lI14w140-_lI15x177<0.4 then return end _lI15x177=_lI14w140 _lI15s172+=bit32.bxor(4918,4919)if _lI15s172>_lI15u174 then _lI15u174=_lI15s172 end if _lI15s172>_lI15t173 then _lI15t173=_lI15s172 _lI160180()end _lI168188()if _lI151145.MultiKill then if _lI15v175>=bit32.bxor(4918,4919)and(_lI14w140-_lI15w176)<=_lI151145.MultiWindow then _lI15v175+=bit32.bxor(4918,4919)else _lI15v175=bit32.bxor(4918,4919)end _lI15w176=_lI14w140 if _lI15v175==bit32.bxor(4917,4919)then _lI12t65(_lI12c48,_lI151145.KillSoundVolume)return elseif _lI15v175>=bit32.bxor(4916,4919)then _lI12t65(_lI12d49,_lI151145.KillSoundVolume)return end end if _lI151145.KillSound then local _lI12u66,startAt=_lI153147()if _lI12u66 then _lI12t65(_lI12u66,_lI151145.KillSoundVolume,_lI12w68)end end end local function _lI16i198()local _lI16d193,plr=_lI15y178,_lI15z179 _lI15y178,lockedPlr=nil,nil if _lI16d193 and _lI16d193.Health<=bit32.bxor(4919,4919)then _lI16h197(_lI16j199)end end local _lI16k200=nil local _lI16l201={}local _lI16m202=RaycastParams.new()_lI16m202.FilterType=Enum.RaycastFilterType.Exclude local _lI16n203=RaycastParams.new()_lI16n203.FilterType=Enum.RaycastFilterType.Exclude local function _lI16o204(_lI16p205)if not _lI151145.WallCheck then return true end _lI16m202.FilterDescendantsInstances={_lI11c12.Character,_lI16p205.Parent}local _lI16q206=_lI11d13.CFrame.Position return workspace:Raycast(_lI16q206,_lI16p205.Position-_lI16q206,_lI16m202)==nil end local function _lI16r207(_lI16p205)if _lI151145.UseFOV then local _lI16s208,onScreen=_lI11d13:WorldToViewportPoint(_lI16p205.Position)if not _lI16t209 or _lI16s208.Z<bit32.bxor(4919,4919)then return nil end local _lI16u210=_lI11d13.ViewportSize local _lI16v211=(Vector2.new(_lI16s208.X,_lI16s208.Y)-Vector2.new(_lI16u210.X/bit32.bxor(4917,4919),_lI16u210.Y/bit32.bxor(4917,4919))).Magnitude if _lI16v211>_lI151145.FOV then return nil end return _lI16v211 else local _lI16w212=(_lI16p205.Position-_lI11d13.CFrame.Position).Unit return math.deg(math.acos(math.clamp(_lI11d13.CFrame.LookVector:Dot(_lI16w212),-bit32.bxor(4918,4919),bit32.bxor(4918,4919))))end end local function _lI16x213(_lI16p205)if _lI151145.UseFOV then return _lI16r207(_lI16p205)~=nil end return true end local function _lI16y214(_lI16p205)local _lI16w212=(_lI16p205.Position-_lI11d13.CFrame.Position).Unit return math.deg(math.acos(math.clamp(_lI11d13.CFrame.LookVector:Dot(_lI16w212),-bit32.bxor(4918,4919),bit32.bxor(4918,4919))))end local function _lI16z215(_lI16c192)local _lI170216=_lI12p61[_lI151145.TargetPart]or _lI12p61.Head local _lI171217,look=_lI11d13.CFrame.Position,_lI11d13.CFrame.LookVector local _lI173219,bestDot=nil,-bit32.bxor(4917,4919)for _,_lI12r63 in ipairs(_lI170216)do local _lI16p205=_lI16c192:FindFirstChild(_lI12r63)if _lI16p205 and _lI16p205:IsA((function()local _t={11,40,58,44,25,40,59,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())then local _lI16w212=_lI16p205.Position-_lI171217 local _lI175221=_lI16w212.Magnitude>bit32.bxor(4919,4919)and _lI172218:Dot(_lI16w212.Unit)or bit32.bxor(4918,4919)if _lI175221>_lI174220 then _lI174220,bestPart=_lI175221,_lI16p205 end end end return _lI173219 end local _lI176222={}local function _lI177223(_lI14y142)task.spawn(function()local _lI12137,res=pcall(function()return _lI11c12:IsFriendsWith(_lI14y142.UserId)end)_lI176222[_lI14y142.UserId]=(_lI12137 and _lI150144)and true or false end)end local function _lI178224()for _,_lI14y142 in ipairs(_lI1100:GetPlayers())do if _lI14y142~=_lI11c12 then _lI177223(_lI14y142)end end end local function _lI179225(_lI14y142)if _lI151145.IgnoreList[_lI14y142.Name]then return true end if _lI151145.IgnoreFriends and _lI176222[_lI14y142.UserId]then return true end return false end _lI11j19(_lI1100.PlayerAdded:Connect(_lI177223))_lI178224()local function _lI17a226(_lI14y142)if _lI14y142==_lI11c12 or not _lI14y142.Character then return nil end if _lI179225(_lI14y142)then return nil end if _lI151145.TeamCheck and _lI11c12.Team~=nil and _lI14y142.Team==_lI11c12.Team then return nil end local _lI16d193=_lI14y142.Character:FindFirstChildOfClass((function()local _t={1,60,36,40,39,38,32,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())local _lI16p205=_lI16z215(_lI14y142.Character)if _lI16d193 and _lI16d193.Health>bit32.bxor(4919,4919)and _lI16p205 then return _lI16p205 end return nil end local function _lI17b227()if _lI16k200 and _lI16k200.Parent then local _lI14y142=_lI1100:GetPlayerFromCharacter(_lI16k200.Parent)local _lI16p205=_lI14y142 and _lI17a226(_lI14y142)if _lI16p205 and _lI16o204(_lI16p205)then if not _lI151145.UseFOV or _lI16r207(_lI16p205)then _lI16k200=_lI16p205 return _lI16p205 end end end local _lI17c228,bestScore=nil,math.huge for _,_lI14y142 in ipairs(_lI1100:GetPlayers())do local _lI16p205=_lI17a226(_lI14y142)if _lI16p205 then local _lI12642=_lI16r207(_lI16p205)if _lI12642 and _lI12642<_lI17d229 and _lI16o204(_lI16p205)then _lI17d229,closest=_lI12642,_lI16p205 end end end _lI16k200=_lI17c228 return _lI17c228 end local function _lI17e230()local _lI16q206=_lI11d13.CFrame.Position local _lI17f231=_lI11c12.Character and _lI11c12.Character:FindFirstChild((function()local _t={1,60,36,40,39,38,32,45,27,38,38,61,25,40,59,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())if _lI17f231 then _lI16q206=_lI17f231.Position end local _lI17c228,bestD=nil,math.huge for _,_lI14y142 in ipairs(_lI1100:GetPlayers())do local _lI16p205=_lI17a226(_lI14y142)if _lI16p205 and _lI16x213(_lI16p205)and _lI16o204(_lI16p205)then local _lI16v211=(_lI16p205.Position-_lI16q206).Magnitude if _lI16v211<_lI17g232 then _lI17g232,closest=_lI16v211,_lI16p205 end end end _lI16k200=_lI17c228 return _lI17c228 end local function _lI17h233()local _lI16q206,look=_lI11d13.CFrame.Position,_lI11d13.CFrame.LookVector _lI16n203.FilterDescendantsInstances=_lI11c12.Character and{_lI11c12.Character}or{}local _lI17i234=workspace:Raycast(_lI16q206,_lI172218*bit32.bxor(5351,4919),_lI16n203)local _lI17j235=_lI17i234 and _lI17i234.Instance:FindFirstAncestorOfClass((function()local _t={4,38,45,44,37}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())local _lI17k236=_lI17j235 and _lI1100:GetPlayerFromCharacter(_lI17j235)local _lI17c228,bestKey=nil,math.huge for _,_lI14y142 in ipairs(_lI1100:GetPlayers())do local _lI16p205=_lI17a226(_lI14y142)if _lI16p205 and _lI16x213(_lI16p205)and _lI16o204(_lI16p205)then local _lI17m238 if _lI14y142==_lI17k236 then _lI17m238=-bit32.bxor(4918,4919)else local _lI148116=_lI16p205.Position-_lI16q206 local _lI17n239=_lI148116:Dot(_lI172218)if _lI17n239>bit32.bxor(4919,4919)then _lI17m238=(_lI148116-_lI172218*_lI17n239).Magnitude else _lI17m238=1e5+_lI148116.Magnitude end end if _lI17m238<_lI17l237 then _lI17l237,closest=_lI17m238,_lI16p205 end end end _lI16k200=_lI17c228 return _lI17c228 end local function _lI17o240(_lI16p205)local _lI16s208,onScreen=_lI11d13:WorldToViewportPoint(_lI16p205.Position)if not(_lI16t209 and _lI16s208.Z>bit32.bxor(4919,4919))then return false end if _lI151145.UseFOV and _lI16r207(_lI16p205)==nil then return false end return _lI16o204(_lI16p205)end local function _lI17p241()local _lI14w140=tick()local _lI17q242={}for _,_lI14y142 in ipairs(_lI1100:GetPlayers())do local _lI16p205=_lI17a226(_lI14y142)if _lI16p205 and _lI17o240(_lI16p205)then _lI16l201[_lI14y142]=_lI16l201[_lI14y142]or _lI14w140 _lI17q242[_lI14y142]=_lI16p205 else _lI16l201[_lI14y142]=nil end end if _lI16k200 and _lI16k200.Parent then local _lI14y142=_lI1100:GetPlayerFromCharacter(_lI16k200.Parent)if _lI14y142 and _lI17q242[_lI14y142]then _lI16k200=_lI17q242[_lI14y142]return _lI16k200 end end local _lI17r243,pickKey=nil,math.huge for _lI14y142,_lI16p205 in pairs(_lI17q242)do local _lI17m238=_lI16l201[_lI14y142]+_lI16y214(_lI16p205)*1e-5 if _lI17m238<_lI17s244 then _lI17s244,pickPart=_lI17m238,_lI16p205 end end _lI16k200=_lI17r243 return _lI17r243 end local function _lI17t245()local _lI17u246=_lI151145.Priority if _lI17u246==(function()local _t={10,37,38,58,44,58,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()then return _lI17e230()elseif _lI17u246==(function()local _t={27,40,48,42,40,58,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()then return _lI17h233()elseif _lI17u246==(function()local _t={15,38,42,60,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()then return _lI17p241()end return _lI17b227()end local function _lI17v247(_lI16p205)local _lI16s208=_lI16p205.Position if not _lI151145.Prediction then return _lI16s208 end local _lI13d85=_lI16p205.Parent and _lI16p205.Parent:FindFirstChild((function()local _t={1,60,36,40,39,38,32,45,27,38,38,61,25,40,59,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())if not _lI13d85 then return _lI16s208 end local _lI148116=_lI13d85.AssemblyLinearVelocity local _lI16a190=math.clamp((_lI15j163/bit32.bxor(4319,4919))*_lI151145.PredStrength,bit32.bxor(4919,4919),0.5)return _lI16s208+Vector3.new(_lI148116.X,_lI148116.Y*0.4,_lI148116.Z)*_lI16a190 end _lI1111:BindToRenderStep((function()local _t={10,37,40,60,45,44,1,60,43,8,32,36}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),Enum.RenderPriority.Camera.Value+bit32.bxor(4918,4919),function()_lI158152.Color=_lI151145.FovRGB and _lI152146()or _lI151145.FovColor if not _lI151145.Aimlock then return end _lI11d13=workspace.CurrentCamera local _lI17w248=_lI17t245()local _lI17x249=_lI17w248 and _lI17w248.Parent and _lI17w248.Parent:FindFirstChildOfClass((function()local _t={1,60,36,40,39,38,32,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())or nil local _lI17y250=_lI17w248 and _lI17w248.Parent and _lI1100:GetPlayerFromCharacter(_lI17w248.Parent)or nil if _lI15y178 and _lI15y178~=_lI17x249 then _lI16i198()end _lI15y178,lockedPlr=_lI17x249,_lI17y250 if _lI17w248 then local _lI17z251=math.clamp(bit32.bxor(4918,4919)-_lI151145.Smoothness,0.03,bit32.bxor(4918,4919))local _lI180252=CFrame.new(_lI11d13.CFrame.Position,_lI17v247(_lI17w248))_lI11d13.CFrame=_lI11d13.CFrame:Lerp(_lI180252,_lI17z251)end end)local _lI181253,_lI182254 local _lI183255={up=false,down=false}local _lI184256=nil local _lI185257={}local _lI186258=Instance.new((function()local _t={15,59,40,36,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI186258.Name=(function()local _t={10,37,40,60,45,44,1,60,43,15,37,48,11,60,61,61,38,39,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()_lI186258.AnchorPoint=Vector2.new(bit32.bxor(4918,4919),0.5)_lI186258.Position=UDim2.new(bit32.bxor(4918,4919),-bit32.bxor(4903,4919),0.5,bit32.bxor(4919,4919))_lI186258.Size=UDim2.new(bit32.bxor(4919,4919),bit32.bxor(4879,4919),bit32.bxor(4919,4919),bit32.bxor(4939,4919))_lI186258.BackgroundTransparency=bit32.bxor(4918,4919)_lI186258.Visible=false _lI186258.Parent=_lI15a154 local function _lI187259(_lI12440,_lI13x105,_lI17m238)local _lI188260=Instance.new((function()local _t={29,44,49,61,11,60,61,61,38,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI188260.Size=UDim2.new(bit32.bxor(4919,4919),bit32.bxor(4879,4919),bit32.bxor(4919,4919),bit32.bxor(4879,4919))_lI188260.Position=UDim2.new(bit32.bxor(4919,4919),bit32.bxor(4919,4919),bit32.bxor(4919,4919),_lI13x105)_lI188260.BackgroundColor3=Color3.fromRGB(bit32.bxor(4910,4919),bit32.bxor(4910,4919),bit32.bxor(4887,4919))_lI188260.BackgroundTransparency=0.2 _lI188260.AutoButtonColor=false _lI188260.Text=_lI12440 _lI188260.Font=Enum.Font.GothamBold _lI188260.TextSize=bit32.bxor(4911,4919)_lI188260.TextColor3=_lI11l21 _lI188260.Parent=_lI186258 Instance.new((function()local _t={28,0,10,38,59,39,44,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),_lI188260).CornerRadius=UDim.new(bit32.bxor(4919,4919),bit32.bxor(4921,4919))local _lI12642=Instance.new((function()local _t={28,0,26,61,59,38,34,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),_lI188260)_lI12642.Color=_lI11l21 _lI12642.Thickness=1.5 _lI188260.InputBegan:Connect(function(_lI189261)if _lI189261.UserInputType==Enum.UserInputType.Touch or _lI189261.UserInputType==Enum.UserInputType.MouseButton1 then _lI183255[_lI17m238]=true end end)_lI188260.InputEnded:Connect(function(_lI189261)if _lI189261.UserInputType==Enum.UserInputType.Touch or _lI189261.UserInputType==Enum.UserInputType.MouseButton1 then _lI183255[_lI17m238]=false end end)end _lI187259((function()local _t={171,223,251}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),bit32.bxor(4919,4919),(function()local _t={60,57}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI187259((function()local _t={171,223,245}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),bit32.bxor(4979,4919),(function()local _t={45,38,62,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())local function _lI18a262()if _lI181253 then _lI181253:Destroy()_lI181253=nil end if _lI182254 then _lI182254:Destroy()_lI182254=nil end local _lI16c192=_lI11c12.Character local _lI16d193=_lI16c192 and _lI16c192:FindFirstChildOfClass((function()local _t={1,60,36,40,39,38,32,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())if _lI16d193 then _lI16d193.PlatformStand=false end end local function _lI18b263(_lI17f231)if _lI181253 then _lI181253:Destroy()end if _lI182254 then _lI182254:Destroy()end _lI181253=Instance.new((function()local _t={11,38,45,48,31,44,37,38,42,32,61,48}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI181253.MaxForce=Vector3.new(1e9,1e9,1e9)_lI181253.Velocity=Vector3.zero _lI181253.Parent=_lI17f231 _lI182254=Instance.new((function()local _t={11,38,45,48,14,48,59,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI182254.MaxTorque=Vector3.new(1e9,1e9,1e9)_lI182254.P=1e4 _lI182254.D=bit32.bxor(4803,4919)_lI182254.CFrame=_lI17f231.CFrame _lI182254.Parent=_lI17f231 end local function _lI18c264()_lI11d13=workspace.CurrentCamera if _lI151145.CamFOVOn then _lI11d13.FieldOfView=_lI151145.CamFOV end local _lI16c192=_lI11c12.Character local _lI16d193=_lI16c192 and _lI16c192:FindFirstChildOfClass((function()local _t={1,60,36,40,39,38,32,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())local _lI17f231=_lI16c192 and _lI16c192:FindFirstChild((function()local _t={1,60,36,40,39,38,32,45,27,38,38,61,25,40,59,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI186258.Visible=_lI151145.Fly and _lI1133.TouchEnabled if _lI151145.SpeedOn and _lI16d193 and _lI16d193.Health>bit32.bxor(4919,4919)then _lI16d193.WalkSpeed=_lI151145.SpeedVal end if _lI151145.Fly and _lI16d193 and _lI17f231 and _lI16d193.Health>bit32.bxor(4919,4919)then if not _lI181253 or _lI181253.Parent~=_lI17f231 then _lI18b263(_lI17f231)end _lI16d193.PlatformStand=true local _lI18d265=_lI11d13.CFrame local _lI172218,right=_lI18d265.LookVector,_lI18d265.RightVector local _lI18e266=_lI16d193.MoveDirection local _lI18f267=Vector3.new(_lI172218.X,bit32.bxor(4919,4919),_lI172218.Z)local _lI18g268=Vector3.new(_lI13v103.X,bit32.bxor(4919,4919),_lI13v103.Z)local _lI18h269=_lI18f267.Magnitude>0.001 and _lI18e266:Dot(_lI18f267.Unit)or bit32.bxor(4919,4919)local _lI18i270=_lI18g268.Magnitude>0.001 and _lI18e266:Dot(_lI18g268.Unit)or bit32.bxor(4919,4919)local _lI16w212=_lI172218*_lI18h269+_lI13v103*_lI18i270 local _lI18j271=bit32.bxor(4919,4919)if _lI1133:IsKeyDown(Enum.KeyCode.Space)or _lI183255.up then _lI18j271+=bit32.bxor(4918,4919)end if _lI1133:IsKeyDown(Enum.KeyCode.LeftControl)or _lI183255.down then _lI18j271-=bit32.bxor(4918,4919)end _lI16w212+=Vector3.new(bit32.bxor(4919,4919),_lI18j271,bit32.bxor(4919,4919))if _lI16w212.Magnitude>bit32.bxor(4918,4919)then _lI16w212=_lI16w212.Unit end _lI181253.Velocity=_lI16w212*_lI151145.FlySpeed local _lI18k272=_lI18f267.Magnitude>0.001 and _lI18f267.Unit or Vector3.new(bit32.bxor(4919,4919),bit32.bxor(4919,4919),-bit32.bxor(4918,4919))_lI182254.CFrame=CFrame.new(_lI17f231.Position,_lI17f231.Position+_lI18k272)elseif _lI181253 then _lI18a262()end end _lI1111:BindToRenderStep((function()local _t={10,37,40,60,45,44,1,60,43,4,38,63,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),Enum.RenderPriority.Camera.Value+bit32.bxor(4915,4919),_lI18c264)_lI11j19(_lI1111.Stepped:Connect(function()if _lI151145.Noclip then local _lI16c192=_lI11c12.Character if _lI16c192 then for _,_lI16v211 in ipairs(_lI16c192:GetDescendants())do if _lI16v211:IsA((function()local _t={11,40,58,44,25,40,59,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())and _lI16v211.CanCollide then _lI185257[_lI16v211]=true _lI16v211.CanCollide=false end end end elseif next(_lI185257)then for _lI16p205 in pairs(_lI185257)do if _lI16p205.Parent then _lI16p205.CanCollide=true end end table.clear(_lI185257)end end))_lI11j19(_lI1133.JumpRequest:Connect(function()if not _lI151145.InfJump then return end local _lI16c192=_lI11c12.Character local _lI16d193=_lI16c192 and _lI16c192:FindFirstChildOfClass((function()local _t={1,60,36,40,39,38,32,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())if _lI16d193 then _lI16d193:ChangeState(Enum.HumanoidStateType.Jumping)end end))_lI11j19(_lI11c12.Idled:Connect(function()if not _lI151145.AntiAFK then return end pcall(function()_lI11b11:CaptureController()_lI11b11:ClickButton2(Vector2.new())end)end))local function _lI18l273()_lI18a262()local _lI16c192=_lI11c12.Character local _lI16d193=_lI16c192 and _lI16c192:FindFirstChildOfClass((function()local _t={1,60,36,40,39,38,32,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())if _lI16d193 and _lI184256 then _lI16d193.WalkSpeed=_lI184256 end _lI184256=nil for _lI16p205 in pairs(_lI185257)do if _lI16p205.Parent then _lI16p205.CanCollide=true end end table.clear(_lI185257)_lI186258.Visible=false end local _lI18m274=bit32.bxor(4919,4919)_lI11j19(_lI1111.Heartbeat:Connect(function()if not _lI151145.Bhop then _lI18m274=bit32.bxor(4919,4919)return end local _lI16c192=_lI11c12.Character local _lI16d193=_lI16c192 and _lI16c192:FindFirstChildOfClass((function()local _t={1,60,36,40,39,38,32,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())local _lI17f231=_lI16c192 and _lI16c192:FindFirstChild((function()local _t={1,60,36,40,39,38,32,45,27,38,38,61,25,40,59,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())if not(_lI16d193 and _lI17f231)or _lI16d193.Health<=bit32.bxor(4919,4919)then _lI18m274=bit32.bxor(4919,4919)return end local _lI18e266=_lI16d193.MoveDirection local _lI18n275=_lI18e266.Magnitude>0.1 local _lI18o276=_lI151145.BhopStyle==(function()local _t={10,40,37,37,105,38,47,105,13,60,61,48}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()local _lI18p277=_lI16d193.FloorMaterial~=Enum.Material.Air local _lI18q278 if _lI151145.BhopMode==(function()local _t={1,38,37,45,105,26,57,40,42,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()then _lI18q278=_lI1133:IsKeyDown(Enum.KeyCode.Space)and(_lI18n275 or not _lI18o276)else _lI18q278=(not _lI18o276)or _lI18n275 end if not _lI18o276 then _lI18m274=bit32.bxor(4919,4919)if _lI18p277 and _lI18q278 then _lI16d193:ChangeState(Enum.HumanoidStateType.Jumping)end return end local _lI18r279=_lI16d193.WalkSpeed local _lI18s280=math.max(_lI151145.BhopMax,_lI18r279)if _lI18p277 then if _lI18q278 then local _lI18t281=_lI18m274>bit32.bxor(4919,4919)and _lI18m274 or _lI18r279 _lI18m274=math.min(math.max(_lI18t281+_lI151145.BhopGain,_lI18r279),_lI18s280)_lI16d193:ChangeState(Enum.HumanoidStateType.Jumping)else _lI18m274=bit32.bxor(4919,4919)end else if _lI18q278 and _lI18m274>bit32.bxor(4919,4919)then local _lI148116=_lI17f231.AssemblyLinearVelocity _lI17f231.AssemblyLinearVelocity=Vector3.new(_lI18e266.X*_lI18m274,_lI148116.Y,_lI18e266.Z*_lI18m274)end end end))local _lI18u282=pcall(function()return Drawing.new end)local _lI18v283={}local function _lI18w284()if not _lI18u282 then return{}end local _lI18x285=Drawing.new((function()local _t={26,56,60,40,59,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI18x285.Thickness=1.5 _lI18x285.Filled=false local _lI18y286=Drawing.new((function()local _t={5,32,39,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI18y286.Thickness=1.5 local _lI18z287=Drawing.new((function()local _t={5,32,39,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI18z287.Thickness=1.5 local _lI190288=Drawing.new((function()local _t={29,59,32,40,39,46,37,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI190288.Filled=true local _lI191289={}for _lI189261=bit32.bxor(4918,4919),bit32.bxor(4921,4919)do local _lI13y106=Drawing.new((function()local _t={5,32,39,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI13y106.Thickness=1.5 _lI13y106.Visible=false _lI191289[_lI189261]=_lI13y106 end return{box=_lI18x285,line=_lI18y286,tracer=_lI18z287,arrow=_lI190288,bones=_lI191289}end local function _lI192290(_lI14y142)if not _lI18v283[_lI14y142]then _lI18v283[_lI14y142]=_lI18w284()end return _lI18v283[_lI14y142]end local function _lI193291(_lI194292)if _lI194292.highlight then _lI194292.highlight.Enabled=false end if _lI194292.info then _lI194292.info.Enabled=false end for _,k in ipairs({(function()local _t={43,38,49}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={37,32,39,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={61,59,40,42,44,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={40,59,59,38,62}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()})do if _lI194292[k]then _lI194292[k].Visible=false end end if _lI194292.bones then for _,_lI13y106 in ipairs(_lI194292.bones)do _lI13y106.Visible=false end end end local function _lI195293(_lI14y142)local _lI194292=_lI18v283[_lI14y142]if not _lI194292 then return end if _lI194292.highlight then _lI194292.highlight:Destroy()end if _lI194292.info then _lI194292.info:Destroy()end for _,k in ipairs({(function()local _t={43,38,49}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={37,32,39,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={61,59,40,42,44,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={40,59,59,38,62}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()})do if _lI194292[k]then _lI194292[k]:Remove()end end if _lI194292.bones then for _,_lI13y106 in ipairs(_lI194292.bones)do _lI13y106:Remove()end end _lI18v283[_lI14y142]=nil end local _lI196294={{(function()local _t={1,44,40,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={28,57,57,44,59,29,38,59,58,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},{(function()local _t={28,57,57,44,59,29,38,59,58,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={5,38,62,44,59,29,38,59,58,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},{(function()local _t={28,57,57,44,59,29,38,59,58,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={5,44,47,61,28,57,57,44,59,8,59,36}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},{(function()local _t={5,44,47,61,28,57,57,44,59,8,59,36}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={5,44,47,61,5,38,62,44,59,8,59,36}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},{(function()local _t={5,44,47,61,5,38,62,44,59,8,59,36}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={5,44,47,61,1,40,39,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},{(function()local _t={28,57,57,44,59,29,38,59,58,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={27,32,46,33,61,28,57,57,44,59,8,59,36}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},{(function()local _t={27,32,46,33,61,28,57,57,44,59,8,59,36}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={27,32,46,33,61,5,38,62,44,59,8,59,36}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},{(function()local _t={27,32,46,33,61,5,38,62,44,59,8,59,36}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={27,32,46,33,61,1,40,39,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},{(function()local _t={5,38,62,44,59,29,38,59,58,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={5,44,47,61,28,57,57,44,59,5,44,46}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},{(function()local _t={5,44,47,61,28,57,57,44,59,5,44,46}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={5,44,47,61,5,38,62,44,59,5,44,46}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},{(function()local _t={5,44,47,61,5,38,62,44,59,5,44,46}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={5,44,47,61,15,38,38,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},{(function()local _t={5,38,62,44,59,29,38,59,58,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={27,32,46,33,61,28,57,57,44,59,5,44,46}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},{(function()local _t={27,32,46,33,61,28,57,57,44,59,5,44,46}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={27,32,46,33,61,5,38,62,44,59,5,44,46}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},{(function()local _t={27,32,46,33,61,5,38,62,44,59,5,44,46}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={27,32,46,33,61,15,38,38,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},}local _lI197295={{(function()local _t={1,44,40,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={29,38,59,58,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},{(function()local _t={29,38,59,58,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={5,44,47,61,105,8,59,36}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},{(function()local _t={29,38,59,58,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={27,32,46,33,61,105,8,59,36}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},{(function()local _t={29,38,59,58,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={5,44,47,61,105,5,44,46}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},{(function()local _t={29,38,59,58,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={27,32,46,33,61,105,5,44,46}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},}local function _lI198296(_lI194292,_lI16c192,_lI16d193,_lI164184)if not _lI194292.bones then return end if not _lI151145.Skeleton then for _,_lI13y106 in ipairs(_lI194292.bones)do _lI13y106.Visible=false end return end local _lI199297=(_lI16d193.RigType==Enum.HumanoidRigType.R15)and _lI196294 or _lI197295 for _lI189261,_lI13y106 in ipairs(_lI194292.bones)do local _lI19a298=_lI199297[_lI189261]local _lI19b299=false if _lI19a298 then local _lI19c300,b=_lI16c192:FindFirstChild(_lI19a298[bit32.bxor(4918,4919)]),_lI16c192:FindFirstChild(_lI19a298[bit32.bxor(4917,4919)])if _lI19c300 and _lI188260 then local _lI19d301,oa=_lI11d13:WorldToViewportPoint(_lI19c300.Position)local _lI19f303,ob=_lI11d13:WorldToViewportPoint(_lI188260.Position)if _lI19e302 and _lI19g304 and _lI19d301.Z>bit32.bxor(4919,4919)and _lI19f303.Z>bit32.bxor(4919,4919)then _lI13y106.From=Vector2.new(_lI19d301.X,_lI19d301.Y)_lI13y106.To=Vector2.new(_lI19f303.X,_lI19f303.Y)_lI13y106.Color=_lI164184 _lI19b299=true end end end _lI13y106.Visible=_lI19b299 end end local function _lI19h305(_lI194292,_lI14y142,_lI17f231,_lI164184)if not(_lI151145.ESPName or _lI151145.ESPDistance)then if _lI194292.info then _lI194292.info.Enabled=false end return end if not _lI194292.info or _lI194292.info.Parent~=_lI17f231 then if _lI194292.info then _lI194292.info:Destroy()end local _lI188260=Instance.new((function()local _t={11,32,37,37,43,38,40,59,45,14,60,32}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI188260.Name=(function()local _t={10,37,40,60,45,44,1,60,43,0,39,47,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()_lI188260.Adornee=_lI17f231 _lI188260.AlwaysOnTop=true _lI188260.LightInfluence=bit32.bxor(4919,4919)_lI188260.Size=UDim2.new(bit32.bxor(4919,4919),bit32.bxor(5021,4919),bit32.bxor(4919,4919),bit32.bxor(4885,4919))_lI188260.StudsOffset=Vector3.new(bit32.bxor(4919,4919),-3.6,bit32.bxor(4919,4919))local _lI13y106=Instance.new((function()local _t={29,44,49,61,5,40,43,44,37}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI13y106.BackgroundTransparency=bit32.bxor(4918,4919)_lI13y106.Size=UDim2.new(bit32.bxor(4918,4919),bit32.bxor(4919,4919),bit32.bxor(4918,4919),bit32.bxor(4919,4919))_lI13y106.Font=Enum.Font.GothamBold _lI13y106.TextSize=bit32.bxor(4922,4919)_lI13y106.TextStrokeTransparency=0.4 _lI13y106.Parent=_lI188260 _lI188260.Parent=_lI17f231 _lI194292.info=_lI188260 _lI194292.infoLabel=_lI13y106 end _lI194292.info.Enabled=true local _lI19i306={}if _lI151145.ESPName then table.insert(_lI19i306,_lI14y142.DisplayName)end if _lI151145.ESPDistance then local _lI19j307=_lI11c12.Character and _lI11c12.Character:FindFirstChild((function()local _t={1,60,36,40,39,38,32,45,27,38,38,61,25,40,59,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())local _lI16q206=_lI19j307 and _lI19j307.Position or _lI11d13.CFrame.Position table.insert(_lI19i306,math.floor((_lI17f231.Position-_lI16q206).Magnitude+0.5)..(function()local _t={105,58,61,60,45,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())end _lI194292.infoLabel.Text=table.concat(_lI19i306,(function()local _t={67}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI194292.infoLabel.TextColor3=_lI164184 end _lI1111:BindToRenderStep((function()local _t={10,37,40,60,45,44,1,60,43,12,26,25}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),Enum.RenderPriority.Camera.Value+bit32.bxor(4917,4919),function()_lI11d13=workspace.CurrentCamera local _lI16u210=_lI11d13.ViewportSize local _lI19k308=Vector2.new(_lI16u210.X/bit32.bxor(4917,4919),_lI16u210.Y/bit32.bxor(4917,4919))local _lI164184=_lI151145.ESPRGB and _lI152146()or _lI151145.ESPColor for _,_lI14y142 in ipairs(_lI1100:GetPlayers())do if _lI14y142~=_lI11c12 then local _lI194292=_lI192290(_lI14y142)local _lI16c192=_lI14y142.Character local _lI17f231=_lI16c192 and _lI16c192:FindFirstChild((function()local _t={1,60,36,40,39,38,32,45,27,38,38,61,25,40,59,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())local _lI16d193=_lI16c192 and _lI16c192:FindFirstChildOfClass((function()local _t={1,60,36,40,39,38,32,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())local _lI12137=_lI151145.ESP and _lI17f231 and _lI16d193 and _lI16d193.Health>bit32.bxor(4919,4919)if _lI12137 and _lI151145.TeamCheck and _lI11c12.Team~=nil and _lI14y142.Team==_lI11c12.Team then _lI12137=false end if not _lI12137 then _lI193291(_lI194292)else if _lI151145.Highlights or _lI151145.Chams then if not _lI194292.highlight or _lI194292.highlight.Parent~=_lI16c192 then if _lI194292.highlight then _lI194292.highlight:Destroy()end local _lI13f87=Instance.new((function()local _t={1,32,46,33,37,32,46,33,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI13f87.DepthMode=Enum.HighlightDepthMode.AlwaysOnTop _lI13f87.Parent=_lI16c192 _lI194292.highlight=_lI13f87 end _lI194292.highlight.Enabled=true _lI194292.highlight.OutlineColor=_lI164184 _lI194292.highlight.OutlineTransparency=_lI151145.Highlights and bit32.bxor(4919,4919)or bit32.bxor(4918,4919)_lI194292.highlight.FillColor=_lI164184 _lI194292.highlight.FillTransparency=_lI151145.Chams and 0.4 or bit32.bxor(4918,4919)elseif _lI194292.highlight then _lI194292.highlight.Enabled=false end _lI19h305(_lI194292,_lI14y142,_lI17f231,_lI164184)if _lI18u282 then local _lI16s208,onScreen=_lI11d13:WorldToViewportPoint(_lI17f231.Position)local _lI19l309=_lI16t209 and _lI16s208.Z>bit32.bxor(4919,4919)_lI198296(_lI194292,_lI16c192,_lI16d193,_lI164184)if _lI151145.Box and _lI19l309 then local _lI19m310=_lI11d13:WorldToViewportPoint(_lI17f231.Position+Vector3.new(bit32.bxor(4919,4919),bit32.bxor(4916,4919),bit32.bxor(4919,4919)))local _lI19n311=_lI11d13:WorldToViewportPoint(_lI17f231.Position-Vector3.new(bit32.bxor(4919,4919),3.5,bit32.bxor(4919,4919)))local _lI13f87=math.abs(_lI19n311.Y-_lI19m310.Y)local _lI19o312=_lI13f87/1.8 _lI194292.box.Size=Vector2.new(_lI19o312,_lI13f87)_lI194292.box.Position=Vector2.new(_lI16s208.X-_lI19o312/bit32.bxor(4917,4919),_lI19m310.Y)_lI194292.box.Color=_lI164184 _lI194292.box.Visible=true else _lI194292.box.Visible=false end if _lI151145.Line and _lI19l309 then _lI194292.line.From=_lI19k308 _lI194292.line.To=Vector2.new(_lI16s208.X,_lI16s208.Y)_lI194292.line.Color=_lI164184 _lI194292.line.Visible=true else _lI194292.line.Visible=false end if _lI151145.Tracers and _lI19l309 then _lI194292.tracer.From=Vector2.new(_lI16u210.X/bit32.bxor(4917,4919),_lI16u210.Y)_lI194292.tracer.To=Vector2.new(_lI16s208.X,_lI16s208.Y)_lI194292.tracer.Color=_lI164184 _lI194292.tracer.Visible=true else _lI194292.tracer.Visible=false end if _lI151145.Arrows and not _lI19l309 then local _lI19p313=_lI11d13.CFrame:PointToObjectSpace(_lI17f231.Position)local _lI16w212=Vector2.new(_lI19p313.X,_lI19p313.Z)if _lI16w212.Magnitude>bit32.bxor(4919,4919)then _lI16w212=_lI16w212.Unit local _lI19q314=math.min(_lI16u210.X,_lI16u210.Y)/bit32.bxor(4917,4919)-bit32.bxor(4869,4919)local _lI19r315=_lI19k308+_lI16w212*_lI19q314 local _lI19s316=Vector2.new(-_lI16w212.Y,_lI16w212.X)_lI194292.arrow.PointA=_lI19r315+_lI16w212*bit32.bxor(4921,4919)_lI194292.arrow.PointB=_lI19r315-_lI16w212*bit32.bxor(4927,4919)+_lI19s316*bit32.bxor(4926,4919)_lI194292.arrow.PointC=_lI19r315-_lI16w212*bit32.bxor(4927,4919)-_lI19s316*bit32.bxor(4926,4919)_lI194292.arrow.Color=_lI164184 _lI194292.arrow.Visible=true else _lI194292.arrow.Visible=false end else _lI194292.arrow.Visible=false end end end end end end)local _lI19t317=bit32.bxor(4925,4919)local _lI19u318=bit32.bxor(4924,4919)local _lI19v319={}local function _lI19w320(_lI19x321)local _lI188260=Instance.new((function()local _t={11,32,37,37,43,38,40,59,45,14,60,32}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI188260.Name=(function()local _t={10,37,40,60,45,44,1,60,43,1,25}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()_lI188260.Adornee=_lI19x321 _lI188260.AlwaysOnTop=true _lI188260.LightInfluence=bit32.bxor(4919,4919)_lI188260.Size=UDim2.new(bit32.bxor(4919,4919),bit32.bxor(5045,4919),bit32.bxor(4919,4919),bit32.bxor(4887,4919))_lI188260.StudsOffset=Vector3.new(bit32.bxor(4919,4919),2.5,bit32.bxor(4919,4919))local _lI19y322=Instance.new((function()local _t={29,44,49,61,5,40,43,44,37}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI19y322.BackgroundTransparency=bit32.bxor(4918,4919)_lI19y322.Size=UDim2.new(bit32.bxor(4918,4919),bit32.bxor(4919,4919),bit32.bxor(4919,4919),bit32.bxor(4903,4919))_lI19y322.Font=Enum.Font.GothamBold _lI19y322.TextSize=bit32.bxor(4922,4919)_lI19y322.TextColor3=Color3.new(bit32.bxor(4918,4919),bit32.bxor(4918,4919),bit32.bxor(4918,4919))_lI19y322.TextStrokeTransparency=0.3 _lI19y322.Parent=_lI188260 local _lI19z323=Instance.new((function()local _t={15,59,40,36,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI19z323.BackgroundTransparency=bit32.bxor(4918,4919)_lI19z323.Position=UDim2.new(bit32.bxor(4919,4919),bit32.bxor(4919,4919),bit32.bxor(4919,4919),bit32.bxor(4901,4919))_lI19z323.Size=UDim2.new(bit32.bxor(4918,4919),bit32.bxor(4919,4919),bit32.bxor(4919,4919),_lI19u318+bit32.bxor(4918,4919))_lI19z323.Parent=_lI188260 local _lI1a0324=Instance.new((function()local _t={28,0,5,32,58,61,5,40,48,38,60,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI1a0324.FillDirection=Enum.FillDirection.Horizontal _lI1a0324.HorizontalAlignment=Enum.HorizontalAlignment.Center _lI1a0324.Padding=UDim.new(bit32.bxor(4919,4919),bit32.bxor(4918,4919))_lI1a0324.Parent=_lI19z323 local _lI1a1325={}for _lI189261=bit32.bxor(4918,4919),_lI19t317 do local _lI1a2326=Instance.new((function()local _t={0,36,40,46,44,5,40,43,44,37}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI1a2326.BackgroundTransparency=bit32.bxor(4918,4919)_lI1a2326.Size=UDim2.new(bit32.bxor(4919,4919),_lI19u318,bit32.bxor(4919,4919),_lI19u318)_lI1a2326.LayoutOrder=_lI189261 _lI1a2326.ScaleType=Enum.ScaleType.Fit _lI1a2326.Image=_lI12o60.full _lI1a2326.Parent=_lI19z323 _lI1a1325[_lI189261]=_lI1a2326 end _lI188260.Parent=_lI19x321 return{gui=_lI188260,label=_lI19y322,frame=_lI19z323,hearts=_lI1a1325}end local function _lI1a3327(_lI14y142)local _lI194292=_lI19v319[_lI14y142]if _lI194292 and _lI194292.gui then _lI194292.gui:Destroy()end _lI19v319[_lI14y142]=nil end _lI11j19(_lI1100.PlayerRemoving:Connect(function(_lI14y142)_lI195293(_lI14y142)_lI1a3327(_lI14y142)_lI16l201[_lI14y142]=nil end))_lI1111:BindToRenderStep((function()local _t={10,37,40,60,45,44,1,60,43,1,25}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),Enum.RenderPriority.Camera.Value+bit32.bxor(4916,4919),function()for _,_lI14y142 in ipairs(_lI1100:GetPlayers())do if _lI14y142~=_lI11c12 then local _lI16c192=_lI14y142.Character local _lI19x321=_lI16c192 and _lI16c192:FindFirstChild((function()local _t={1,44,40,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())local _lI16d193=_lI16c192 and _lI16c192:FindFirstChildOfClass((function()local _t={1,60,36,40,39,38,32,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())local _lI12137=_lI151145.HP and(_lI151145.HPText or _lI151145.HPHearts)and _lI19x321 and _lI16d193 and _lI16d193.Health>bit32.bxor(4919,4919)if _lI12137 and _lI151145.TeamCheck and _lI11c12.Team~=nil and _lI14y142.Team==_lI11c12.Team then _lI12137=false end if not _lI12137 then _lI1a3327(_lI14y142)else local _lI194292=_lI19v319[_lI14y142]if not _lI194292 or _lI194292.gui.Parent~=_lI19x321 then _lI1a3327(_lI14y142)_lI194292=_lI19w320(_lI19x321)_lI19v319[_lI14y142]=_lI194292 end local _lI1a4328=_lI16d193.Health local _lI1a5329=math.max(_lI16d193.MaxHealth,bit32.bxor(4918,4919))local _lI1a6330=math.clamp(_lI1a4328/_lI1a5329,bit32.bxor(4919,4919),bit32.bxor(4918,4919))_lI194292.label.Visible=_lI151145.HPText _lI194292.label.Text=math.floor(_lI1a4328+0.5)..(function()local _t={102}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()..math.floor(_lI1a5329+0.5)_lI194292.label.TextColor3=Color3.fromHSV(_lI1a6330*0.33,bit32.bxor(4918,4919),bit32.bxor(4918,4919))_lI194292.frame.Visible=_lI151145.HPHearts if _lI151145.HPHearts then local _lI1a7331=math.ceil(_lI1a6330*_lI19t317*bit32.bxor(4917,4919))for _lI189261=bit32.bxor(4918,4919),_lI19t317 do local _lI1a2326 if _lI1a7331>=_lI189261*bit32.bxor(4917,4919)then _lI1a2326=_lI12o60.full elseif _lI1a7331==_lI189261*bit32.bxor(4917,4919)-bit32.bxor(4918,4919)then _lI1a2326=_lI12o60.half else _lI1a2326=_lI12o60.empty end if _lI194292.hearts[_lI189261].Image~=_lI1a2326 then _lI194292.hearts[_lI189261].Image=_lI1a2326 end end end end end end end)local _lI1a8332={}local _lI1a9333={}local _lI1aa334={}local function _lI1ab335(_lI148116)if type(_lI148116)==(function()local _t={61,40,43,37,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()then return table.clone(_lI148116)end return _lI148116 end local function _lI1ac336(_lI1ad337,_lI1ae338,_lI1af339)_lI1a8332[_lI1ad337]=_lI1ae338 _lI1aa334[_lI1ad337]=_lI1ab335(_lI1af339)_lI1a9333[_lI1ad337]=_lI1ab335(_lI1af339)end local function _lI1ag340(_lI1ah341,_lI155149,_lI1ad337,_lI1af339,_lI1ai342)local _lI1ae338=_lI1ah341:CreateToggle({Name=_lI12945(_lI155149),CurrentValue=_lI1af339,Flag=_lI1ad337,Callback=function(_lI148116)_lI1a9333[_lI1ad337]=_lI148116 if _lI1ai342 then _lI1ai342(_lI148116)end end,})_lI1ac336(_lI1ad337,_lI1ae338,_lI1af339)return _lI1ae338 end local function _lI1aj343(_lI1ah341,_lI155149,_lI1ad337,_lI1ak344,_lI1al345,_lI1am346,_lI1af339,_lI1ai342)local _lI1ae338=_lI1ah341:CreateSlider({Name=_lI12945(_lI155149),Range=_lI1ak344,Increment=_lI1al345,Suffix=_lI1am346 or"",CurrentValue=_lI1af339,Flag=_lI1ad337,Callback=function(_lI148116)_lI1a9333[_lI1ad337]=_lI148116 if _lI1ai342 then _lI1ai342(_lI148116)end end,})_lI1ac336(_lI1ad337,_lI1ae338,_lI1af339)return _lI1ae338 end local function _lI1an347(_lI1ah341,_lI155149,_lI1ad337,_lI1ao348,_lI1af339,_lI1ap349,_lI1ai342)local _lI1ae338=_lI1ah341:CreateDropdown({Name=_lI12945(_lI155149),Options=_lI1ao348,CurrentOption=_lI1ab335(_lI1af339),MultipleOptions=_lI1ap349,Flag=_lI1ad337,Callback=function(_lI1aq350)_lI1a9333[_lI1ad337]=_lI1ab335(_lI1aq350)if _lI1ai342 then _lI1ai342(_lI1aq350)end end,})_lI1ac336(_lI1ad337,_lI1ae338,_lI1af339)return _lI1ae338 end local function _lI1ar351(_lI1ah341,_lI155149,_lI1ad337,_lI1af339,_lI1ai342)local _lI1ae338=_lI1ah341:CreateColorPicker({Name=_lI12945(_lI155149),Color=_lI1af339,Flag=_lI1ad337,Callback=function(_lI11k20)_lI1a9333[_lI1ad337]=_lI11k20 if _lI1ai342 then _lI1ai342(_lI11k20)end end,})_lI1ac336(_lI1ad337,_lI1ae338,_lI1af339)return _lI1ae338 end local _lI1as352=_lI13678:CreateWindow({Name=(function()local _t={10,37,40,60,45,44,105,1,60,43}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),Icon=_lI11m22,LoadingTitle=(function()local _t={10,37,40,60,45,44,105,1,60,43}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),LoadingSubtitle=_lI12945((function()local _t={30,44,37,42,38,36,44,101,105}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()).._lI11c12.DisplayName..(function()local _t={104}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),Theme=(function()local _t={11,37,38,38,36}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),ConfigurationSaving={Enabled=false},KeySystem=false,})local _lI1at353 local _lI1au354 local _lI1av355=_lI1as352:CreateTab((function()local _t={8,32,36,37,38,42,34}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={42,59,38,58,58,33,40,32,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI1av355:CreateSection(_lI12945((function()local _t={4,40,32,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()))local _lI1aw356=_lI1ag340(_lI1av355,(function()local _t={8,32,36,37,38,42,34}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={8,32,36,37,38,42,34,29,38,46,46,37,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),false,function(_lI148116)_lI151145.Aimlock=_lI148116 if not _lI148116 then _lI16i198()end _lI16k200=nil table.clear(_lI16l201)_lI159153()end)_lI1av355:CreateKeybind({Name=_lI12945((function()local _t={8,32,36,37,38,42,34,105,2,44,48,43,32,39,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),CurrentKeybind=(function()local _t={24}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),HoldToInteract=false,Flag=(function()local _t={8,32,36,37,38,42,34,2,44,48}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),Callback=function()_lI1aw356:Set(not _lI151145.Aimlock)end,})_lI1an347(_lI1av355,(function()local _t={8,32,36,105,25,59,32,38,59,32,61,48}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={8,32,36,25,59,32,38,59,32,61,48}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),{(function()local _t={13,44,47,40,60,37,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={10,37,38,58,44,58,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={27,40,48,42,40,58,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={15,38,42,60,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},{(function()local _t={13,44,47,40,60,37,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},false,function(_lI1aq350)_lI151145.Priority=_lI1aq350[bit32.bxor(4918,4919)]or(function()local _t={13,44,47,40,60,37,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()_lI16k200=nil table.clear(_lI16l201)end)_lI1an347(_lI1av355,(function()local _t={8,32,36,105,29,40,59,46,44,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={8,32,36,29,40,59,46,44,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),{(function()local _t={1,60,36,40,39,38,32,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={1,44,40,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={29,38,59,58,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={8,59,36,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={5,44,46,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},{(function()local _t={1,44,40,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},false,function(_lI1aq350)_lI151145.TargetPart=_lI1aq350[bit32.bxor(4918,4919)]or(function()local _t={1,44,40,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()_lI16k200=nil end)_lI1aj343(_lI1av355,(function()local _t={26,36,38,38,61,33,39,44,58,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={26,36,38,38,61,33,26,37,32,45,44,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),{bit32.bxor(4919,4919),bit32.bxor(4918,4919)},0.01,"",bit32.bxor(4919,4919),function(_lI148116)_lI151145.Smoothness=_lI148116 end)_lI1av355:CreateSection((function()local _t={15,6,31}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI1ag340(_lI1av355,(function()local _t={8,32,36,105,15,6,31}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={28,58,44,15,38,63}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),false,function(_lI148116)_lI151145.UseFOV=_lI148116 _lI16k200=nil _lI159153()end)_lI1aj343(_lI1av355,(function()local _t={15,6,31,105,26,32,51,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={15,38,63,26,37,32,45,44,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),{bit32.bxor(4899,4919),bit32.bxor(4463,4919)},bit32.bxor(4914,4919),(function()local _t={57,49}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),bit32.bxor(5119,4919),function(_lI148116)_lI151145.FOV=_lI148116 _lI157151.Size=UDim2.new(bit32.bxor(4919,4919),_lI148116*bit32.bxor(4917,4919),bit32.bxor(4919,4919),_lI148116*bit32.bxor(4917,4919))end)_lI1ar351(_lI1av355,(function()local _t={15,6,31,105,10,38,37,38,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={15,38,63,10,38,37,38,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),_lI11l21,function(_lI11k20)_lI151145.FovColor=_lI11k20 end)_lI1ag340(_lI1av355,(function()local _t={15,6,31,105,27,14,11}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={15,38,63,27,14,11}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),false,function(_lI148116)_lI151145.FovRGB=_lI148116 end)_lI1av355:CreateSection(_lI12945((function()local _t={10,33,44,42,34,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()))_lI1ag340(_lI1av355,(function()local _t={30,40,37,37,42,33,44,42,34}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={30,40,37,37,29,38,46,46,37,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),true,function(_lI148116)_lI151145.WallCheck=_lI148116 end)_lI1ag340(_lI1av355,(function()local _t={29,44,40,36,42,33,44,42,34}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={29,44,40,36,29,38,46,46,37,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),false,function(_lI148116)_lI151145.TeamCheck=_lI148116 end)_lI1av355:CreateSection(_lI12945((function()local _t={29,40,59,46,44,61,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()))_lI1ag340(_lI1av355,(function()local _t={0,46,39,38,59,44,105,15,59,32,44,39,45,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={0,46,39,38,59,44,15,59,32,44,39,45,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),false,function(_lI148116)_lI151145.IgnoreFriends=_lI148116 _lI16k200=nil end)local function _lI1ax357()local _lI1ay358={}for _,_lI14y142 in ipairs(_lI1100:GetPlayers())do if _lI14y142~=_lI11c12 then table.insert(_lI1ay358,_lI14y142.Name)end end table.sort(_lI1ay358)return _lI1ay358 end local _lI1az359=_lI1an347(_lI1av355,(function()local _t={0,46,39,38,59,44,45,105,25,37,40,48,44,59,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={0,46,39,38,59,44,5,32,58,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),_lI1ax357(),{},true,function(_lI1aq350)local _lI1b0360={}for _,_lI12r63 in ipairs(_lI1aq350)do _lI1b0360[_lI12r63]=true end _lI151145.IgnoreList=_lI1b0360 _lI16k200=nil end)_lI1av355:CreateButton({Name=_lI12945((function()local _t={28,57,45,40,61,44,105,25,37,40,48,44,59,105,5,32,58,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),Callback=function()_lI178224()pcall(function()_lI1az359:Refresh(_lI1ax357())end)task.spawn(function()task.wait(1.5)local _lI1b1361,friends=bit32.bxor(4919,4919),bit32.bxor(4919,4919)for _,_lI14y142 in ipairs(_lI1100:GetPlayers())do if _lI14y142~=_lI11c12 then _lI1b1361+=bit32.bxor(4918,4919)if _lI176222[_lI14y142.UserId]then _lI1b2362+=bit32.bxor(4918,4919)end end end _lI1au354(string.format(_lI12945((function()local _t={25,37,40,48,44,59,105,37,32,58,61,105,60,57,45,40,61,44,45,115,105,108,45,105,57,37,40,48,44,59,58,101,105,108,45,105,47,59,32,44,39,45,58,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),_lI1b1361,_lI1b2362),(function()local _t={42,33,44,42,34}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())end)end,})_lI1av355:CreateSection(_lI12945((function()local _t={25,59,44,45,32,42,61,32,38,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()))_lI1ag340(_lI1av355,(function()local _t={25,32,39,46,105,25,59,44,45,32,42,61,32,38,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={25,59,44,45,29,38,46,46,37,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),false,function(_lI148116)_lI151145.Prediction=_lI148116 end)_lI1aj343(_lI1av355,(function()local _t={25,59,44,45,32,42,61,32,38,39,105,26,61,59,44,39,46,61,33}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={25,59,44,45,26,61,59,44,39,46,61,33}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),{0.1,bit32.bxor(4917,4919)},0.1,(function()local _t={49}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),bit32.bxor(4918,4919),function(_lI148116)_lI151145.PredStrength=_lI148116 end)local _lI1b3363=_lI1as352:CreateTab((function()local _t={31,32,58,60,40,37}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={44,48,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI1b3363:CreateSection((function()local _t={12,26,25}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI1ag340(_lI1b3363,(function()local _t={12,26,25}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={12,26,25,4,40,58,61,44,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),false,function(_lI148116)_lI151145.ESP=_lI148116 end)_lI1ag340(_lI1b3363,(function()local _t={1,32,46,33,37,32,46,33,61,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={12,26,25,1,32,46,33,37,32,46,33,61,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),false,function(_lI148116)_lI151145.Highlights=_lI148116 end)_lI1ag340(_lI1b3363,(function()local _t={10,33,40,36,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={12,26,25,10,33,40,36,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),false,function(_lI148116)_lI151145.Chams=_lI148116 end)_lI1ag340(_lI1b3363,(function()local _t={11,38,49}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={12,26,25,11,38,49}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),false,function(_lI148116)_lI151145.Box=_lI148116 end)_lI1ag340(_lI1b3363,(function()local _t={5,32,39,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={12,26,25,5,32,39,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),false,function(_lI148116)_lI151145.Line=_lI148116 end)_lI1ag340(_lI1b3363,(function()local _t={29,59,40,42,44,59,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={12,26,25,29,59,40,42,44,59,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),false,function(_lI148116)_lI151145.Tracers=_lI148116 end)_lI1ag340(_lI1b3363,(function()local _t={15,6,31,105,8,59,59,38,62,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={12,26,25,8,59,59,38,62,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),false,function(_lI148116)_lI151145.Arrows=_lI148116 end)_lI1ag340(_lI1b3363,(function()local _t={7,40,36,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={12,26,25,7,40,36,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),false,function(_lI148116)_lI151145.ESPName=_lI148116 end)_lI1ag340(_lI1b3363,(function()local _t={13,32,58,61,40,39,42,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={12,26,25,13,32,58,61,40,39,42,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),false,function(_lI148116)_lI151145.ESPDistance=_lI148116 end)_lI1ag340(_lI1b3363,(function()local _t={26,34,44,37,44,61,38,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={12,26,25,26,34,44,37,44,61,38,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),false,function(_lI148116)_lI151145.Skeleton=_lI148116 end)_lI1b3363:CreateSection((function()local _t={1,25}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI1ag340(_lI1b3363,(function()local _t={1,25}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={1,25,4,40,58,61,44,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),true,function(_lI148116)_lI151145.HP=_lI148116 end)_lI1an347(_lI1b3363,(function()local _t={1,25,105,26,61,48,37,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={1,25,26,61,48,37,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),{(function()local _t={29,44,49,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={1,44,40,59,61,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},{(function()local _t={29,44,49,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},true,function(_lI1aq350)_lI151145.HPText=table.find(_lI1aq350,(function()local _t={29,44,49,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())~=nil _lI151145.HPHearts=table.find(_lI1aq350,(function()local _t={1,44,40,59,61,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())~=nil end)_lI1b3363:CreateSection(_lI12945((function()local _t={10,38,37,38,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()))_lI1ar351(_lI1b3363,(function()local _t={12,26,25,105,10,38,37,38,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={12,26,25,10,38,37,38,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),_lI11l21,function(_lI11k20)_lI151145.ESPColor=_lI11k20 end)_lI1ag340(_lI1b3363,(function()local _t={12,26,25,105,27,14,11}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={12,26,25,27,14,11}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),false,function(_lI148116)_lI151145.ESPRGB=_lI148116 end)_lI1b3363:CreateSection(_lI12945((function()local _t={10,40,36,44,59,40}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()))_lI1ag340(_lI1b3363,(function()local _t={10,60,58,61,38,36,105,10,40,36,44,59,40,105,15,6,31}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={10,40,36,15,6,31,29,38,46,46,37,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),false,function(_lI148116)_lI151145.CamFOVOn=_lI148116 if not _lI148116 then local _lI1b4364=workspace.CurrentCamera if _lI1b4364 then _lI1b4364.FieldOfView=bit32.bxor(4977,4919)end end end)_lI1aj343(_lI1b3363,(function()local _t={10,40,36,44,59,40,105,15,6,31}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={10,40,36,15,6,31,26,37,32,45,44,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),{bit32.bxor(4905,4919),bit32.bxor(4943,4919)},bit32.bxor(4918,4919),"",bit32.bxor(4977,4919),function(_lI148116)_lI151145.CamFOV=_lI148116 end)local _lI1b5365=_lI1as352:CreateTab(_lI12945((function()local _t={10,60,58,61,38,36}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),(function()local _t={57,40,37,44,61,61,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI1b5365:CreateSection((function()local _t={10,59,38,58,58,33,40,32,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI1ag340(_lI1b5365,(function()local _t={10,59,38,58,58,33,40,32,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={10,59,38,58,58,33,40,32,59,29,38,46,46,37,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),false,function(_lI148116)_lI151145.Crosshair=_lI148116 _lI15d157()end)_lI1an347(_lI1b5365,(function()local _t={10,59,38,58,58,33,40,32,59,105,26,61,48,37,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={10,59,38,58,58,33,40,32,59,26,61,48,37,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),{(function()local _t={6,39,44,105,25,32,44,42,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={1,44,40,59,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={27,32,39,39,44,46,40,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={13,59,40,46,38,39,105,11,40,37,37}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={8,39,32,36,44,105,14,32,59,37}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},{(function()local _t={6,39,44,105,25,32,44,42,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},false,function(_lI1aq350)_lI151145.CrosshairStyle=_lI1aq350[bit32.bxor(4918,4919)]or(function()local _t={6,39,44,105,25,32,44,42,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()_lI15d157()end)_lI1aj343(_lI1b5365,(function()local _t={10,59,38,58,58,33,40,32,59,105,26,32,51,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={10,59,38,58,58,33,40,32,59,26,32,51,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),{bit32.bxor(4903,4919),bit32.bxor(5119,4919)},bit32.bxor(4917,4919),(function()local _t={57,49}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),bit32.bxor(4905,4919),function(_lI148116)_lI151145.CrosshairSize=_lI148116 _lI15d157()end)_lI1b5365:CreateSection(_lI12945((function()local _t={2,32,37,37,105,26,38,60,39,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()))_lI1ag340(_lI1b5365,(function()local _t={2,32,37,37,105,26,38,60,39,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={2,32,37,37,26,38,60,39,45,29,38,46,46,37,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),true,function(_lI148116)_lI151145.KillSound=_lI148116 end)_lI1an347(_lI1b5365,(function()local _t={26,38,60,39,45,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={2,32,37,37,26,38,60,39,45,26,61,48,37,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),_lI12e50,_lI12e50,true,function(_lI1aq350)_lI151145.KillSoundSelected=_lI1aq350 end)_lI1aj343(_lI1b5365,(function()local _t={31,38,37,60,36,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={2,32,37,37,26,38,60,39,45,31,38,37,60,36,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),{bit32.bxor(4919,4919),bit32.bxor(4925,4919)},0.5,"",bit32.bxor(4918,4919),function(_lI148116)_lI151145.KillSoundVolume=_lI148116 end)_lI1b5365:CreateButton({Name=_lI12945((function()local _t={29,44,58,61,105,26,38,60,39,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),Callback=function()local _lI12u66,startAt=_lI153147()if _lI12u66 then _lI12t65(_lI12u66,_lI151145.KillSoundVolume,_lI12w68)end end,})_lI1b5365:CreateSection(_lI12945((function()local _t={4,60,37,61,32,105,2,32,37,37}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()))_lI1ag340(_lI1b5365,(function()local _t={4,60,37,61,32,105,2,32,37,37,105,97,13,38,60,43,37,44,105,102,105,29,59,32,57,37,44,96}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={4,60,37,61,32,2,32,37,37,29,38,46,46,37,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),false,function(_lI148116)_lI151145.MultiKill=_lI148116 _lI15v175=bit32.bxor(4919,4919)end)_lI1aj343(_lI1b5365,(function()local _t={4,60,37,61,32,105,2,32,37,37,105,29,32,36,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={4,60,37,61,32,30,32,39,45,38,62}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),{bit32.bxor(4917,4919),bit32.bxor(4920,4919)},bit32.bxor(4918,4919),(function()local _t={58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),bit32.bxor(4914,4919),function(_lI148116)_lI151145.MultiWindow=_lI148116 end)_lI1b5365:CreateSection(_lI12945((function()local _t={2,32,37,37,105,26,61,59,44,40,34}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()))_lI1ag340(_lI1b5365,(function()local _t={2,32,37,37,105,26,61,59,44,40,34,105,1,28,13}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={26,61,59,44,40,34,1,28,13,29,38,46,46,37,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),false,function(_lI148116)_lI151145.StreakHUD=_lI148116 _lI168188()end)local _lI1b6366=_lI1as352:CreateTab(_lI12945((function()local _t={6,61,33,44,59,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),(function()local _t={51,40,57}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI1b6366:CreateSection((function()local _t={11,60,39,39,48,1,38,57}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())local _lI1b7367=_lI1ag340(_lI1b6366,(function()local _t={11,60,39,39,48,1,38,57}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={11,33,38,57,29,38,46,46,37,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),false,function(_lI148116)_lI151145.Bhop=_lI148116 _lI18m274=bit32.bxor(4919,4919)end)_lI1b6366:CreateKeybind({Name=_lI12945((function()local _t={11,60,39,39,48,1,38,57,105,2,44,48,43,32,39,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),CurrentKeybind=(function()local _t={11}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),HoldToInteract=false,Flag=(function()local _t={11,33,38,57,2,44,48}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),Callback=function()_lI1b7367:Set(not _lI151145.Bhop)end,})_lI1an347(_lI1b6366,(function()local _t={11,60,39,39,48,1,38,57,105,26,61,48,37,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={11,33,38,57,26,61,48,37,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),{(function()local _t={7,38,59,36,40,37}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={10,40,37,37,105,38,47,105,13,60,61,48}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},{(function()local _t={10,40,37,37,105,38,47,105,13,60,61,48}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},false,function(_lI1aq350)_lI151145.BhopStyle=_lI1aq350[bit32.bxor(4918,4919)]or(function()local _t={10,40,37,37,105,38,47,105,13,60,61,48}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()_lI18m274=bit32.bxor(4919,4919)end)_lI1an347(_lI1b6366,(function()local _t={11,60,39,39,48,1,38,57,105,4,38,45,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={11,33,38,57,4,38,45,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),{(function()local _t={8,60,61,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={1,38,37,45,105,26,57,40,42,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},{(function()local _t={8,60,61,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},false,function(_lI1aq350)_lI151145.BhopMode=_lI1aq350[bit32.bxor(4918,4919)]or(function()local _t={8,60,61,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()_lI18m274=bit32.bxor(4919,4919)end)_lI1b6366:CreateSection(_lI12945((function()local _t={10,40,37,37,105,38,47,105,13,60,61,48}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()))_lI1aj343(_lI1b6366,(function()local _t={26,57,44,44,45,105,14,40,32,39,105,57,44,59,105,1,38,57}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={11,33,38,57,14,40,32,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),{bit32.bxor(4919,4919),bit32.bxor(4925,4919)},0.5,"",bit32.bxor(4917,4919),function(_lI148116)_lI151145.BhopGain=_lI148116 end)_lI1aj343(_lI1b6366,(function()local _t={4,40,49,105,26,57,44,44,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={11,33,38,57,4,40,49}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),{bit32.bxor(4903,4919),bit32.bxor(4943,4919)},bit32.bxor(4917,4919),"",bit32.bxor(4895,4919),function(_lI148116)_lI151145.BhopMax=_lI148116 end)_lI1b6366:CreateSection(_lI12945((function()local _t={25,44,59,47,38,59,36,40,39,42,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()))_lI1ag340(_lI1b6366,(function()local _t={15,25,26,105,111,105,25,32,39,46}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={25,44,59,47,1,28,13}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),false,function(_lI148116)_lI151145.PerfHUD=_lI148116 _lI15l165()end)_lI1b6366:CreateSection(_lI12945((function()local _t={15,37,38,40,61,32,39,46,105,0,42,38,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()))_lI1ag340(_lI1b6366,(function()local _t={15,40,45,44,105,15,37,38,40,61,32,39,46,105,0,42,38,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={0,42,38,39,15,40,45,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),true,function(_lI148116)_lI151145.IconFade=_lI148116 if not _lI148116 and _lI1at353 then _lI1at353(true)end end)local _lI1b8368=_lI1as352:CreateTab((function()local _t={4,38,59,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={37,40,48,44,59,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI1b8368:CreateSection((function()local _t={15,37,48}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())local _lI1b9369=_lI1ag340(_lI1b8368,(function()local _t={15,37,48}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={15,37,48,29,38,46,46,37,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),false,function(_lI148116)_lI151145.Fly=_lI148116 if not _lI148116 then _lI18a262()end end)_lI1b8368:CreateKeybind({Name=_lI12945((function()local _t={15,37,48,105,2,44,48,43,32,39,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),CurrentKeybind=(function()local _t={15}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),HoldToInteract=false,Flag=(function()local _t={15,37,48,2,44,48}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),Callback=function()_lI1b9369:Set(not _lI151145.Fly)end,})_lI1aj343(_lI1b8368,(function()local _t={15,37,48,105,26,57,44,44,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={15,37,48,26,57,44,44,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),{bit32.bxor(4925,4919),bit32.bxor(4635,4919)},bit32.bxor(4914,4919),"",bit32.bxor(4875,4919),function(_lI148116)_lI151145.FlySpeed=_lI148116 end)_lI1b8368:CreateSection(_lI12945((function()local _t={26,57,44,44,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()))_lI1ag340(_lI1b8368,(function()local _t={26,57,44,44,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={26,57,44,44,45,29,38,46,46,37,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),false,function(_lI148116)_lI151145.SpeedOn=_lI148116 local _lI16c192=_lI11c12.Character local _lI16d193=_lI16c192 and _lI16c192:FindFirstChildOfClass((function()local _t={1,60,36,40,39,38,32,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())if _lI148116 then if _lI16d193 and not _lI184256 then _lI184256=_lI16d193.WalkSpeed end else if _lI16d193 and _lI184256 then _lI16d193.WalkSpeed=_lI184256 end _lI184256=nil end end)_lI1aj343(_lI1b8368,(function()local _t={26,57,44,44,45,105,31,40,37,60,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={26,57,44,44,45,26,37,32,45,44,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),{bit32.bxor(4903,4919),bit32.bxor(5119,4919)},bit32.bxor(4917,4919),"",bit32.bxor(4887,4919),function(_lI148116)_lI151145.SpeedVal=_lI148116 end)_lI1b8368:CreateSection(_lI12945((function()local _t={4,38,63,44,36,44,39,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()))_lI1ag340(_lI1b8368,(function()local _t={0,39,47,32,39,32,61,44,105,3,60,36,57}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={0,39,47,3,60,36,57}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),false,function(_lI148116)_lI151145.InfJump=_lI148116 end)_lI1ag340(_lI1b8368,(function()local _t={7,38,42,37,32,57}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={7,38,42,37,32,57}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),false,function(_lI148116)_lI151145.Noclip=_lI148116 end)_lI1b8368:CreateSection(_lI12945((function()local _t={4,32,58,42}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()))_lI1ag340(_lI1b8368,(function()local _t={8,39,61,32,100,8,15,2}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={8,39,61,32,8,15,2}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),false,function(_lI148116)_lI151145.AntiAFK=_lI148116 end)local _lI1ba370=_lI1as352:CreateTab(_lI12945((function()local _t={26,44,61,61,32,39,46,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),(function()local _t={58,44,61,61,32,39,46,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI1au354=function(_lI1bb371,_lI1bc372,_lI1bd373,_lI12a46)pcall(function()_lI13678:Notify({Title=(function()local _t={10,37,40,60,45,44,105,1,60,43}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),Content=_lI1bb371,Duration=_lI1bd373 or bit32.bxor(4914,4919),Image=_lI1bc372 or(function()local _t={32,39,47,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),})end)end _lI1ba370:CreateSection(_lI12945((function()local _t={5,40,39,46,60,40,46,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()))local _lI1be374=_lI12743 _lI1ba370:CreateDropdown({Name=_lI12945((function()local _t={5,40,39,46,60,40,46,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),Options={(function()local _t={12,39,46,37,32,58,33}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={25,38,59,61,60,46,60,138,227,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},CurrentOption={_lI12743==(function()local _t={57,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()and(function()local _t={25,38,59,61,60,46,60,138,227,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()or(function()local _t={12,39,46,37,32,58,33}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},MultipleOptions=false,Flag=(function()local _t={5,40,39,46,13,59,38,57,45,38,62,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),Callback=function(_lI1aq350)local _lI1bf375=(_lI1aq350[bit32.bxor(4918,4919)]==(function()local _t={25,38,59,61,60,46,60,138,227,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())and(function()local _t={57,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()or(function()local _t={44,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()if _lI1bf375==_lI1be374 then return end if _lI12339(_lI11t29,_lI1bf375)then _lI1be374=_lI1bf375 _lI1au354(_lI12945((function()local _t={5,40,39,46,60,40,46,44,105,58,40,63,44,45,104,105,0,61,105,62,32,37,37,105,40,57,57,37,48,105,61,33,44,105,39,44,49,61,105,61,32,36,44,105,61,33,44,105,1,60,43,105,37,38,40,45,58,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),_lI1bf375),(function()local _t={42,33,44,42,34}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),bit32.bxor(4913,4919))else _lI1au354(_lI12945((function()local _t={10,38,60,37,45,105,39,38,61,105,58,40,63,44,115,105,48,38,60,59,105,44,49,44,42,60,61,38,59,105,33,40,58,105,39,38,105,47,32,37,44,105,58,60,57,57,38,59,61,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),_lI1bf375),(function()local _t={49}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),bit32.bxor(4913,4919))end end,})_lI1ba370:CreateSection(_lI12945((function()local _t={10,38,39,47,32,46,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()))local function _lI1bg376(_lI12642)_lI12642=_lI12541(_lI12642):gsub((function()local _t={18,23,108,62,22,108,100,105,20}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),"")_lI12642=_lI12541(_lI12642)return _lI12642:sub(bit32.bxor(4918,4919),bit32.bxor(4905,4919))end local _lI1bh377={}local function _lI1bi378(_lI155149)return _lI11s28..(function()local _t={102}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)().._lI155149..(function()local _t={103,35,58,38,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()end local function _lI1bj379()local _lI1b0360={}for _lI12r63 in pairs(_lI1bh377)do _lI1b0360[_lI12r63]=true end if _lI11x33.list and _lI11x33.ok then pcall(function()for _,_lI12036 in ipairs(listfiles(_lI11s28))do local _lI12r63=tostring(_lI12036):match((function()local _t={97,18,23,102,21,20,98,96,108,103,35,58,38,39,109}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())if _lI12r63 then _lI1b0360[_lI12r63]=true end end end)end local _lI1ay358={}for _lI12r63 in pairs(_lI1b0360)do table.insert(_lI1ay358,_lI12r63)end table.sort(_lI1ay358,function(_lI19c300,_lI188260)return _lI19c300:lower()<_lI188260:lower()end)return _lI1ay358 end local function _lI1bk380()local _lI1ay358={}for _lI1ad337,_lI148116 in pairs(_lI1a9333)do if typeof(_lI148116)==(function()local _t={10,38,37,38,59,122}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()then _lI1ay358[_lI1ad337]={__c=true,r=_lI148116.R,g=_lI148116.G,b=_lI148116.B}else _lI1ay358[_lI1ad337]=_lI148116 end end return _lI1188:JSONEncode(_lI1ay358)end local function _lI1bl381(_lI155149)local _lI12137=_lI12339(_lI1bi378(_lI155149),_lI1bk380())if _lI12137 then _lI1bh377[_lI155149]=true end return _lI12137 end local function _lI1bm382(_lI155149)local _lI1bn383=_lI11z35(_lI1bi378(_lI155149))if not _lI1bn383 or _lI1bn383==""then return false end local _lI12137,data=pcall(function()return _lI1188:JSONDecode(_lI1bn383)end)if not _lI12137 or type(_lI1bo384)~=(function()local _t={61,40,43,37,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()then return false end for _lI1ad337,val in pairs(_lI1bo384)do local _lI1ae338=_lI1a8332[_lI1ad337]if _lI1ae338 then if type(val)==(function()local _t={61,40,43,37,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()and val.__c then val=Color3.new(val.r,val.g,val.b)end pcall(function()_lI1ae338:Set(val)end)end end return true end local function _lI1bp385(_lI155149)if _lI11x33.del then pcall(function()delfile(_lI1bi378(_lI155149))end)else _lI12339(_lI1bi378(_lI155149),"")end _lI1bh377[_lI155149]=nil end local function _lI1bq386(_lI155149)_lI12339(_lI11u30,_lI155149 or"")_lI12s64=_lI155149 end local _lI1br387={(function()local _t={5,44,46,32,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={4,44,45,32,60,36}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={15,60,37,37,105,25,38,62,44,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()}local _lI1bs388={[(function()local _t={5,44,46,32,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]={AimPriority={(function()local _t={13,44,47,40,60,37,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},AimTarget={(function()local _t={29,38,59,58,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},SmoothSlider=0.9,UseFov=true,FovSlider=bit32.bxor(4977,4919),WallToggle=true,TeamToggle=false,PredToggle=true,PredStrength=0.4,IgnoreFriends=true,ESPMaster=false,SpeedToggle=false,FlyToggle=false,Noclip=false,InfJump=false,BhopToggle=false,CamFOVToggle=false,AntiAFK=true,},[(function()local _t={4,44,45,32,60,36}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]={AimPriority={(function()local _t={13,44,47,40,60,37,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},AimTarget={(function()local _t={1,44,40,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},SmoothSlider=0.5,UseFov=true,FovSlider=bit32.bxor(5119,4919),WallToggle=true,PredToggle=true,PredStrength=0.8,IgnoreFriends=true,ESPMaster=true,ESPHighlights=true,ESPChams=false,ESPBox=true,ESPLine=false,ESPTracers=false,ESPName=true,ESPDistance=true,ESPSkeleton=false,SpeedToggle=false,FlyToggle=false,Noclip=false,InfJump=false,BhopToggle=false,CamFOVToggle=false,AntiAFK=true,},[(function()local _t={15,60,37,37,105,25,38,62,44,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()]={AimPriority={(function()local _t={13,44,47,40,60,37,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},AimTarget={(function()local _t={1,44,40,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()},SmoothSlider=bit32.bxor(4919,4919),UseFov=false,WallToggle=false,PredToggle=true,PredStrength=1.2,IgnoreFriends=false,ESPMaster=true,ESPHighlights=true,ESPChams=true,ESPBox=true,ESPLine=false,ESPTracers=true,ESPName=true,ESPDistance=true,ESPSkeleton=true,SpeedToggle=true,SpeedSlider=bit32.bxor(4869,4919),BhopToggle=true,InfJump=true,FlyToggle=false,Noclip=false,CamFOVToggle=true,CamFOVSlider=bit32.bxor(4973,4919),AntiAFK=true,},}do local _lI1bt389=_lI11r27..(function()local _t={102,57,59,44,58,44,61,58,22,63,120,103,61,49,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()if _lI11x33.ok and _lI11z35(_lI1bt389)==nil then for _,_lI155149 in ipairs(_lI1br387)do local _lI1bu390,json=pcall(function()return _lI1188:JSONEncode(_lI1bs388[_lI155149])end)if _lI1bu390 and _lI12339(_lI1bi378(_lI155149),_lI1bv391)then _lI1bh377[_lI155149]=true end end _lI12339(_lI1bt389,(function()local _t={120}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())end end local _lI1bw392=""local _lI1bx393=nil local _lI1by394 local _lI1bz395 local function _lI1c0396()if _lI1bz395 then pcall(function()_lI1bz395:Set(_lI12945((function()local _t={8,60,61,38,5,38,40,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())..(function()local _t={115,105}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()..(_lI12s64 or _lI12945((function()local _t={39,38,39,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())))end)end end local function _lI1c1397(select)local _lI1c2398=_lI1bj379()pcall(function()_lI1by394:Refresh(_lI1c2398)end)if select then _lI1bx393=select pcall(function()_lI1by394:Set({select})end)elseif _lI1bx393 and not table.find(_lI1c2398,_lI1bx393)then _lI1bx393=nil end end _lI1ba370:CreateInput({Name=_lI12945((function()local _t={10,38,39,47,32,46,105,7,40,36,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),CurrentValue="",PlaceholderText=_lI12945((function()local _t={29,48,57,44,105,40,105,39,40,36,44,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),RemoveTextAfterFocusLost=false,Flag=(function()local _t={10,47,46,7,40,36,44,0,39,57,60,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),Callback=function(_lI12440)_lI1bw392=_lI12440 end,})_lI1ba370:CreateButton({Name=_lI12945((function()local _t={26,40,63,44,105,10,38,39,47,32,46}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),Callback=function()local _lI155149=_lI1bg376(_lI1bw392)if _lI155149==""then _lI155149=_lI1bx393 or""end if _lI155149==""then _lI1au354(_lI12945((function()local _t={29,48,57,44,105,40,105,42,38,39,47,32,46,105,39,40,36,44,105,47,32,59,58,61,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),(function()local _t={49}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())return end if not _lI11x33.ok then _lI1au354(_lI12945((function()local _t={10,38,60,37,45,105,39,38,61,105,58,40,63,44,115,105,48,38,60,59,105,44,49,44,42,60,61,38,59,105,33,40,58,105,39,38,105,47,32,37,44,105,58,60,57,57,38,59,61,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),(function()local _t={49}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),bit32.bxor(4913,4919))return end if _lI1bl381(_lI155149)then _lI1c1397(_lI155149)_lI1au354(string.format(_lI12945((function()local _t={10,38,39,47,32,46,105,107,108,58,107,105,58,40,63,44,45,104}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),_lI155149),(function()local _t={42,33,44,42,34}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())else _lI1au354(_lI12945((function()local _t={10,38,60,37,45,105,39,38,61,105,58,40,63,44,115,105,48,38,60,59,105,44,49,44,42,60,61,38,59,105,33,40,58,105,39,38,105,47,32,37,44,105,58,60,57,57,38,59,61,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),(function()local _t={49}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),bit32.bxor(4913,4919))end end,})_lI1by394=_lI1ba370:CreateDropdown({Name=_lI12945((function()local _t={26,40,63,44,45,105,10,38,39,47,32,46,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),Options=_lI1bj379(),CurrentOption={},MultipleOptions=false,Flag=(function()local _t={26,40,63,44,45,10,38,39,47,32,46,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),Callback=function(_lI1aq350)_lI1bx393=_lI1aq350 and _lI1aq350[bit32.bxor(4918,4919)]or nil end,})_lI1ba370:CreateButton({Name=_lI12945((function()local _t={5,38,40,45,105,10,38,39,47,32,46}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),Callback=function()if not _lI1bx393 then _lI1au354(_lI12945((function()local _t={26,44,37,44,42,61,105,40,105,42,38,39,47,32,46,105,47,32,59,58,61,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),(function()local _t={49}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())return end if _lI1bm382(_lI1bx393)then _lI1au354(string.format(_lI12945((function()local _t={16,38,60,59,105,42,38,39,47,32,46,105,107,108,58,107,105,62,40,58,105,37,38,40,45,44,45,105,58,60,42,42,44,58,58,47,60,37,37,48,104}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),_lI1bx393),(function()local _t={42,33,44,42,34}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())else _lI1au354(string.format(_lI12945((function()local _t={10,38,60,37,45,105,39,38,61,105,37,38,40,45,105,42,38,39,47,32,46,105,107,108,58,107,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),_lI1bx393),(function()local _t={49}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())end end,})_lI1ba370:CreateButton({Name=_lI12945((function()local _t={13,44,37,44,61,44,105,10,38,39,47,32,46}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),Callback=function()if not _lI1bx393 then _lI1au354(_lI12945((function()local _t={26,44,37,44,42,61,105,40,105,42,38,39,47,32,46,105,47,32,59,58,61,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),(function()local _t={49}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())return end local _lI155149=_lI1bx393 _lI1bp385(_lI155149)if _lI12s64==_lI155149 then _lI1bq386(nil)_lI1c0396()end _lI1bx393=nil _lI1c1397()_lI1au354(string.format(_lI12945((function()local _t={10,38,39,47,32,46,105,107,108,58,107,105,45,44,37,44,61,44,45,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),_lI155149),(function()local _t={61,59,40,58,33,100,123}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())end,})_lI1ba370:CreateButton({Name=_lI12945((function()local _t={26,44,61,105,40,58,105,8,60,61,38,5,38,40,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),Callback=function()if not _lI1bx393 then _lI1au354(_lI12945((function()local _t={26,44,37,44,42,61,105,40,105,42,38,39,47,32,46,105,47,32,59,58,61,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),(function()local _t={49}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())return end if not _lI11x33.ok then _lI1au354(_lI12945((function()local _t={10,38,60,37,45,105,39,38,61,105,58,40,63,44,115,105,48,38,60,59,105,44,49,44,42,60,61,38,59,105,33,40,58,105,39,38,105,47,32,37,44,105,58,60,57,57,38,59,61,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),(function()local _t={49}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),bit32.bxor(4913,4919))return end _lI1bq386(_lI1bx393)_lI1c0396()_lI1au354(string.format(_lI12945((function()local _t={107,108,58,107,105,62,32,37,37,105,37,38,40,45,105,40,60,61,38,36,40,61,32,42,40,37,37,48,105,39,44,49,61,105,61,32,36,44,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),_lI1bx393),(function()local _t={42,33,44,42,34}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())end,})_lI1ba370:CreateButton({Name=_lI12945((function()local _t={10,37,44,40,59,105,8,60,61,38,5,38,40,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),Callback=function()_lI1bq386(nil)_lI1c0396()_lI1au354(_lI12945((function()local _t={8,60,61,38,5,38,40,45,105,42,37,44,40,59,44,45,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),(function()local _t={42,33,44,42,34}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())end,})_lI1bz395=_lI1ba370:CreateLabel(_lI12945((function()local _t={8,60,61,38,5,38,40,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())..(function()local _t={115,105}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()..(_lI12s64 or _lI12945((function()local _t={39,38,39,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())))_lI1ba370:CreateSection(_lI12945((function()local _t={26,42,59,32,57,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()))local function _lI1c3399()for _lI1ad337,_lI1ae338 in pairs(_lI1a8332)do pcall(function()_lI1ae338:Set(_lI1ab335(_lI1aa334[_lI1ad337]))end)end _lI1au354(_lI12945((function()local _t={8,37,37,105,58,44,61,61,32,39,46,58,105,62,44,59,44,105,59,44,58,44,61,105,61,38,105,45,44,47,40,60,37,61,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),(function()local _t={42,33,44,42,34}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())end local function _lI1c4400(_lI1c5401)if _lI11f15==""then if _lI1c5401 then _lI1au354(_lI12945((function()local _t={28,57,45,40,61,44,105,42,33,44,42,34,105,32,58,105,39,38,61,105,58,44,61,105,60,57,103,105,25,60,61,105,40,105,37,32,39,34,105,32,39,105,28,25,13,8,29,12,22,28,27,5,105,40,61,105,61,33,44,105,61,38,57,105,38,47,105,61,33,44,105,58,42,59,32,57,61,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),(function()local _t={32,39,47,38}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),bit32.bxor(4912,4919))end return end local _lI12137,res=pcall(function()return game:HttpGet(_lI11f15)end)if not _lI12137 or type(_lI150144)~=(function()local _t={58,61,59,32,39,46}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()then if _lI1c5401 then _lI1au354(_lI12945((function()local _t={10,38,60,37,45,105,39,38,61,105,42,33,44,42,34,105,47,38,59,105,60,57,45,40,61,44,58,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),(function()local _t={49}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())end return end local _lI1c6402=_lI12541(_lI150144)if _lI1c6402~=""and _lI1c6402~=_lI11e14 then _lI1au354(string.format(_lI12945((function()local _t={28,57,45,40,61,44,105,40,63,40,32,37,40,43,37,44,115,105,63,108,58,105,97,48,38,60,105,33,40,63,44,105,63,108,58,96,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),_lI1c6402,_lI11e14),(function()local _t={45,38,62,39,37,38,40,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),bit32.bxor(4927,4919))elseif _lI1c5401 then _lI1au354(_lI12945((function()local _t={16,38,60,105,40,59,44,105,38,39,105,61,33,44,105,37,40,61,44,58,61,105,63,44,59,58,32,38,39,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),(function()local _t={42,33,44,42,34}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())end end _lI1ba370:CreateButton({Name=_lI12945((function()local _t={27,44,58,44,61,105,8,37,37,105,26,44,61,61,32,39,46,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),Callback=_lI1c3399,})_lI1ba370:CreateButton({Name=_lI12945((function()local _t={10,33,44,42,34,105,47,38,59,105,28,57,45,40,61,44,58}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),Callback=function()task.spawn(_lI1c4400,true)end,})local function _lI1c7403()_lI1au354(_lI12945((function()local _t={27,44,35,38,32,39,32,39,46,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),(function()local _t={59,44,47,59,44,58,33,100,42,62}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),bit32.bxor(4915,4919))task.spawn(function()pcall(function()local _lI1c8404=game.PrivateServerId~=""if#_lI1100:GetPlayers()<=bit32.bxor(4918,4919)and not _lI1c8404 then _lI11a10:Teleport(game.PlaceId,_lI11c12)else _lI11a10:TeleportToPlaceInstance(game.PlaceId,game.JobId,_lI11c12)end end)end)end local function _lI1c9405()if game.PrivateServerId~=""then _lI1au354(_lI12945((function()local _t={26,44,59,63,44,59,105,1,38,57,105,45,38,44,58,39,110,61,105,62,38,59,34,105,32,39,105,57,59,32,63,40,61,44,105,58,44,59,63,44,59,58,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),(function()local _t={49}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),bit32.bxor(4913,4919))return end _lI1au354(_lI12945((function()local _t={1,38,57,57,32,39,46,105,61,38,105,40,39,38,61,33,44,59,105,58,44,59,63,44,59,103,103,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),(function()local _t={58,33,60,47,47,37,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),bit32.bxor(4915,4919))task.spawn(function()local _lI12137,body=pcall(function()return game:HttpGet(((function()local _t={33,61,61,57,58,115,102,102,46,40,36,44,58,103,59,38,43,37,38,49,103,42,38,36,102,63,120,102,46,40,36,44,58,102,108,45,102,58,44,59,63,44,59,58,102,25,60,43,37,32,42,118,58,38,59,61,6,59,45,44,59,116,8,58,42,111,37,32,36,32,61,116,120,121,121}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()):format(game.PlaceId))end)if not _lI12137 then _lI1au354(_lI12945((function()local _t={10,38,60,37,45,105,39,38,61,105,46,44,61,105,61,33,44,105,58,44,59,63,44,59,105,37,32,58,61,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),(function()local _t={49}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),bit32.bxor(4913,4919))return end local _lI15i162,data=pcall(function()return _lI1188:JSONDecode(_lI1ca406)end)if not _lI15i162 or type(_lI1bo384)~=(function()local _t={61,40,43,37,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()or type(_lI1bo384.data)~=(function()local _t={61,40,43,37,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()then _lI1au354(_lI12945((function()local _t={10,38,60,37,45,105,39,38,61,105,46,44,61,105,61,33,44,105,58,44,59,63,44,59,105,37,32,58,61,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),(function()local _t={49}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),bit32.bxor(4913,4919))return end local _lI17q242={}for _,_lI12642 in ipairs(_lI1bo384.data)do if _lI12642.id~=game.JobId and(_lI12642.playing or bit32.bxor(4919,4919))<(_lI12642.maxPlayers or bit32.bxor(4919,4919))then table.insert(_lI17q242,_lI12642)end end if#_lI17q242==bit32.bxor(4919,4919)then _lI1au354(_lI12945((function()local _t={7,38,105,38,61,33,44,59,105,58,44,59,63,44,59,105,47,38,60,39,45,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),(function()local _t={49}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),bit32.bxor(4913,4919))return end local _lI1cb407=_lI17q242[math.random(bit32.bxor(4918,4919),#_lI17q242)]pcall(function()_lI11a10:TeleportToPlaceInstance(game.PlaceId,_lI1cb407.id,_lI11c12)end)end)end _lI1ba370:CreateButton({Name=_lI12945((function()local _t={26,44,59,63,44,59,105,1,38,57}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),Callback=_lI1c9405,})_lI1ba370:CreateButton({Name=_lI12945((function()local _t={27,44,35,38,32,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),Callback=_lI1c7403,})_lI1ba370:CreateLabel(_lI12945((function()local _t={31,44,59,58,32,38,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())..(function()local _t={115,105,63}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)().._lI11e14)task.spawn(function()for _=bit32.bxor(4918,4919),bit32.bxor(4875,4919)do if _lI11h17 then return end for _,_lI16v211 in ipairs(_lI1122:GetDescendants())do if _lI16v211:IsA((function()local _t={29,44,49,61,5,40,43,44,37}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())and _lI16v211.Text:find((function()local _t={26,33,38,62,105,27,40,48,47,32,44,37,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())then _lI16v211.Visible=false if _lI16v211.Parent and _lI16v211.Parent:IsA((function()local _t={14,60,32,6,43,35,44,42,61}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())then _lI16v211.Parent.Visible=false end end end task.wait(0.25)end end)local _lI1cc408=Instance.new((function()local _t={26,42,59,44,44,39,14,60,32}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI1cc408.Name=(function()local _t={10,37,40,60,45,44,1,60,43,29,38,46,46,37,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()_lI1cc408.ResetOnSpawn=false _lI1cc408.IgnoreGuiInset=true _lI1cc408.DisplayOrder=bit32.bxor(4304,4919)_lI1cc408.Parent=_lI11c12:WaitForChild((function()local _t={25,37,40,48,44,59,14,60,32}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())local _lI1cd409=Instance.new((function()local _t={0,36,40,46,44,11,60,61,61,38,39}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)())_lI1cd409.Size=UDim2.new(bit32.bxor(4919,4919),bit32.bxor(4871,4919),bit32.bxor(4919,4919),bit32.bxor(4871,4919))_lI1cd409.Position=UDim2.new(bit32.bxor(4919,4919),bit32.bxor(4921,4919),bit32.bxor(4919,4919),math.floor(_lI11d13.ViewportSize.Y*0.4))_lI1cd409.BackgroundColor3=Color3.fromRGB(bit32.bxor(4910,4919),bit32.bxor(4910,4919),bit32.bxor(4887,4919))_lI1cd409.AutoButtonColor=false _lI1cd409.Image=_lI11n23 _lI1cd409.ScaleType=Enum.ScaleType.Fit _lI1cd409.Parent=_lI1cc408 Instance.new((function()local _t={28,0,10,38,59,39,44,59}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),_lI1cd409).CornerRadius=UDim.new(bit32.bxor(4918,4919),bit32.bxor(4919,4919))local _lI1ce410=Instance.new((function()local _t={28,0,26,61,59,38,34,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),_lI1cd409)_lI1ce410.Color=_lI11l21 _lI1ce410.Thickness=bit32.bxor(4917,4919)local _lI1cf411=0.6 local _lI1cg412=true local _lI1ch413=tick()_lI1at353=function(_lI1ci414)if _lI1cg412==_lI1ci414 then return end _lI1cg412=_lI1ci414 local _lI16a190=_lI1ci414 and bit32.bxor(4919,4919)or _lI1cf411 local _lI1cj415=TweenInfo.new(0.35)_lI1144:Create(_lI1cd409,_lI1cj415,{BackgroundTransparency=_lI16a190,ImageTransparency=_lI16a190}):Play()_lI1144:Create(_lI1ce410,_lI1cj415,{Transparency=_lI16a190}):Play()end local function _lI1ck416()_lI1ch413=tick()_lI1at353(true)end local _lI1cl417=true local function _lI1cm418()_lI1cl417=not _lI1cl417 _lI13678:SetVisibility(_lI1cl417)_lI13375(bit32.bxor(4918,4919))end local _lI1cn419,moved=false,false local _lI1cp421,_lI1cq422 task.spawn(function()while not _lI11h17 do task.wait(0.3)if _lI151145.IconFade and not _lI1cn419 and tick()-_lI1ch413>bit32.bxor(4916,4919)then _lI1at353(false)end end end)_lI11j19(_lI1cd409.MouseEnter:Connect(_lI1ck416))_lI11j19(_lI1cd409.InputBegan:Connect(function(_lI189261)if _lI189261.UserInputType==Enum.UserInputType.MouseButton1 or _lI189261.UserInputType==Enum.UserInputType.Touch then _lI1cn419,moved=true,false _lI1cp421,startPos=_lI189261.Position,_lI1cd409.Position _lI1ck416()end end))_lI11j19(_lI1133.InputChanged:Connect(function(_lI189261)if not _lI1cn419 then return end if _lI189261.UserInputType==Enum.UserInputType.MouseMovement or _lI189261.UserInputType==Enum.UserInputType.Touch then local _lI16v211=_lI189261.Position-_lI1cp421 if _lI16v211.Magnitude>bit32.bxor(4913,4919)then _lI1co420=true end if _lI1co420 then _lI1ck416()local _lI16u210=workspace.CurrentCamera.ViewportSize local _lI1cr423=math.clamp(_lI1cq422.X.Offset+_lI16v211.X,bit32.bxor(4919,4919),_lI16u210.X-bit32.bxor(4871,4919))local _lI13x105=math.clamp(_lI1cq422.Y.Offset+_lI16v211.Y,bit32.bxor(4919,4919),_lI16u210.Y-bit32.bxor(4871,4919))_lI1cd409.Position=UDim2.new(bit32.bxor(4919,4919),_lI1cr423,bit32.bxor(4919,4919),_lI13x105)end end end))_lI11j19(_lI1133.InputEnded:Connect(function(_lI189261)if not _lI1cn419 then return end if _lI189261.UserInputType==Enum.UserInputType.MouseButton1 or _lI189261.UserInputType==Enum.UserInputType.Touch then _lI1cn419=false _lI1ch413=tick()if not _lI1co420 then _lI1cm418()_lI1cd409.Size=UDim2.new(bit32.bxor(4919,4919),bit32.bxor(4895,4919),bit32.bxor(4919,4919),bit32.bxor(4895,4919))_lI1144:Create(_lI1cd409,TweenInfo.new(0.2,Enum.EasingStyle.Back),{Size=UDim2.new(bit32.bxor(4919,4919),bit32.bxor(4871,4919),bit32.bxor(4919,4919),bit32.bxor(4871,4919))}):Play()end end end))local function _lI1cs424()if _lI11h17 then return end _lI11h17=true for _,_lI155149 in ipairs({(function()local _t={10,37,40,60,45,44,1,60,43,8,32,36}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={10,37,40,60,45,44,1,60,43,12,26,25}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={10,37,40,60,45,44,1,60,43,1,25}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),(function()local _t={10,37,40,60,45,44,1,60,43,4,38,63,44}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()})do pcall(function()_lI1111:UnbindFromRenderStep(_lI155149)end)end for _,_lI11k20 in ipairs(_lI11i18)do pcall(function()_lI11k20:Disconnect()end)end table.clear(_lI11i18)for _lI14y142 in pairs(_lI18v283)do _lI195293(_lI14y142)end for _lI14y142 in pairs(_lI19v319)do _lI1a3327(_lI14y142)end _lI151145.Aimlock=false _lI151145.Bhop=false _lI151145.Fly=false _lI151145.Noclip=false _lI151145.SpeedOn=false pcall(_lI18l273)for _,g in ipairs({_lI156150,_lI15a154,_lI1cc408,_lI13a82})do pcall(function()g:Destroy()end)end pcall(function()_lI13678:Destroy()end)if _lI11g16.ClaudeHubUnload==_lI1cs424 then _lI11g16.ClaudeHubUnload=nil end end _lI11g16.ClaudeHubUnload=_lI1cs424 _lI1ba370:CreateButton({Name=_lI12945((function()local _t={28,39,37,38,40,45,105,1,60,43}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),Callback=_lI1cs424,})_lI13880=true task.spawn(function()while not _lI13981 and not _lI11h17 do task.wait(0.2)end if _lI11h17 then return end _lI1ch413=tick()pcall(function()_lI13678:Notify({Title=_lI12945((function()local _t={30,44,37,42,38,36,44,101,105}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()).._lI11c12.DisplayName..(function()local _t={104}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),Content=_lI12945((function()local _t={10,37,40,60,45,44,105,1,60,43,105,37,38,40,45,44,45,105,58,60,42,42,44,58,58,47,60,37,37,48,103,105,12,39,35,38,48,104}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),Duration=bit32.bxor(4927,4919),Image=(function()local _t={33,40,39,45}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),})end)if not _lI18u282 then pcall(function()_lI13678:Notify({Title=_lI12945((function()local _t={1,44,40,45,58,105,60,57}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),Content=_lI12945((function()local _t={16,38,60,59,105,44,49,44,42,60,61,38,59,105,33,40,58,105,39,38,105,13,59,40,62,32,39,46,105,8,25,0,103,105,11,38,49,101,105,5,32,39,44,101,105,29,59,40,42,44,59,58,105,40,39,45,105,8,59,59,38,62,58,105,62,38,39,110,61,105,58,33,38,62,101,105,43,60,61,105,1,32,46,33,37,32,46,33,61,58,101,105,10,33,40,36,58,105,40,39,45,105,1,25,105,58,61,32,37,37,105,62,38,59,34,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),Duration=bit32.bxor(4927,4919),})end)end local _lI155149=_lI12q62()if _lI155149 then task.wait(bit32.bxor(4918,4919))if _lI1bm382(_lI155149)then _lI1c1397(_lI155149)_lI1au354(string.format(_lI12945((function()local _t={16,38,60,59,105,42,38,39,47,32,46,105,107,108,58,107,105,62,40,58,105,37,38,40,45,44,45,105,58,60,42,42,44,58,58,47,60,37,37,48,104}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),_lI155149),(function()local _t={42,33,44,42,34}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),bit32.bxor(4913,4919))else _lI1au354(string.format(_lI12945((function()local _t={8,60,61,38,5,38,40,45,105,42,38,39,47,32,46,105,107,108,58,107,105,62,40,58,105,39,38,61,105,47,38,60,39,45,103}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)()),_lI155149),(function()local _t={49}local _r={}for _i=1,#_t do _r[_i]=string.char(bit32.bxor(_t[_i],73))end return table.concat(_r)end)(),bit32.bxor(4913,4919))end end _lI1c4400(false)end) _0xstate=0 end end end
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local CoreGui = game:GetService("CoreGui")
+local UIS = game:GetService("UserInputService")
+local TweenService = game:GetService("TweenService")
+local SoundService = game:GetService("SoundService")
+local Debris = game:GetService("Debris")
+local ContentProvider = game:GetService("ContentProvider")
+local HttpService = game:GetService("HttpService")
+local Stats = game:GetService("Stats")
+local TeleportService = game:GetService("TeleportService")
+local VirtualUser = game:GetService("VirtualUser")
+
+local player = Players.LocalPlayer
+local camera = workspace.CurrentCamera
+
+math.randomseed(os.clock() * 1000000 % 2147483647)
+
+-- ===== VERSÃO / ATUALIZAÇÃO =====
+local VERSION = "1.2.0"
+-- Link (raw) de um arquivo de texto que contém só o número da versão mais nova, ex: "1.2.0".
+-- Deixe vazio para desativar a verificação.
+local UPDATE_URL = ""
+
+-- ===== RE-EXECUTAR: remove a instância antiga =====
+local env = (getgenv and getgenv()) or _G
+if env.ClaudeHubUnload then
+	pcall(env.ClaudeHubUnload)
+end
+
+local unloaded = false
+local conns = {}
+local function track(c)
+	table.insert(conns, c)
+	return c
+end
+
+local PINK = Color3.fromRGB(255, 105, 180)
+local LOGO_ID = 10149736886
+local LOGO = "rbxassetid://" .. LOGO_ID
+
+-- tempo da tela de carregamento: aleatório entre 10 e 40 segundos
+local LOADING_MIN, LOADING_MAX = 10, 40
+local LOADING_TIME = math.random(LOADING_MIN, LOADING_MAX)
+
+-- ===== ARQUIVOS =====
+local ROOT = "ClaudeHub"
+local CFG_DIR = ROOT .. "/configs"
+local LANG_FILE = ROOT .. "/lang.txt"
+local AUTO_FILE = ROOT .. "/autoload.txt"
+
+local function has(f) return type(f) == "function" end
+local FS = {
+	ok = has(writefile) and has(readfile) and has(isfile),
+	folders = has(makefolder) and has(isfolder),
+	list = has(listfiles),
+	del = has(delfile),
+}
+
+local function ensureDirs()
+	if not FS.folders then return end
+	pcall(function()
+		if not isfolder(ROOT) then makefolder(ROOT) end
+		if not isfolder(CFG_DIR) then makefolder(CFG_DIR) end
+	end)
+end
+ensureDirs()
+
+local function readText(path)
+	if not FS.ok then return nil end
+	local ok, r = pcall(function()
+		if isfile(path) then return readfile(path) end
+		return nil
+	end)
+	if ok then return r end
+	return nil
+end
+
+local function writeText(path, text)
+	if not FS.ok then return false end
+	ensureDirs()
+	local ok = pcall(function() writefile(path, text) end)
+	return ok
+end
+
+local function trim(s)
+	return (tostring(s or ""):gsub("^%s+", ""):gsub("%s+$", ""))
+end
+
+-- ===== IDIOMA =====
+local LANG = (trim(readText(LANG_FILE)) == "pt") and "pt" or "en"
+
+local PT = {
+	-- tela de carregamento
+	["Good morning"] = "Bom dia",
+	["Good afternoon"] = "Boa tarde",
+	["Good evening"] = "Boa noite",
+	["Starting..."] = "Iniciando...",
+	["Almost there..."] = "Quase lá...",
+	["Warming up Rayfield..."] = "Aquecendo o Rayfield...",
+	["Done!"] = "Pronto!",
+	["All done, sweetie. Go have fun~"] = "Tudo pronto, docinho. Vai se divertir~",
+	["Sounds"] = "Sons",
+	["Images"] = "Imagens",
+	["Record"] = "Recorde",
+	["Players"] = "Jogadores",
+	["Defaults"] = "Padrões",
+	["sounds"] = "sons",
+	["Save"] = "Salvar",
+	["OK"] = "OK",
+	["NO"] = "NÃO",
+	["Aimlock"] = "Aimlock",
+	["Visual / ESP"] = "Visual / ESP",
+	["HP Display"] = "Exibir HP",
+	["Kill Sounds"] = "Sons de Kill",
+	["Multi Kill"] = "Multi Kill",
+	["Streak HUD"] = "HUD de Sequência",
+	["BunnyHop"] = "BunnyHop",
+	["Crosshair"] = "Crosshair",
+	["Interface"] = "Interface",
+	-- abas
+	["Custom"] = "Personalizar",
+	["Others"] = "Outros",
+	["Settings"] = "Ajustes",
+	-- Aimlock
+	["Main"] = "Principal",
+	["Aimlock Keybind"] = "Atalho do Aimlock",
+	["Aim Priority"] = "Prioridade da Mira",
+	["Aim Target"] = "Alvo da Mira",
+	["Smoothness"] = "Suavização",
+	["Aim FOV"] = "Aim FOV",
+	["FOV Size"] = "Tamanho do FOV",
+	["FOV Color"] = "Cor do FOV",
+	["FOV RGB"] = "FOV RGB",
+	["Checks"] = "Verificações",
+	["Wallcheck"] = "Wallcheck",
+	["Teamcheck"] = "Teamcheck",
+	-- Visual
+	["Highlights"] = "Destaques",
+	["Chams"] = "Chams",
+	["Box"] = "Caixa",
+	["Line"] = "Linha",
+	["Tracers"] = "Traçadores",
+	["FOV Arrows"] = "Setas de FOV",
+	["HP"] = "HP",
+	["HP Style"] = "Estilo do HP",
+	["Color"] = "Cor",
+	["ESP Color"] = "Cor do ESP",
+	["ESP RGB"] = "ESP RGB",
+	-- Custom
+	["Crosshair Style"] = "Estilo do Crosshair",
+	["Crosshair Size"] = "Tamanho do Crosshair",
+	["Kill Sound"] = "Som de Kill",
+	["Volume"] = "Volume",
+	["Test Sound"] = "Testar Som",
+	["Multi Kill (Double / Triple)"] = "Multi Kill (Double / Triple)",
+	["Multi Kill Time"] = "Tempo do Multi Kill",
+	["Kill Streak"] = "Sequência de Kills",
+	["Kill Streak HUD"] = "HUD de Sequência",
+	-- Others
+	["BunnyHop Keybind"] = "Atalho do BunnyHop",
+	["BunnyHop Style"] = "Estilo do BunnyHop",
+	["BunnyHop Mode"] = "Modo do BunnyHop",
+	["Call of Duty"] = "Call of Duty",
+	["Speed Gain per Hop"] = "Ganho de Velocidade por Pulo",
+	["Max Speed"] = "Velocidade Máxima",
+	["Performance"] = "Desempenho",
+	["FPS & Ping"] = "FPS e Ping",
+	["Floating Icon"] = "Ícone Flutuante",
+	["Fade Floating Icon"] = "Ícone Flutuante Transparente",
+	-- Aimlock extra
+	["Targets"] = "Alvos",
+	["Ignore Friends"] = "Ignorar Amigos",
+	["Ignored Players"] = "Jogadores Ignorados",
+	["Update Player List"] = "Atualizar Lista",
+	["Prediction"] = "Previsão",
+	["Ping Prediction"] = "Previsão por Ping",
+	["Prediction Strength"] = "Força da Previsão",
+	["Player list updated: %d players, %d friends."] = "Lista atualizada: %d jogadores, %d amigos.",
+	-- Visual extra
+	["Name"] = "Nome",
+	["Distance"] = "Distância",
+	["Skeleton"] = "Esqueleto",
+	["Camera"] = "Câmera",
+	["Custom Camera FOV"] = "FOV da Câmera Personalizado",
+	["Camera FOV"] = "FOV da Câmera",
+	-- More
+	["Fly Keybind"] = "Atalho do Fly",
+	["Fly Speed"] = "Velocidade do Fly",
+	["Speed"] = "Velocidade",
+	["Speed Value"] = "Valor da Velocidade",
+	["Movement"] = "Movimento",
+	["Infinite Jump"] = "Pulo Infinito",
+	["Misc"] = "Diversos",
+	-- Servidor
+	["Server Hop"] = "Trocar de Servidor",
+	["Rejoin"] = "Reentrar",
+	["Hopping to another server..."] = "Trocando de servidor...",
+	["Rejoining..."] = "Reentrando...",
+	["No other server found."] = "Nenhum outro servidor encontrado.",
+	["Server Hop doesn't work in private servers."] = "Server Hop não funciona em servidor privado.",
+	["Could not get the server list."] = "Não foi possível obter a lista de servidores.",
+	-- Ajustes
+	["Language"] = "Idioma",
+	["Configs"] = "Configurações Salvas",
+	["Config Name"] = "Nome da Configuração",
+	["Type a name..."] = "Digite um nome...",
+	["Save Config"] = "Salvar Configuração",
+	["Saved Configs"] = "Configurações Salvas",
+	["Load Config"] = "Carregar Configuração",
+	["Delete Config"] = "Excluir Configuração",
+	["Set as AutoLoad"] = "Definir como AutoLoad",
+	["Clear AutoLoad"] = "Limpar AutoLoad",
+	["AutoLoad"] = "AutoLoad",
+	["none"] = "nenhuma",
+	["Script"] = "Script",
+	["Reset All Settings"] = "Resetar Tudo",
+	["Unload Hub"] = "Descarregar Hub",
+	["Check for Updates"] = "Verificar Atualizações",
+	["Version"] = "Versão",
+	-- notificações
+	["Welcome, "] = "Bem-vindo, ",
+	["Claude Hub loaded successfully. Enjoy!"] = "Claude Hub carregado com sucesso. Aproveite!",
+	["Heads up"] = "Atenção",
+	["Your executor has no Drawing API. Box, Line, Tracers and Arrows won't show, but Highlights, Chams and HP still work."] =
+		"Seu executor não tem Drawing API. Caixa, Linha, Traçadores e Setas não vão aparecer, mas Destaques, Chams e HP continuam funcionando.",
+	["Language saved! It will apply the next time the Hub loads."] = "Idioma salvo! Será aplicado na próxima vez que o Hub carregar.",
+	["Could not save: your executor has no file support."] = "Não foi possível salvar: seu executor não tem suporte a arquivos.",
+	["Type a config name first."] = "Digite o nome da configuração primeiro.",
+	['Config "%s" saved!'] = 'Configuração "%s" salva!',
+	["Select a config first."] = "Selecione uma configuração primeiro.",
+	['Your config "%s" was loaded successfully!'] = 'Sua configuração "%s" foi carregada com sucesso!',
+	['Could not load config "%s".'] = 'Não foi possível carregar a configuração "%s".',
+	['Config "%s" deleted.'] = 'Configuração "%s" excluída.',
+	['"%s" will load automatically next time.'] = '"%s" será carregada automaticamente da próxima vez.',
+	["AutoLoad cleared."] = "AutoLoad removido.",
+	['AutoLoad config "%s" was not found.'] = 'A configuração de AutoLoad "%s" não foi encontrada.',
+	["All settings were reset to default."] = "Todas as configurações voltaram ao padrão.",
+	["Update check is not set up. Put a link in UPDATE_URL at the top of the script."] =
+		"A verificação de atualização não está configurada. Coloque um link em UPDATE_URL no topo do script.",
+	["Could not check for updates."] = "Não foi possível verificar atualizações.",
+	["Update available: v%s (you have v%s)."] = "Atualização disponível: v%s (você tem v%s).",
+	["You are on the latest version."] = "Você está na versão mais recente.",
+}
+
+local function T(s, lang)
+	if (lang or LANG) == "pt" then
+		return PT[s] or s
+	end
+	return s
+end
+
+-- ===== SONS =====
+local WELCOME_SOUNDS = {
+	104820311651633,
+	128178107375076,
+	94572127759299,
+	70980314860060,
+	128073060018573,
+}
+
+local DOUBLE_KILL_SOUND = 937894293
+local TRIPLE_KILL_SOUND = 6410923021
+
+local KILL_ORDER = {
+	"Girl Laugh",
+	"Bark Fart",
+	"Screaming Chicken",
+	"Venci do Alan",
+	"Senhor Farofa",
+	"Chora Não",
+	"Sei Lá",
+	"Zelda Clock",
+	"Risadas Gulosas",
+	"Chama Outra Sombra Sukuna",
+	"Olha o Beta",
+	"Jacaré Vá Pra Casa!",
+	"Nice Fight Boy",
+}
+
+local KILL_SOUNDS = {
+	["Girl Laugh"] = 82719020266339,
+	["Bark Fart"] = 70833715990270,
+	["Screaming Chicken"] = 140505775566543,
+	["Venci do Alan"] = 123187802093895,
+	["Senhor Farofa"] = 78677856436480,
+	["Chora Não"] = 118295983849392,
+	["Sei Lá"] = 137887059021698,
+	["Zelda Clock"] = 18908230491,
+	["Risadas Gulosas"] = 139711563713822,
+	["Chama Outra Sombra Sukuna"] = 124535869243566,
+	["Olha o Beta"] = 135522917021560,
+	["Jacaré Vá Pra Casa!"] = 102271362353212,
+	["Nice Fight Boy"] = 91860169873689,
+}
+
+-- sons que começam depois de X segundos (pula o início do áudio)
+local KILL_START = {
+	["Bark Fart"] = 0.5,
+	["Screaming Chicken"] = 0.5,
+}
+
+-- ===== DICAS DA TELA DE CARREGAMENTO (versão Mommy) =====
+local TIPS_EN = {
+	"Mommy is getting everything ready for you, sweetie~",
+	"Tip: press Q to toggle Aimlock. Good kids use shortcuts~",
+	"Drink some water, sweetie. Mommy worries about you.",
+	"Tip: drag my little icon anywhere on the screen.",
+	"Don't sit too close to the screen, okay? Mommy is watching~",
+	"Tip: set Smoothness higher if you want to look more legit.",
+	"Such a good player. Mommy is so proud of you!",
+	"Tip: turn Aim FOV off for a full 360 lock.",
+	"Take a break after a few matches, honey. Stretch a little~",
+	"Tip: Multi Kill gets you Double and Triple sounds. Show off a little!",
+	"Did you eat today? Mommy made you a snack, so don't skip meals.",
+	"Tip: BunnyHop in Call of Duty style gains speed on every jump.",
+	"Mommy believes in you. Go get them, champ!",
+	"Tip: keep Wallcheck on so you only lock onto what you can see.",
+	"Don't rage if you lose. Mommy still loves you~",
+	"Tip: save your setup in the Settings tab and set it as AutoLoad.",
+}
+
+local TIPS_PT = {
+	"A mamãe está deixando tudo pronto pra você, docinho~",
+	"Dica: aperte Q para ligar/desligar o Aimlock. Crianças boazinhas usam atalhos~",
+	"Beba um pouco de água, docinho. A mamãe se preocupa com você.",
+	"Dica: arraste meu ícone pra qualquer lugar da tela.",
+	"Não sente muito perto da tela, tá? A mamãe está de olho~",
+	"Dica: aumente a Suavização se quiser parecer mais legítimo.",
+	"Que jogador bom. A mamãe tem tanto orgulho de você!",
+	"Dica: desligue o Aim FOV para travar a mira em 360°.",
+	"Faça uma pausa depois de algumas partidas, querido. Se alongue um pouquinho~",
+	"Dica: o Multi Kill toca os sons de Double e Triple. Se exiba um pouquinho!",
+	"Você comeu hoje? A mamãe fez um lanchinho pra você, então não pule refeições.",
+	"Dica: o BunnyHop estilo Call of Duty ganha velocidade a cada pulo.",
+	"A mamãe acredita em você. Vai lá pegar eles, campeão!",
+	"Dica: deixe o Wallcheck ligado pra só travar no que você consegue ver.",
+	"Não fique com raiva se perder. A mamãe ainda te ama~",
+	"Dica: salve seu setup na aba Ajustes e defina como AutoLoad.",
+}
+
+local STATUS_EN = {
+	"Brushing Mommy's hair...",
+	"Counting your headshots...",
+	"Polishing the crosshair...",
+	"Feeding the kill sounds...",
+	"Tucking the bugs into bed...",
+	"Asking Mommy for permission...",
+	"Teaching the hearts to fall...",
+	"Warming up the cookies...",
+	"Tying the ribbon on the Hub...",
+	"Putting on the cute outfit...",
+}
+
+local STATUS_PT = {
+	"Penteando o cabelo da mamãe...",
+	"Contando seus headshots...",
+	"Polindo a mira...",
+	"Alimentando os kill sounds...",
+	"Colocando os bugs pra dormir...",
+	"Pedindo permissão pra mamãe...",
+	"Ensinando os corações a cair...",
+	"Esquentando os biscoitos...",
+	"Amarrando o laço no Hub...",
+	"Vestindo a roupinha fofa...",
+}
+
+local LOADING_TIPS = (LANG == "pt") and TIPS_PT or TIPS_EN
+local STATUS_LINES = (LANG == "pt") and STATUS_PT or STATUS_EN
+
+-- ===== IMAGENS =====
+local CROSSHAIRS = {
+	["One Piece"]   = "rbxassetid://11759198682",
+	["Heart"]       = "rbxassetid://11754490323",
+	["Rinnegan"]    = "rbxassetid://11915618891",
+	["Dragon Ball"] = "rbxassetid://11759192985",
+	["Anime Girl"]  = "rbxassetid://7831350554",
+}
+
+local HEART = {
+	full  = "rbxassetid://71982775577774",
+	half  = "rbxassetid://112532643693600",
+	empty = "rbxassetid://72490262317198",
+}
+
+-- ===== AIM TARGET (R6 e R15) =====
+local PART_MAP = {
+	Humanoid = {"HumanoidRootPart"},
+	Head     = {"Head"},
+	Torso    = {"UpperTorso", "Torso"},
+	Arms     = {"LeftUpperArm", "RightUpperArm", "Left Arm", "Right Arm"},
+	Legs     = {"LeftUpperLeg", "RightUpperLeg", "Left Leg", "Right Leg"},
+}
+
+-- ===== AUTOLOAD (lido cedo pra aparecer na tela de carregamento) =====
+local function getAutoload()
+	local n = trim(readText(AUTO_FILE))
+	if n == "" then return nil end
+	return n
+end
+local autoloadName = getAutoload()
+
+-- ===== SOUND =====
+local function playSound(id, volume, startAt)
+	local s = Instance.new("Sound")
+	s.SoundId = "rbxassetid://" .. id
+	s.Volume = volume or 1
+	s.Parent = SoundService
+	Debris:AddItem(s, 15)
+	s.Ended:Connect(function() s:Destroy() end)
+
+	if startAt and startAt > 0 then
+		task.spawn(function()
+			local t0 = tick()
+			while not s.IsLoaded and s.Parent and tick() - t0 < 3 do
+				task.wait()
+			end
+			if not s.Parent then return end
+			s.TimePosition = startAt
+			s:Play()
+		end)
+	else
+		s:Play()
+	end
+end
+
+local function randomWelcomeId()
+	return WELCOME_SOUNDS[math.random(1, #WELCOME_SOUNDS)]
+end
+
+local function playWelcome(volume)
+	playSound(randomWelcomeId(), volume or 1.5)
+end
+
+-- toca e ESPERA terminar
+local function playSoundAndWait(id, volume)
+	local s = Instance.new("Sound")
+	s.SoundId = "rbxassetid://" .. id
+	s.Volume = volume or 1
+	s.Parent = SoundService
+
+	local done = false
+	s.Ended:Connect(function() done = true end)
+	s:Play()
+
+	local t0 = tick()
+	while not done and tick() - t0 < 20 do
+		if not s.IsLoaded and tick() - t0 > 3 then break end
+		task.wait(0.05)
+	end
+	s:Destroy()
+end
+
+-- som do ícone: UM som por clique, SEM fila
+local welcomeBusy = false
+local function playWelcomeOnce(volume)
+	if welcomeBusy then return end
+	welcomeBusy = true
+	task.spawn(function()
+		playSoundAndWait(randomWelcomeId(), volume or 1)
+		welcomeBusy = false
+	end)
+end
+
+-- ===== PARENT DAS GUIS =====
+local function guiParent()
+	local ok, parent = pcall(function()
+		return (gethui and gethui()) or CoreGui
+	end)
+	if ok and parent then return parent end
+	return player:WaitForChild("PlayerGui")
+end
+
+-- ===== TELA DE CARREGAMENTO =====
+local Rayfield
+local rfFailed = false
+local uiReady = false
+local loadingDone = false
+local loadGuiRef
+
+task.spawn(function()
+	local loadGui = Instance.new("ScreenGui")
+	loadGui.Name = "ClaudeHubLoading"
+	loadGui.ResetOnSpawn = false
+	loadGui.IgnoreGuiInset = true
+	loadGui.DisplayOrder = 1000000
+	loadGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+	local okP = pcall(function() loadGui.Parent = guiParent() end)
+	if not okP or not loadGui.Parent then
+		loadGui.Parent = player:WaitForChild("PlayerGui")
+	end
+	loadGuiRef = loadGui
+
+	local root = Instance.new("CanvasGroup")
+	root.Size = UDim2.new(1, 0, 1, 0)
+	root.BackgroundColor3 = Color3.fromRGB(14, 10, 20)
+	root.BorderSizePixel = 0
+	root.Active = true
+	root.Parent = loadGui
+
+	-- ---------- FUNDO: CORAÇÕES CAINDO ----------
+	local bgHearts = {}
+	for i = 1, 18 do
+		local h = Instance.new("TextLabel")
+		h.BackgroundTransparency = 1
+		h.Font = Enum.Font.SourceSansBold
+		h.Text = "♥"
+		h.TextColor3 = PINK
+		h.TextSize = math.random(14, 30)
+		h.TextTransparency = 0.55 + math.random() * 0.3
+		h.Size = UDim2.new(0, 30, 0, 30)
+		h.ZIndex = 1
+		h.Parent = root
+		bgHearts[i] = {
+			obj = h,
+			x = math.random(),
+			y = math.random(),
+			speed = 0.05 + math.random() * 0.08,
+			phase = math.random() * 6.28,
+			sway = 0.01 + math.random() * 0.015,
+		}
+	end
+
+	-- ---------- COLUNA ESQUERDA ----------
+	local left = Instance.new("Frame")
+	left.AnchorPoint = Vector2.new(0.5, 0.5)
+	left.Position = UDim2.new(0.27, 0, 0.46, 0)
+	left.Size = UDim2.new(0, 300, 0, 270)
+	left.BackgroundTransparency = 1
+	left.ZIndex = 2
+	left.Parent = root
+
+	local hour = tonumber(os.date("%H")) or 12
+	local greetKey = hour < 12 and "Good morning" or (hour < 18 and "Good afternoon" or "Good evening")
+	local greeting = Instance.new("TextLabel")
+	greeting.Size = UDim2.new(1, 0, 0, 22)
+	greeting.BackgroundTransparency = 1
+	greeting.Font = Enum.Font.GothamMedium
+	greeting.TextSize = 16
+	greeting.TextColor3 = Color3.new(1, 1, 1)
+	greeting.Text = T(greetKey) .. ", " .. player.DisplayName .. "~"
+	greeting.Parent = left
+
+	local logoFrame = Instance.new("Frame")
+	logoFrame.AnchorPoint = Vector2.new(0.5, 0)
+	logoFrame.Position = UDim2.new(0.5, 0, 0, 34)
+	logoFrame.Size = UDim2.new(0, 104, 0, 104)
+	logoFrame.BackgroundTransparency = 1
+	logoFrame.Parent = left
+
+	local glow = Instance.new("Frame")
+	glow.AnchorPoint = Vector2.new(0.5, 0.5)
+	glow.Position = UDim2.new(0.5, 0, 0.5, 0)
+	glow.Size = UDim2.new(1.35, 0, 1.35, 0)
+	glow.BackgroundColor3 = PINK
+	glow.BackgroundTransparency = 0.8
+	glow.BorderSizePixel = 0
+	glow.Parent = logoFrame
+	Instance.new("UICorner", glow).CornerRadius = UDim.new(1, 0)
+
+	local logo = Instance.new("ImageLabel")
+	logo.AnchorPoint = Vector2.new(0.5, 0.5)
+	logo.Position = UDim2.new(0.5, 0, 0.5, 0)
+	logo.Size = UDim2.new(1, 0, 1, 0)
+	logo.BackgroundColor3 = Color3.fromRGB(25, 25, 32)
+	logo.Image = LOGO
+	logo.ScaleType = Enum.ScaleType.Fit
+	logo.Parent = logoFrame
+	Instance.new("UICorner", logo).CornerRadius = UDim.new(1, 0)
+	local logoStroke = Instance.new("UIStroke", logo)
+	logoStroke.Color = PINK
+	logoStroke.Thickness = 3
+
+	local title = Instance.new("TextLabel")
+	title.Position = UDim2.new(0, 0, 0, 148)
+	title.Size = UDim2.new(1, 0, 0, 28)
+	title.BackgroundTransparency = 1
+	title.Font = Enum.Font.GothamBold
+	title.TextSize = 24
+	title.TextColor3 = Color3.new(1, 1, 1)
+	title.Text = "Claude Hub"
+	title.Parent = left
+
+	local status = Instance.new("TextLabel")
+	status.Position = UDim2.new(0, 0, 0, 178)
+	status.Size = UDim2.new(1, 0, 0, 18)
+	status.BackgroundTransparency = 1
+	status.Font = Enum.Font.GothamMedium
+	status.TextSize = 14
+	status.TextColor3 = PINK
+	status.Text = T("Starting...")
+	status.Parent = left
+
+	local barBg = Instance.new("Frame")
+	barBg.AnchorPoint = Vector2.new(0.5, 0)
+	barBg.Position = UDim2.new(0.5, 0, 0, 206)
+	barBg.Size = UDim2.new(0, 240, 0, 8)
+	barBg.BackgroundColor3 = Color3.fromRGB(40, 32, 50)
+	barBg.BorderSizePixel = 0
+	barBg.Parent = left
+	Instance.new("UICorner", barBg).CornerRadius = UDim.new(1, 0)
+
+	local barFill = Instance.new("Frame")
+	barFill.Size = UDim2.new(0, 0, 1, 0)
+	barFill.BackgroundColor3 = PINK
+	barFill.BorderSizePixel = 0
+	barFill.ClipsDescendants = true
+	barFill.Parent = barBg
+	Instance.new("UICorner", barFill).CornerRadius = UDim.new(1, 0)
+
+	local shine = Instance.new("Frame")
+	shine.Size = UDim2.new(0, 36, 1, 0)
+	shine.BackgroundColor3 = Color3.new(1, 1, 1)
+	shine.BackgroundTransparency = 0.65
+	shine.BorderSizePixel = 0
+	shine.Parent = barFill
+
+	local tipHeart = Instance.new("TextLabel")
+	tipHeart.AnchorPoint = Vector2.new(0.5, 0.5)
+	tipHeart.Position = UDim2.new(0, 0, 0.5, 0)
+	tipHeart.Size = UDim2.new(0, 22, 0, 22)
+	tipHeart.BackgroundTransparency = 1
+	tipHeart.Font = Enum.Font.SourceSansBold
+	tipHeart.Text = "♥"
+	tipHeart.TextSize = 22
+	tipHeart.TextColor3 = Color3.fromRGB(255, 200, 225)
+	tipHeart.ZIndex = 3
+	tipHeart.Parent = barBg
+
+	local percent = Instance.new("TextLabel")
+	percent.Position = UDim2.new(0, 0, 0, 220)
+	percent.Size = UDim2.new(1, 0, 0, 16)
+	percent.BackgroundTransparency = 1
+	percent.Font = Enum.Font.GothamMedium
+	percent.TextSize = 12
+	percent.TextColor3 = Color3.fromRGB(190, 170, 195)
+	percent.Text = "0%"
+	percent.Parent = left
+
+	-- ---------- COLUNA DIREITA ----------
+	local right = Instance.new("Frame")
+	right.AnchorPoint = Vector2.new(0.5, 0.5)
+	right.Position = UDim2.new(0.73, 0, 0.46, 0)
+	right.Size = UDim2.new(0, 300, 0, 270)
+	right.BackgroundTransparency = 1
+	right.ZIndex = 2
+	right.Parent = root
+
+	local function makeInfo(y, h)
+		local l = Instance.new("TextLabel")
+		l.Position = UDim2.new(0, 0, 0, y)
+		l.Size = UDim2.new(1, 0, 0, h)
+		l.BackgroundTransparency = 1
+		l.Font = Enum.Font.GothamMedium
+		l.TextSize = 13
+		l.TextWrapped = true
+		l.TextXAlignment = Enum.TextXAlignment.Left
+		l.TextYAlignment = Enum.TextYAlignment.Top
+		l.TextColor3 = Color3.fromRGB(235, 215, 235)
+		l.Parent = right
+		return l
+	end
+
+	local counters = makeInfo(0, 18)
+
+	local checkFrame = Instance.new("Frame")
+	checkFrame.Position = UDim2.new(0, 0, 0, 24)
+	checkFrame.Size = UDim2.new(1, 0, 0, 100)
+	checkFrame.BackgroundTransparency = 1
+	checkFrame.Parent = right
+	local grid = Instance.new("UIGridLayout", checkFrame)
+	grid.CellSize = UDim2.new(0, 146, 0, 20)
+	grid.CellPadding = UDim2.new(0, 6, 0, 0)
+	grid.SortOrder = Enum.SortOrder.LayoutOrder
+
+	local checkNames = {
+		"Aimlock", "Visual / ESP", "HP Display", "Kill Sounds", "Multi Kill",
+		"Streak HUD", "BunnyHop", "Crosshair", "Interface",
+	}
+	local checkItems = {}
+	for i, name in ipairs(checkNames) do
+		local l = Instance.new("TextLabel")
+		l.LayoutOrder = i
+		l.BackgroundTransparency = 1
+		l.Font = Enum.Font.SourceSansSemibold
+		l.TextSize = 16
+		l.TextXAlignment = Enum.TextXAlignment.Left
+		l.TextColor3 = Color3.fromRGB(150, 135, 160)
+		l.Text = "○ " .. T(name)
+		l.Parent = checkFrame
+		checkItems[i] = {label = l, name = T(name), done = false}
+	end
+
+	local drawOk = pcall(function() return Drawing.new end)
+	local saveOk = (type(writefile) == "function") and (type(readfile) == "function")
+	local guiOk = (type(gethui) == "function")
+	local function yn(v) return v and T("OK") or T("NO") end
+	local execLabel = makeInfo(132, 18)
+	execLabel.Text = "Drawing: " .. yn(drawOk) .. "  •  " .. T("Save") .. ": " .. yn(saveOk) .. "  •  GUI: " .. yn(guiOk)
+	execLabel.TextColor3 = (drawOk and saveOk and guiOk) and PINK or Color3.fromRGB(255, 190, 120)
+
+	local recordPreview = 0
+	pcall(function()
+		if isfile and isfile("ClaudeHub_best.txt") then
+			recordPreview = tonumber(readfile("ClaudeHub_best.txt")) or 0
+		end
+	end)
+	local statsLabel = makeInfo(154, 18)
+
+	local configLabel = makeInfo(176, 52)
+	configLabel.Text = T("Defaults") .. ": Wallcheck ON  •  HP ON  •  " .. T("Kill Sound") .. ": " .. #KILL_ORDER .. " " .. T("sounds")
+		.. "\nAutoLoad: " .. (autoloadName or T("none"))
+	configLabel.TextColor3 = Color3.fromRGB(190, 170, 195)
+
+	-- ---------- DICAS (embaixo) ----------
+	local tipLabel = Instance.new("TextLabel")
+	tipLabel.AnchorPoint = Vector2.new(0.5, 1)
+	tipLabel.Position = UDim2.new(0.5, 0, 1, -14)
+	tipLabel.Size = UDim2.new(0, 520, 0, 34)
+	tipLabel.BackgroundTransparency = 1
+	tipLabel.Font = Enum.Font.GothamMedium
+	tipLabel.TextSize = 14
+	tipLabel.TextWrapped = true
+	tipLabel.TextColor3 = Color3.fromRGB(235, 215, 235)
+	tipLabel.TextTransparency = 1
+	tipLabel.Text = ""
+	tipLabel.ZIndex = 2
+	tipLabel.Parent = root
+
+	local showingTips = true
+
+	local function shuffled(n)
+		local order = {}
+		for i = 1, n do order[i] = i end
+		for i = n, 2, -1 do
+			local j = math.random(1, i)
+			order[i], order[j] = order[j], order[i]
+		end
+		return order
+	end
+
+	task.spawn(function()
+		local order = shuffled(#LOADING_TIPS)
+		local idx = 1
+		while showingTips and loadGui.Parent do
+			tipLabel.Text = LOADING_TIPS[order[idx]]
+			TweenService:Create(tipLabel, TweenInfo.new(0.35), {TextTransparency = 0}):Play()
+			task.wait(2.5)
+			if not showingTips then break end
+			TweenService:Create(tipLabel, TweenInfo.new(0.35), {TextTransparency = 1}):Play()
+			task.wait(0.4)
+			idx = idx % #order + 1
+		end
+	end)
+
+	task.spawn(function()
+		local order = shuffled(#STATUS_LINES)
+		local idx = 1
+		while showingTips and loadGui.Parent do
+			status.Text = STATUS_LINES[order[idx]]
+			idx = idx % #order + 1
+			task.wait(1.3)
+		end
+	end)
+
+	-- ---------- PRÉ-CARREGAMENTO (áudio baixo) ----------
+	local soundsTotal, soundsLoaded = 0, 0
+	local imagesTotal, imagesLoaded = 0, 0
+	local preloaded = false
+
+	task.spawn(function()
+		local ids, seen = {}, {}
+		local function add(id)
+			if not seen[id] then
+				seen[id] = true
+				table.insert(ids, id)
+			end
+		end
+		for _, id in ipairs(WELCOME_SOUNDS) do add(id) end
+		for _, id in pairs(KILL_SOUNDS) do add(id) end
+		add(DOUBLE_KILL_SOUND)
+		add(TRIPLE_KILL_SOUND)
+
+		local sounds = {}
+		for _, id in ipairs(ids) do
+			local s = Instance.new("Sound")
+			s.SoundId = "rbxassetid://" .. id
+			s.Volume = 0.02
+			s.Parent = SoundService
+			table.insert(sounds, s)
+		end
+
+		local images = {LOGO}
+		for _, v in pairs(CROSSHAIRS) do table.insert(images, v) end
+		for _, v in pairs(HEART) do table.insert(images, v) end
+
+		soundsTotal = #sounds
+		imagesTotal = #images
+
+		pcall(function()
+			ContentProvider:PreloadAsync(images, function()
+				imagesLoaded = math.min(imagesLoaded + 1, imagesTotal)
+			end)
+		end)
+		imagesLoaded = imagesTotal
+
+		pcall(function()
+			ContentProvider:PreloadAsync(sounds, function()
+				soundsLoaded = math.min(soundsLoaded + 1, soundsTotal)
+			end)
+		end)
+		soundsLoaded = soundsTotal
+
+		for _, s in ipairs(sounds) do
+			pcall(function() s:Play() end)
+			task.wait(0.12)
+			pcall(function() s:Stop() end)
+			s:Destroy()
+		end
+
+		preloaded = true
+	end)
+
+	-- ---------- ANIMAÇÃO POR FRAME ----------
+	local t0 = tick()
+	local finished = false
+	local spin = RunService.RenderStepped:Connect(function(dt)
+		local now = tick()
+		local elapsed = now - t0
+
+		logo.Rotation = (logo.Rotation + dt * 220) % 360
+		glow.BackgroundTransparency = 0.78 + math.sin(now * 3) * 0.1
+
+		local p = finished and 1 or math.clamp(elapsed / LOADING_TIME, 0, 0.97)
+		barFill.Size = UDim2.new(p, 0, 1, 0)
+		tipHeart.Position = UDim2.new(p, 0, 0.5, 0)
+		shine.Position = UDim2.new(0, ((now * 180) % 300) - 40, 0, 0)
+		percent.Text = math.floor(p * 100) .. "%"
+
+		for _, h in ipairs(bgHearts) do
+			h.y += h.speed * dt
+			if h.y > 1.08 then
+				h.y = -0.08
+				h.x = math.random()
+			end
+			h.obj.Position = UDim2.new(h.x + math.sin(now * 1.5 + h.phase) * h.sway, 0, h.y, 0)
+		end
+
+		counters.Text = T("Sounds") .. " " .. soundsLoaded .. "/" .. soundsTotal .. "  •  " .. T("Images") .. " " .. imagesLoaded .. "/" .. imagesTotal
+		statsLabel.Text = T("Record") .. ": " .. recordPreview .. "  •  " .. T("Players") .. ": " .. #Players:GetPlayers()
+
+		for i, it in ipairs(checkItems) do
+			if not it.done then
+				local ready
+				if i < #checkItems then
+					ready = elapsed >= (i / #checkItems) * LOADING_TIME * 0.75
+				else
+					ready = uiReady and elapsed >= LOADING_TIME * 0.8
+				end
+				if ready then
+					it.done = true
+					it.label.Text = "✔ " .. it.name
+					it.label.TextColor3 = PINK
+				end
+			end
+		end
+	end)
+
+	while (tick() - t0 < LOADING_TIME) or ((not preloaded or not uiReady) and tick() - t0 < LOADING_TIME + 25) do
+		task.wait(0.1)
+		if tick() - t0 > LOADING_TIME and not (preloaded and uiReady) then
+			showingTips = false
+			status.Text = T("Almost there...")
+		end
+	end
+
+	showingTips = false
+
+	if Rayfield then
+		status.Text = T("Warming up Rayfield...")
+		pcall(function() Rayfield:SetVisibility(false) end)
+		task.wait(0.35)
+		pcall(function() Rayfield:SetVisibility(true) end)
+		task.wait(0.35)
+	end
+
+	finished = true
+	status.Text = T("Done!")
+	tipLabel.Text = T("All done, sweetie. Go have fun~")
+	tipLabel.TextTransparency = 0
+	task.wait(0.5)
+
+	playWelcome(1.5)
+	TweenService:Create(logo, TweenInfo.new(0.55, Enum.EasingStyle.Back, Enum.EasingDirection.In), {
+		Size = UDim2.new(2.6, 0, 2.6, 0),
+	}):Play()
+	TweenService:Create(glow, TweenInfo.new(0.55), {
+		Size = UDim2.new(4, 0, 4, 0),
+		BackgroundTransparency = 1,
+	}):Play()
+	TweenService:Create(root, TweenInfo.new(0.5, Enum.EasingStyle.Quad, Enum.EasingDirection.In, 0, false, 0.15), {
+		GroupTransparency = 1,
+	}):Play()
+	task.wait(0.75)
+
+	spin:Disconnect()
+	loadGui:Destroy()
+	loadingDone = true
+end)
+
+-- carrega o Rayfield sem travar a animação da tela de carregamento
+task.spawn(function()
+	local ok, res = pcall(function()
+		return loadstring(game:HttpGet("https://sirius.menu/rayfield"))()
+	end)
+	if ok and res then
+		Rayfield = res
+	else
+		rfFailed = true
+		warn("Claude Hub: could not load Rayfield")
+	end
+end)
+
+while not Rayfield and not rfFailed do
+	task.wait(0.05)
+end
+if not Rayfield then return end
+
+-- ===== SETTINGS (padrão) =====
+local Settings = {
+	Aimlock = false,
+	Priority = "Default",
+	Smoothness = 0,
+	UseFOV = false,
+	FOV = 200,
+	WallCheck = true,
+	TeamCheck = false,
+	TargetPart = "Head",
+	FovColor = PINK,
+	FovRGB = false,
+
+	ESP = false,
+	Highlights = false,
+	Chams = false,
+	Box = false,
+	Line = false,
+	Tracers = false,
+	Arrows = false,
+	ESPColor = PINK,
+	ESPRGB = false,
+
+	HP = true,
+	HPText = true,
+	HPHearts = false,
+
+	Crosshair = false,
+	CrosshairStyle = "One Piece",
+	CrosshairSize = 30,
+
+	KillSound = true,
+	KillSoundSelected = table.clone(KILL_ORDER),
+	KillSoundVolume = 1,
+
+	MultiKill = false,
+	MultiWindow = 5,
+	StreakHUD = false,
+
+	Bhop = false,
+	BhopStyle = "Call of Duty",
+	BhopMode = "Auto",
+	BhopGain = 2,
+	BhopMax = 40,
+
+	IconFade = true,
+	PerfHUD = false,
+
+	IgnoreFriends = false,
+	IgnoreList = {},
+	Prediction = false,
+	PredStrength = 1,
+
+	ESPName = false,
+	ESPDistance = false,
+	Skeleton = false,
+	CamFOVOn = false,
+	CamFOV = 70,
+
+	Fly = false,
+	FlySpeed = 60,
+	SpeedOn = false,
+	SpeedVal = 32,
+	InfJump = false,
+	Noclip = false,
+	AntiAFK = false,
+}
+
+local function rainbow()
+	return Color3.fromHSV((tick() % 5) / 5, 1, 1)
+end
+
+local function pickKillSound()
+	local pool = {}
+	for _, name in ipairs(Settings.KillSoundSelected) do
+		if KILL_SOUNDS[name] then
+			table.insert(pool, name)
+		end
+	end
+	if #pool == 0 then return nil end
+	local name = pool[math.random(1, #pool)]
+	return KILL_SOUNDS[name], KILL_START[name]
+end
+
+-- ===== FOV CIRCLE =====
+local gui = Instance.new("ScreenGui")
+gui.Name = "ClaudeHubFOV"
+gui.ResetOnSpawn = false
+gui.IgnoreGuiInset = true
+gui.Parent = player:WaitForChild("PlayerGui")
+
+local fovCircle = Instance.new("Frame")
+fovCircle.AnchorPoint = Vector2.new(0.5, 0.5)
+fovCircle.Position = UDim2.new(0.5, 0, 0.5, 0)
+fovCircle.Size = UDim2.new(0, Settings.FOV * 2, 0, Settings.FOV * 2)
+fovCircle.BackgroundTransparency = 1
+fovCircle.Visible = false
+fovCircle.Parent = gui
+Instance.new("UICorner", fovCircle).CornerRadius = UDim.new(1, 0)
+local fovStroke = Instance.new("UIStroke", fovCircle)
+fovStroke.Color = PINK
+fovStroke.Thickness = 1.5
+
+local function updateCircle()
+	fovCircle.Visible = Settings.Aimlock and Settings.UseFOV
+end
+
+-- ===== CROSSHAIR (por cima de tudo) =====
+local crossGui = Instance.new("ScreenGui")
+crossGui.Name = "ClaudeHubCrosshairGui"
+crossGui.ResetOnSpawn = false
+crossGui.IgnoreGuiInset = true
+crossGui.DisplayOrder = 10000
+crossGui.ZIndexBehavior = Enum.ZIndexBehavior.Global
+local okParent = pcall(function() crossGui.Parent = guiParent() end)
+if not okParent or not crossGui.Parent then
+	crossGui.Parent = player:WaitForChild("PlayerGui")
+end
+
+local crosshair = Instance.new("ImageLabel")
+crosshair.Name = "ClaudeHubCrosshair"
+crosshair.AnchorPoint = Vector2.new(0.5, 0.5)
+crosshair.Position = UDim2.new(0.5, 0, 0.5, 0)
+crosshair.BackgroundTransparency = 1
+crosshair.ScaleType = Enum.ScaleType.Fit
+crosshair.ZIndex = 100
+crosshair.Visible = false
+crosshair.Image = CROSSHAIRS[Settings.CrosshairStyle]
+crosshair.Size = UDim2.new(0, Settings.CrosshairSize, 0, Settings.CrosshairSize)
+crosshair.Parent = crossGui
+
+local function updateCrosshair()
+	crosshair.Image = CROSSHAIRS[Settings.CrosshairStyle] or ""
+	crosshair.Size = UDim2.new(0, Settings.CrosshairSize, 0, Settings.CrosshairSize)
+	crosshair.Visible = Settings.Crosshair
+end
+
+-- ===== FPS E PING (HUD no topo, centralizado) =====
+local perfFrame = Instance.new("Frame")
+perfFrame.Name = "ClaudeHubPerf"
+perfFrame.AnchorPoint = Vector2.new(0.5, 0)
+perfFrame.Position = UDim2.new(0.5, 0, 0, 8)
+perfFrame.Size = UDim2.new(0, 170, 0, 26)
+perfFrame.BackgroundColor3 = Color3.fromRGB(25, 25, 32)
+perfFrame.BackgroundTransparency = 0.25
+perfFrame.BorderSizePixel = 0
+perfFrame.Visible = false
+perfFrame.Parent = crossGui
+Instance.new("UICorner", perfFrame).CornerRadius = UDim.new(0, 10)
+local perfStroke = Instance.new("UIStroke", perfFrame)
+perfStroke.Color = PINK
+perfStroke.Thickness = 1.2
+
+local perfLabel = Instance.new("TextLabel")
+perfLabel.BackgroundTransparency = 1
+perfLabel.Size = UDim2.new(1, 0, 1, 0)
+perfLabel.Font = Enum.Font.GothamBold
+perfLabel.TextSize = 13
+perfLabel.RichText = true
+perfLabel.TextColor3 = Color3.new(1, 1, 1)
+perfLabel.Text = "FPS --  Ping -- ms"
+perfLabel.Parent = perfFrame
+
+local function getPing()
+	local ok, v = pcall(function()
+		return Stats.Network.ServerStatsItem["Data Ping"]:GetValue()
+	end)
+	if ok and v then return math.floor(v + 0.5) end
+	local ok2, p = pcall(function() return player:GetNetworkPing() end)
+	if ok2 and p then return math.floor(p * 2000 + 0.5) end
+	return 0
+end
+
+local cachedPing = 0
+local lastFps = 0
+local function updatePerf()
+	perfFrame.Visible = Settings.PerfHUD
+	if not Settings.PerfHUD then return end
+	local ping = getPing()
+	local fc = lastFps >= 50 and "90,255,140" or (lastFps >= 30 and "255,210,90" or "255,100,100")
+	local pc = ping <= 80 and "90,255,140" or (ping <= 150 and "255,210,90" or "255,100,100")
+	perfLabel.Text = string.format('<font color="rgb(%s)">FPS %d</font>   <font color="rgb(%s)">Ping %d ms</font>', fc, lastFps, pc, ping)
+end
+
+do
+	local frames, acc = 0, 0
+	track(RunService.RenderStepped:Connect(function(dt)
+		frames += 1
+		acc += dt
+		if acc >= 0.5 then
+			lastFps = math.floor(frames / acc + 0.5)
+			frames, acc = 0, 0
+			cachedPing = getPing()
+			if Settings.PerfHUD then updatePerf() end
+		end
+	end))
+end
+
+-- ===== ESTADO DAS KILLS =====
+local BEST_FILE = "ClaudeHub_best.txt"
+local streak = 0
+local best = 0
+local serverBest = 0
+local multiCount = 0
+local lastKillTime = 0
+local lastKillReg = 0
+local lockedHum = nil
+local lockedPlr = nil
+
+pcall(function()
+	if isfile and isfile(BEST_FILE) then
+		best = tonumber(readfile(BEST_FILE)) or 0
+	end
+end)
+
+local function saveBest()
+	pcall(function()
+		if writefile then writefile(BEST_FILE, tostring(best)) end
+	end)
+end
+
+-- ===== KILL STREAK HUD (canto superior direito) =====
+local hud = Instance.new("Frame")
+hud.Name = "ClaudeHubStreak"
+hud.AnchorPoint = Vector2.new(1, 0)
+hud.Position = UDim2.new(1, -12, 0, 12)
+hud.Size = UDim2.new(0, 92, 0, 80)
+hud.BackgroundColor3 = Color3.fromRGB(25, 25, 32)
+hud.BackgroundTransparency = 0.25
+hud.BorderSizePixel = 0
+hud.Visible = false
+hud.Parent = crossGui
+Instance.new("UICorner", hud).CornerRadius = UDim.new(0, 12)
+local hudStroke = Instance.new("UIStroke", hud)
+hudStroke.Color = PINK
+hudStroke.Thickness = 1.5
+
+local function makeHudLabel(y, color)
+	local l = Instance.new("TextLabel")
+	l.BackgroundTransparency = 1
+	l.Position = UDim2.new(0, 12, 0, y)
+	l.Size = UDim2.new(1, -24, 0, 22)
+	l.Font = Enum.Font.GothamBold
+	l.TextSize = 17
+	l.TextXAlignment = Enum.TextXAlignment.Left
+	l.TextColor3 = color
+	l.Parent = hud
+	return l
+end
+
+local streakLabel = makeHudLabel(5, Color3.new(1, 1, 1))
+local bestLabel = makeHudLabel(28, PINK)
+local serverLabel = makeHudLabel(51, Color3.fromRGB(255, 200, 80))
+
+local function updateHUD()
+	streakLabel.Text = "K: " .. streak
+	bestLabel.Text = "R: " .. best
+	serverLabel.Text = "S: " .. serverBest
+	hud.Visible = Settings.StreakHUD
+end
+updateHUD()
+
+-- ===== BLOQUEIOS (Lobby / morto) =====
+local function inLobby(p)
+	local t = p and p.Team
+	return t ~= nil and string.find(string.lower(t.Name), "lobby") ~= nil
+end
+
+local function iAmDead()
+	local char = player.Character
+	local hum = char and char:FindFirstChildOfClass("Humanoid")
+	return (not hum) or hum.Health <= 0
+end
+
+local function killBlocked(victim)
+	if iAmDead() then return true end
+	if inLobby(player) then return true end
+	if victim and inLobby(victim) then return true end
+	return false
+end
+
+local function hookSelf(char)
+	local hum = char:WaitForChild("Humanoid", 5)
+	if not hum then return end
+	hum.Died:Connect(function()
+		streak = 0
+		multiCount = 0
+		updateHUD()
+	end)
+end
+if player.Character then task.spawn(hookSelf, player.Character) end
+track(player.CharacterAdded:Connect(hookSelf))
+
+-- ===== REGISTRO DE KILL =====
+local function registerKill(victim)
+	if killBlocked(victim) then return end
+
+	local now = tick()
+	if now - lastKillReg < 0.4 then return end
+	lastKillReg = now
+
+	streak += 1
+	if streak > serverBest then serverBest = streak end
+	if streak > best then
+		best = streak
+		saveBest()
+	end
+	updateHUD()
+
+	if Settings.MultiKill then
+		if multiCount >= 1 and (now - lastKillTime) <= Settings.MultiWindow then
+			multiCount += 1
+		else
+			multiCount = 1
+		end
+		lastKillTime = now
+
+		if multiCount == 2 then
+			playSound(DOUBLE_KILL_SOUND, Settings.KillSoundVolume)
+			return
+		elseif multiCount >= 3 then
+			playSound(TRIPLE_KILL_SOUND, Settings.KillSoundVolume)
+			return
+		end
+	end
+
+	if Settings.KillSound then
+		local id, startAt = pickKillSound()
+		if id then playSound(id, Settings.KillSoundVolume, startAt) end
+	end
+end
+
+local function checkLockEnd()
+	local hum, plr = lockedHum, lockedPlr
+	lockedHum, lockedPlr = nil, nil
+	if hum and hum.Health <= 0 then
+		registerKill(plr)
+	end
+end
+
+-- ===== AIMLOCK LOGIC =====
+local currentTarget = nil
+local visibleSince = {}
+
+local rayParams = RaycastParams.new()
+rayParams.FilterType = Enum.RaycastFilterType.Exclude
+local frontParams = RaycastParams.new()
+frontParams.FilterType = Enum.RaycastFilterType.Exclude
+
+local function isVisible(part)
+	if not Settings.WallCheck then return true end
+	rayParams.FilterDescendantsInstances = {player.Character, part.Parent}
+	local origin = camera.CFrame.Position
+	return workspace:Raycast(origin, part.Position - origin, rayParams) == nil
+end
+
+local function score(part)
+	if Settings.UseFOV then
+		local pos, onScreen = camera:WorldToViewportPoint(part.Position)
+		if not onScreen or pos.Z < 0 then return nil end
+		local vp = camera.ViewportSize
+		local d = (Vector2.new(pos.X, pos.Y) - Vector2.new(vp.X / 2, vp.Y / 2)).Magnitude
+		if d > Settings.FOV then return nil end
+		return d
+	else
+		local dir = (part.Position - camera.CFrame.Position).Unit
+		return math.deg(math.acos(math.clamp(camera.CFrame.LookVector:Dot(dir), -1, 1)))
+	end
+end
+
+local function inRange(part)
+	if Settings.UseFOV then return score(part) ~= nil end
+	return true
+end
+
+local function angleTo(part)
+	local dir = (part.Position - camera.CFrame.Position).Unit
+	return math.deg(math.acos(math.clamp(camera.CFrame.LookVector:Dot(dir), -1, 1)))
+end
+
+local function resolvePart(char)
+	local names = PART_MAP[Settings.TargetPart] or PART_MAP.Head
+	local camPos, look = camera.CFrame.Position, camera.CFrame.LookVector
+	local bestPart, bestDot = nil, -2
+	for _, n in ipairs(names) do
+		local part = char:FindFirstChild(n)
+		if part and part:IsA("BasePart") then
+			local dir = part.Position - camPos
+			local dot = dir.Magnitude > 0 and look:Dot(dir.Unit) or 1
+			if dot > bestDot then
+				bestDot, bestPart = dot, part
+			end
+		end
+	end
+	return bestPart
+end
+
+-- ===== IGNORAR AMIGOS / JOGADORES =====
+local friendCache = {}
+
+local function checkFriend(p)
+	task.spawn(function()
+		local ok, res = pcall(function() return player:IsFriendsWith(p.UserId) end)
+		friendCache[p.UserId] = (ok and res) and true or false
+	end)
+end
+
+local function refreshFriends()
+	for _, p in ipairs(Players:GetPlayers()) do
+		if p ~= player then checkFriend(p) end
+	end
+end
+
+local function isIgnored(p)
+	if Settings.IgnoreList[p.Name] then return true end
+	if Settings.IgnoreFriends and friendCache[p.UserId] then return true end
+	return false
+end
+
+track(Players.PlayerAdded:Connect(checkFriend))
+refreshFriends()
+
+local function validTarget(p)
+	if p == player or not p.Character then return nil end
+	if isIgnored(p) then return nil end
+	if Settings.TeamCheck and player.Team ~= nil and p.Team == player.Team then return nil end
+	local hum = p.Character:FindFirstChildOfClass("Humanoid")
+	local part = resolvePart(p.Character)
+	if hum and hum.Health > 0 and part then return part end
+	return nil
+end
+
+local function getDefault()
+	if currentTarget and currentTarget.Parent then
+		local p = Players:GetPlayerFromCharacter(currentTarget.Parent)
+		local part = p and validTarget(p)
+		if part and isVisible(part) then
+			if not Settings.UseFOV or score(part) then
+				currentTarget = part
+				return part
+			end
+		end
+	end
+
+	local closest, bestScore = nil, math.huge
+	for _, p in ipairs(Players:GetPlayers()) do
+		local part = validTarget(p)
+		if part then
+			local s = score(part)
+			if s and s < bestScore and isVisible(part) then
+				bestScore, closest = s, part
+			end
+		end
+	end
+	currentTarget = closest
+	return closest
+end
+
+local function getClosest()
+	local origin = camera.CFrame.Position
+	local hrp = player.Character and player.Character:FindFirstChild("HumanoidRootPart")
+	if hrp then origin = hrp.Position end
+
+	local closest, bestD = nil, math.huge
+	for _, p in ipairs(Players:GetPlayers()) do
+		local part = validTarget(p)
+		if part and inRange(part) and isVisible(part) then
+			local d = (part.Position - origin).Magnitude
+			if d < bestD then bestD, closest = d, part end
+		end
+	end
+	currentTarget = closest
+	return closest
+end
+
+local function getRayTarget()
+	local origin, look = camera.CFrame.Position, camera.CFrame.LookVector
+	frontParams.FilterDescendantsInstances = player.Character and {player.Character} or {}
+	local hit = workspace:Raycast(origin, look * 2000, frontParams)
+	local hitModel = hit and hit.Instance:FindFirstAncestorOfClass("Model")
+	local hitPlayer = hitModel and Players:GetPlayerFromCharacter(hitModel)
+
+	local closest, bestKey = nil, math.huge
+	for _, p in ipairs(Players:GetPlayers()) do
+		local part = validTarget(p)
+		if part and inRange(part) and isVisible(part) then
+			local key
+			if p == hitPlayer then
+				key = -1
+			else
+				local v = part.Position - origin
+				local along = v:Dot(look)
+				if along > 0 then
+					key = (v - look * along).Magnitude
+				else
+					key = 1e5 + v.Magnitude
+				end
+			end
+			if key < bestKey then bestKey, closest = key, part end
+		end
+	end
+	currentTarget = closest
+	return closest
+end
+
+local function focusVisible(part)
+	local pos, onScreen = camera:WorldToViewportPoint(part.Position)
+	if not (onScreen and pos.Z > 0) then return false end
+	if Settings.UseFOV and score(part) == nil then return false end
+	return isVisible(part)
+end
+
+local function getFocus()
+	local now = tick()
+	local candidates = {}
+	for _, p in ipairs(Players:GetPlayers()) do
+		local part = validTarget(p)
+		if part and focusVisible(part) then
+			visibleSince[p] = visibleSince[p] or now
+			candidates[p] = part
+		else
+			visibleSince[p] = nil
+		end
+	end
+
+	if currentTarget and currentTarget.Parent then
+		local p = Players:GetPlayerFromCharacter(currentTarget.Parent)
+		if p and candidates[p] then
+			currentTarget = candidates[p]
+			return currentTarget
+		end
+	end
+
+	local pickPart, pickKey = nil, math.huge
+	for p, part in pairs(candidates) do
+		local key = visibleSince[p] + angleTo(part) * 1e-5
+		if key < pickKey then pickKey, pickPart = key, part end
+	end
+	currentTarget = pickPart
+	return pickPart
+end
+
+local function getTarget()
+	local mode = Settings.Priority
+	if mode == "Closest" then return getClosest()
+	elseif mode == "Raycast" then return getRayTarget()
+	elseif mode == "Focus" then return getFocus()
+	end
+	return getDefault()
+end
+
+-- posição prevista: desloca a mira pra onde o alvo vai estar (ping + velocidade)
+local function predictedPos(part)
+	local pos = part.Position
+	if not Settings.Prediction then return pos end
+	local root = part.Parent and part.Parent:FindFirstChild("HumanoidRootPart")
+	if not root then return pos end
+	local v = root.AssemblyLinearVelocity
+	local t = math.clamp((cachedPing / 1000) * Settings.PredStrength, 0, 0.5)
+	return pos + Vector3.new(v.X, v.Y * 0.4, v.Z) * t
+end
+
+RunService:BindToRenderStep("ClaudeHubAim", Enum.RenderPriority.Camera.Value + 1, function()
+	fovStroke.Color = Settings.FovRGB and rainbow() or Settings.FovColor
+
+	if not Settings.Aimlock then return end
+	camera = workspace.CurrentCamera
+	local target = getTarget()
+	local newHum = target and target.Parent and target.Parent:FindFirstChildOfClass("Humanoid") or nil
+	local newPlr = target and target.Parent and Players:GetPlayerFromCharacter(target.Parent) or nil
+
+	if lockedHum and lockedHum ~= newHum then
+		checkLockEnd()
+	end
+	lockedHum, lockedPlr = newHum, newPlr
+
+	if target then
+		local alpha = math.clamp(1 - Settings.Smoothness, 0.03, 1)
+		local goal = CFrame.new(camera.CFrame.Position, predictedPos(target))
+		camera.CFrame = camera.CFrame:Lerp(goal, alpha)
+	end
+end)
+
+-- ===== MOVIMENTO: FLY / SPEED / NOCLIP / PULO INFINITO / ANTI-AFK / FOV DA CÂMERA =====
+local flyBV, flyBG
+local flyKeys = {up = false, down = false}
+local origWalkSpeed = nil
+local noclipOrig = {}
+
+-- botões ▲ ▼ na tela (celular) enquanto o Fly está ligado
+local flyGui = Instance.new("Frame")
+flyGui.Name = "ClaudeHubFlyButtons"
+flyGui.AnchorPoint = Vector2.new(1, 0.5)
+flyGui.Position = UDim2.new(1, -16, 0.5, 0)
+flyGui.Size = UDim2.new(0, 56, 0, 124)
+flyGui.BackgroundTransparency = 1
+flyGui.Visible = false
+flyGui.Parent = crossGui
+
+local function makeFlyBtn(text, y, key)
+	local b = Instance.new("TextButton")
+	b.Size = UDim2.new(0, 56, 0, 56)
+	b.Position = UDim2.new(0, 0, 0, y)
+	b.BackgroundColor3 = Color3.fromRGB(25, 25, 32)
+	b.BackgroundTransparency = 0.2
+	b.AutoButtonColor = false
+	b.Text = text
+	b.Font = Enum.Font.GothamBold
+	b.TextSize = 24
+	b.TextColor3 = PINK
+	b.Parent = flyGui
+	Instance.new("UICorner", b).CornerRadius = UDim.new(0, 14)
+	local s = Instance.new("UIStroke", b)
+	s.Color = PINK
+	s.Thickness = 1.5
+	b.InputBegan:Connect(function(i)
+		if i.UserInputType == Enum.UserInputType.Touch or i.UserInputType == Enum.UserInputType.MouseButton1 then
+			flyKeys[key] = true
+		end
+	end)
+	b.InputEnded:Connect(function(i)
+		if i.UserInputType == Enum.UserInputType.Touch or i.UserInputType == Enum.UserInputType.MouseButton1 then
+			flyKeys[key] = false
+		end
+	end)
+end
+makeFlyBtn("▲", 0, "up")
+makeFlyBtn("▼", 68, "down")
+
+local function stopFly()
+	if flyBV then flyBV:Destroy() flyBV = nil end
+	if flyBG then flyBG:Destroy() flyBG = nil end
+	local char = player.Character
+	local hum = char and char:FindFirstChildOfClass("Humanoid")
+	if hum then hum.PlatformStand = false end
+end
+
+local function startFly(hrp)
+	if flyBV then flyBV:Destroy() end
+	if flyBG then flyBG:Destroy() end
+	flyBV = Instance.new("BodyVelocity")
+	flyBV.MaxForce = Vector3.new(1e9, 1e9, 1e9)
+	flyBV.Velocity = Vector3.zero
+	flyBV.Parent = hrp
+	flyBG = Instance.new("BodyGyro")
+	flyBG.MaxTorque = Vector3.new(1e9, 1e9, 1e9)
+	flyBG.P = 1e4
+	flyBG.D = 500
+	flyBG.CFrame = hrp.CFrame
+	flyBG.Parent = hrp
+end
+
+local function moveStep()
+	camera = workspace.CurrentCamera
+	if Settings.CamFOVOn then
+		camera.FieldOfView = Settings.CamFOV
+	end
+
+	local char = player.Character
+	local hum = char and char:FindFirstChildOfClass("Humanoid")
+	local hrp = char and char:FindFirstChild("HumanoidRootPart")
+
+	flyGui.Visible = Settings.Fly and UIS.TouchEnabled
+
+	-- Speed
+	if Settings.SpeedOn and hum and hum.Health > 0 then
+		hum.WalkSpeed = Settings.SpeedVal
+	end
+
+	-- Fly (personagem duro: PlatformStand + BodyGyro, sem animação)
+	if Settings.Fly and hum and hrp and hum.Health > 0 then
+		if not flyBV or flyBV.Parent ~= hrp then
+			startFly(hrp)
+		end
+		hum.PlatformStand = true
+
+		local cf = camera.CFrame
+		local look, right = cf.LookVector, cf.RightVector
+		local md = hum.MoveDirection
+		local flatLook = Vector3.new(look.X, 0, look.Z)
+		local flatRight = Vector3.new(right.X, 0, right.Z)
+		local fwd = flatLook.Magnitude > 0.001 and md:Dot(flatLook.Unit) or 0
+		local side = flatRight.Magnitude > 0.001 and md:Dot(flatRight.Unit) or 0
+
+		-- frente = direção real da câmera (olhou pra cima, sobe)
+		local dir = look * fwd + right * side
+
+		local vertical = 0
+		if UIS:IsKeyDown(Enum.KeyCode.Space) or flyKeys.up then vertical += 1 end
+		if UIS:IsKeyDown(Enum.KeyCode.LeftControl) or flyKeys.down then vertical -= 1 end
+		dir += Vector3.new(0, vertical, 0)
+		if dir.Magnitude > 1 then dir = dir.Unit end
+
+		flyBV.Velocity = dir * Settings.FlySpeed
+		local flat = flatLook.Magnitude > 0.001 and flatLook.Unit or Vector3.new(0, 0, -1)
+		flyBG.CFrame = CFrame.new(hrp.Position, hrp.Position + flat)
+	elseif flyBV then
+		stopFly()
+	end
+end
+
+RunService:BindToRenderStep("ClaudeHubMove", Enum.RenderPriority.Camera.Value + 4, moveStep)
+
+-- Noclip
+track(RunService.Stepped:Connect(function()
+	if Settings.Noclip then
+		local char = player.Character
+		if char then
+			for _, d in ipairs(char:GetDescendants()) do
+				if d:IsA("BasePart") and d.CanCollide then
+					noclipOrig[d] = true
+					d.CanCollide = false
+				end
+			end
+		end
+	elseif next(noclipOrig) then
+		for part in pairs(noclipOrig) do
+			if part.Parent then part.CanCollide = true end
+		end
+		table.clear(noclipOrig)
+	end
+end))
+
+-- Pulo infinito (PC e celular)
+track(UIS.JumpRequest:Connect(function()
+	if not Settings.InfJump then return end
+	local char = player.Character
+	local hum = char and char:FindFirstChildOfClass("Humanoid")
+	if hum then hum:ChangeState(Enum.HumanoidStateType.Jumping) end
+end))
+
+-- Anti-AFK
+track(player.Idled:Connect(function()
+	if not Settings.AntiAFK then return end
+	pcall(function()
+		VirtualUser:CaptureController()
+		VirtualUser:ClickButton2(Vector2.new())
+	end)
+end))
+
+local function moveCleanup()
+	stopFly()
+	local char = player.Character
+	local hum = char and char:FindFirstChildOfClass("Humanoid")
+	if hum and origWalkSpeed then hum.WalkSpeed = origWalkSpeed end
+	origWalkSpeed = nil
+	for part in pairs(noclipOrig) do
+		if part.Parent then part.CanCollide = true end
+	end
+	table.clear(noclipOrig)
+	flyGui.Visible = false
+end
+
+-- ===== BUNNYHOP =====
+local bhopSpeed = 0
+
+track(RunService.Heartbeat:Connect(function()
+	if not Settings.Bhop then
+		bhopSpeed = 0
+		return
+	end
+
+	local char = player.Character
+	local hum = char and char:FindFirstChildOfClass("Humanoid")
+	local hrp = char and char:FindFirstChild("HumanoidRootPart")
+	if not (hum and hrp) or hum.Health <= 0 then
+		bhopSpeed = 0
+		return
+	end
+
+	local md = hum.MoveDirection
+	local moving = md.Magnitude > 0.1
+	local cod = Settings.BhopStyle == "Call of Duty"
+	local grounded = hum.FloorMaterial ~= Enum.Material.Air
+
+	local wantJump
+	if Settings.BhopMode == "Hold Space" then
+		wantJump = UIS:IsKeyDown(Enum.KeyCode.Space) and (moving or not cod)
+	else
+		wantJump = (not cod) or moving
+	end
+
+	if not cod then
+		bhopSpeed = 0
+		if grounded and wantJump then
+			hum:ChangeState(Enum.HumanoidStateType.Jumping)
+		end
+		return
+	end
+
+	local ws = hum.WalkSpeed
+	local maxSpeed = math.max(Settings.BhopMax, ws)
+
+	if grounded then
+		if wantJump then
+			local base = bhopSpeed > 0 and bhopSpeed or ws
+			bhopSpeed = math.min(math.max(base + Settings.BhopGain, ws), maxSpeed)
+			hum:ChangeState(Enum.HumanoidStateType.Jumping)
+		else
+			bhopSpeed = 0
+		end
+	else
+		if wantJump and bhopSpeed > 0 then
+			local v = hrp.AssemblyLinearVelocity
+			hrp.AssemblyLinearVelocity = Vector3.new(md.X * bhopSpeed, v.Y, md.Z * bhopSpeed)
+		end
+	end
+end))
+
+-- ===== ESP =====
+local hasDrawing = pcall(function() return Drawing.new end)
+local espObjects = {}
+
+local function newDrawings()
+	if not hasDrawing then return {} end
+	local box = Drawing.new("Square")
+	box.Thickness = 1.5
+	box.Filled = false
+	local line = Drawing.new("Line")
+	line.Thickness = 1.5
+	local tracer = Drawing.new("Line")
+	tracer.Thickness = 1.5
+	local arrow = Drawing.new("Triangle")
+	arrow.Filled = true
+	local bones = {}
+	for i = 1, 14 do
+		local l = Drawing.new("Line")
+		l.Thickness = 1.5
+		l.Visible = false
+		bones[i] = l
+	end
+	return {box = box, line = line, tracer = tracer, arrow = arrow, bones = bones}
+end
+
+local function getESP(p)
+	if not espObjects[p] then
+		espObjects[p] = newDrawings()
+	end
+	return espObjects[p]
+end
+
+local function hideAll(o)
+	if o.highlight then o.highlight.Enabled = false end
+	if o.info then o.info.Enabled = false end
+	for _, k in ipairs({"box", "line", "tracer", "arrow"}) do
+		if o[k] then o[k].Visible = false end
+	end
+	if o.bones then
+		for _, l in ipairs(o.bones) do l.Visible = false end
+	end
+end
+
+local function removeESP(p)
+	local o = espObjects[p]
+	if not o then return end
+	if o.highlight then o.highlight:Destroy() end
+	if o.info then o.info:Destroy() end
+	for _, k in ipairs({"box", "line", "tracer", "arrow"}) do
+		if o[k] then o[k]:Remove() end
+	end
+	if o.bones then
+		for _, l in ipairs(o.bones) do l:Remove() end
+	end
+	espObjects[p] = nil
+end
+
+-- pares de ossos (R15 e R6)
+local BONES_R15 = {
+	{"Head", "UpperTorso"}, {"UpperTorso", "LowerTorso"},
+	{"UpperTorso", "LeftUpperArm"}, {"LeftUpperArm", "LeftLowerArm"}, {"LeftLowerArm", "LeftHand"},
+	{"UpperTorso", "RightUpperArm"}, {"RightUpperArm", "RightLowerArm"}, {"RightLowerArm", "RightHand"},
+	{"LowerTorso", "LeftUpperLeg"}, {"LeftUpperLeg", "LeftLowerLeg"}, {"LeftLowerLeg", "LeftFoot"},
+	{"LowerTorso", "RightUpperLeg"}, {"RightUpperLeg", "RightLowerLeg"}, {"RightLowerLeg", "RightFoot"},
+}
+local BONES_R6 = {
+	{"Head", "Torso"}, {"Torso", "Left Arm"}, {"Torso", "Right Arm"},
+	{"Torso", "Left Leg"}, {"Torso", "Right Leg"},
+}
+
+local function drawSkeleton(o, char, hum, color)
+	if not o.bones then return end
+	if not Settings.Skeleton then
+		for _, l in ipairs(o.bones) do l.Visible = false end
+		return
+	end
+	local defs = (hum.RigType == Enum.HumanoidRigType.R15) and BONES_R15 or BONES_R6
+	for i, l in ipairs(o.bones) do
+		local def = defs[i]
+		local show = false
+		if def then
+			local a, b = char:FindFirstChild(def[1]), char:FindFirstChild(def[2])
+			if a and b then
+				local pa, oa = camera:WorldToViewportPoint(a.Position)
+				local pb, ob = camera:WorldToViewportPoint(b.Position)
+				if oa and ob and pa.Z > 0 and pb.Z > 0 then
+					l.From = Vector2.new(pa.X, pa.Y)
+					l.To = Vector2.new(pb.X, pb.Y)
+					l.Color = color
+					show = true
+				end
+			end
+		end
+		l.Visible = show
+	end
+end
+
+-- nome e distância (abaixo do personagem, não precisa de Drawing API)
+local function updateInfo(o, p, hrp, color)
+	if not (Settings.ESPName or Settings.ESPDistance) then
+		if o.info then o.info.Enabled = false end
+		return
+	end
+	if not o.info or o.info.Parent ~= hrp then
+		if o.info then o.info:Destroy() end
+		local b = Instance.new("BillboardGui")
+		b.Name = "ClaudeHubInfo"
+		b.Adornee = hrp
+		b.AlwaysOnTop = true
+		b.LightInfluence = 0
+		b.Size = UDim2.new(0, 170, 0, 34)
+		b.StudsOffset = Vector3.new(0, -3.6, 0)
+		local l = Instance.new("TextLabel")
+		l.BackgroundTransparency = 1
+		l.Size = UDim2.new(1, 0, 1, 0)
+		l.Font = Enum.Font.GothamBold
+		l.TextSize = 13
+		l.TextStrokeTransparency = 0.4
+		l.Parent = b
+		b.Parent = hrp
+		o.info = b
+		o.infoLabel = l
+	end
+	o.info.Enabled = true
+	local lines = {}
+	if Settings.ESPName then
+		table.insert(lines, p.DisplayName)
+	end
+	if Settings.ESPDistance then
+		local myHrp = player.Character and player.Character:FindFirstChild("HumanoidRootPart")
+		local origin = myHrp and myHrp.Position or camera.CFrame.Position
+		table.insert(lines, math.floor((hrp.Position - origin).Magnitude + 0.5) .. " studs")
+	end
+	o.infoLabel.Text = table.concat(lines, "\n")
+	o.infoLabel.TextColor3 = color
+end
+
+RunService:BindToRenderStep("ClaudeHubESP", Enum.RenderPriority.Camera.Value + 2, function()
+	camera = workspace.CurrentCamera
+	local vp = camera.ViewportSize
+	local center = Vector2.new(vp.X / 2, vp.Y / 2)
+	local color = Settings.ESPRGB and rainbow() or Settings.ESPColor
+
+	for _, p in ipairs(Players:GetPlayers()) do
+		if p ~= player then
+			local o = getESP(p)
+			local char = p.Character
+			local hrp = char and char:FindFirstChild("HumanoidRootPart")
+			local hum = char and char:FindFirstChildOfClass("Humanoid")
+
+			local ok = Settings.ESP and hrp and hum and hum.Health > 0
+			if ok and Settings.TeamCheck and player.Team ~= nil and p.Team == player.Team then
+				ok = false
+			end
+
+			if not ok then
+				hideAll(o)
+			else
+				if Settings.Highlights or Settings.Chams then
+					if not o.highlight or o.highlight.Parent ~= char then
+						if o.highlight then o.highlight:Destroy() end
+						local h = Instance.new("Highlight")
+						h.DepthMode = Enum.HighlightDepthMode.AlwaysOnTop
+						h.Parent = char
+						o.highlight = h
+					end
+					o.highlight.Enabled = true
+					o.highlight.OutlineColor = color
+					o.highlight.OutlineTransparency = Settings.Highlights and 0 or 1
+					o.highlight.FillColor = color
+					o.highlight.FillTransparency = Settings.Chams and 0.4 or 1
+				elseif o.highlight then
+					o.highlight.Enabled = false
+				end
+
+				updateInfo(o, p, hrp, color)
+
+				if hasDrawing then
+					local pos, onScreen = camera:WorldToViewportPoint(hrp.Position)
+					local visible = onScreen and pos.Z > 0
+
+					drawSkeleton(o, char, hum, color)
+
+					if Settings.Box and visible then
+						local top = camera:WorldToViewportPoint(hrp.Position + Vector3.new(0, 3, 0))
+						local bottom = camera:WorldToViewportPoint(hrp.Position - Vector3.new(0, 3.5, 0))
+						local h = math.abs(bottom.Y - top.Y)
+						local w = h / 1.8
+						o.box.Size = Vector2.new(w, h)
+						o.box.Position = Vector2.new(pos.X - w / 2, top.Y)
+						o.box.Color = color
+						o.box.Visible = true
+					else
+						o.box.Visible = false
+					end
+
+					if Settings.Line and visible then
+						o.line.From = center
+						o.line.To = Vector2.new(pos.X, pos.Y)
+						o.line.Color = color
+						o.line.Visible = true
+					else
+						o.line.Visible = false
+					end
+
+					if Settings.Tracers and visible then
+						o.tracer.From = Vector2.new(vp.X / 2, vp.Y)
+						o.tracer.To = Vector2.new(pos.X, pos.Y)
+						o.tracer.Color = color
+						o.tracer.Visible = true
+					else
+						o.tracer.Visible = false
+					end
+
+					if Settings.Arrows and not visible then
+						local rel = camera.CFrame:PointToObjectSpace(hrp.Position)
+						local dir = Vector2.new(rel.X, rel.Z)
+						if dir.Magnitude > 0 then
+							dir = dir.Unit
+							local radius = math.min(vp.X, vp.Y) / 2 - 50
+							local p0 = center + dir * radius
+							local perp = Vector2.new(-dir.Y, dir.X)
+							o.arrow.PointA = p0 + dir * 14
+							o.arrow.PointB = p0 - dir * 8 + perp * 9
+							o.arrow.PointC = p0 - dir * 8 - perp * 9
+							o.arrow.Color = color
+							o.arrow.Visible = true
+						else
+							o.arrow.Visible = false
+						end
+					else
+						o.arrow.Visible = false
+					end
+				end
+			end
+		end
+	end
+end)
+
+-- ===== HP =====
+local HEART_COUNT = 10
+local HEART_SIZE = 11
+local hpObjects = {}
+
+local function createHPGui(head)
+	local b = Instance.new("BillboardGui")
+	b.Name = "ClaudeHubHP"
+	b.Adornee = head
+	b.AlwaysOnTop = true
+	b.LightInfluence = 0
+	b.Size = UDim2.new(0, 130, 0, 32)
+	b.StudsOffset = Vector3.new(0, 2.5, 0)
+
+	local label = Instance.new("TextLabel")
+	label.BackgroundTransparency = 1
+	label.Size = UDim2.new(1, 0, 0, 16)
+	label.Font = Enum.Font.GothamBold
+	label.TextSize = 13
+	label.TextColor3 = Color3.new(1, 1, 1)
+	label.TextStrokeTransparency = 0.3
+	label.Parent = b
+
+	local frame = Instance.new("Frame")
+	frame.BackgroundTransparency = 1
+	frame.Position = UDim2.new(0, 0, 0, 18)
+	frame.Size = UDim2.new(1, 0, 0, HEART_SIZE + 1)
+	frame.Parent = b
+
+	local layout = Instance.new("UIListLayout")
+	layout.FillDirection = Enum.FillDirection.Horizontal
+	layout.HorizontalAlignment = Enum.HorizontalAlignment.Center
+	layout.Padding = UDim.new(0, 1)
+	layout.Parent = frame
+
+	local hearts = {}
+	for i = 1, HEART_COUNT do
+		local img = Instance.new("ImageLabel")
+		img.BackgroundTransparency = 1
+		img.Size = UDim2.new(0, HEART_SIZE, 0, HEART_SIZE)
+		img.LayoutOrder = i
+		img.ScaleType = Enum.ScaleType.Fit
+		img.Image = HEART.full
+		img.Parent = frame
+		hearts[i] = img
+	end
+
+	b.Parent = head
+	return {gui = b, label = label, frame = frame, hearts = hearts}
+end
+
+local function removeHP(p)
+	local o = hpObjects[p]
+	if o and o.gui then o.gui:Destroy() end
+	hpObjects[p] = nil
+end
+
+track(Players.PlayerRemoving:Connect(function(p)
+	removeESP(p)
+	removeHP(p)
+	visibleSince[p] = nil
+end))
+
+RunService:BindToRenderStep("ClaudeHubHP", Enum.RenderPriority.Camera.Value + 3, function()
+	for _, p in ipairs(Players:GetPlayers()) do
+		if p ~= player then
+			local char = p.Character
+			local head = char and char:FindFirstChild("Head")
+			local hum = char and char:FindFirstChildOfClass("Humanoid")
+
+			local ok = Settings.HP and (Settings.HPText or Settings.HPHearts)
+				and head and hum and hum.Health > 0
+			if ok and Settings.TeamCheck and player.Team ~= nil and p.Team == player.Team then
+				ok = false
+			end
+
+			if not ok then
+				removeHP(p)
+			else
+				local o = hpObjects[p]
+				if not o or o.gui.Parent ~= head then
+					removeHP(p)
+					o = createHPGui(head)
+					hpObjects[p] = o
+				end
+
+				local hp = hum.Health
+				local maxHp = math.max(hum.MaxHealth, 1)
+				local ratio = math.clamp(hp / maxHp, 0, 1)
+
+				o.label.Visible = Settings.HPText
+				o.label.Text = math.floor(hp + 0.5) .. "/" .. math.floor(maxHp + 0.5)
+				o.label.TextColor3 = Color3.fromHSV(ratio * 0.33, 1, 1)
+
+				o.frame.Visible = Settings.HPHearts
+				if Settings.HPHearts then
+					local halves = math.ceil(ratio * HEART_COUNT * 2)
+					for i = 1, HEART_COUNT do
+						local img
+						if halves >= i * 2 then
+							img = HEART.full
+						elseif halves == i * 2 - 1 then
+							img = HEART.half
+						else
+							img = HEART.empty
+						end
+						if o.hearts[i].Image ~= img then
+							o.hearts[i].Image = img
+						end
+					end
+				end
+			end
+		end
+	end
+end)
+
+-- ===== REGISTRO DE ELEMENTOS (pra salvar / carregar / resetar) =====
+local Elements = {}   -- flag -> elemento do Rayfield
+local State = {}      -- flag -> valor atual
+local Defaults = {}   -- flag -> valor padrão
+
+local function copyVal(v)
+	if type(v) == "table" then return table.clone(v) end
+	return v
+end
+
+local function reg(flag, el, default)
+	Elements[flag] = el
+	Defaults[flag] = copyVal(default)
+	State[flag] = copyVal(default)
+end
+
+local function addToggle(tab, name, flag, default, cb)
+	local el = tab:CreateToggle({
+		Name = T(name),
+		CurrentValue = default,
+		Flag = flag,
+		Callback = function(v)
+			State[flag] = v
+			if cb then cb(v) end
+		end,
+	})
+	reg(flag, el, default)
+	return el
+end
+
+local function addSlider(tab, name, flag, range, inc, suffix, default, cb)
+	local el = tab:CreateSlider({
+		Name = T(name),
+		Range = range,
+		Increment = inc,
+		Suffix = suffix or "",
+		CurrentValue = default,
+		Flag = flag,
+		Callback = function(v)
+			State[flag] = v
+			if cb then cb(v) end
+		end,
+	})
+	reg(flag, el, default)
+	return el
+end
+
+local function addDropdown(tab, name, flag, options, default, multi, cb)
+	local el = tab:CreateDropdown({
+		Name = T(name),
+		Options = options,
+		CurrentOption = copyVal(default),
+		MultipleOptions = multi,
+		Flag = flag,
+		Callback = function(opt)
+			State[flag] = copyVal(opt)
+			if cb then cb(opt) end
+		end,
+	})
+	reg(flag, el, default)
+	return el
+end
+
+local function addColor(tab, name, flag, default, cb)
+	local el = tab:CreateColorPicker({
+		Name = T(name),
+		Color = default,
+		Flag = flag,
+		Callback = function(c)
+			State[flag] = c
+			if cb then cb(c) end
+		end,
+	})
+	reg(flag, el, default)
+	return el
+end
+
+-- ===== UI =====
+local Window = Rayfield:CreateWindow({
+	Name = "Claude Hub",
+	Icon = LOGO_ID,
+	LoadingTitle = "Claude Hub",
+	LoadingSubtitle = T("Welcome, ") .. player.DisplayName .. "!",
+	Theme = "Bloom",
+	ConfigurationSaving = { Enabled = false },
+	KeySystem = false,
+})
+
+local setIconActive -- definido no ícone flutuante
+local notify        -- definido na aba Ajustes
+
+-- ---------- AIMLOCK TAB ----------
+local AimTab = Window:CreateTab("Aimlock", "crosshair")
+
+AimTab:CreateSection(T("Main"))
+
+local AimToggle = addToggle(AimTab, "Aimlock", "AimlockToggle", false, function(v)
+	Settings.Aimlock = v
+	if not v then checkLockEnd() end
+	currentTarget = nil
+	table.clear(visibleSince)
+	updateCircle()
+end)
+
+AimTab:CreateKeybind({
+	Name = T("Aimlock Keybind"),
+	CurrentKeybind = "Q",
+	HoldToInteract = false,
+	Flag = "AimlockKey",
+	Callback = function()
+		AimToggle:Set(not Settings.Aimlock)
+	end,
+})
+
+addDropdown(AimTab, "Aim Priority", "AimPriority", {"Default", "Closest", "Raycast", "Focus"}, {"Default"}, false, function(opt)
+	Settings.Priority = opt[1] or "Default"
+	currentTarget = nil
+	table.clear(visibleSince)
+end)
+
+addDropdown(AimTab, "Aim Target", "AimTarget", {"Humanoid", "Head", "Torso", "Arms", "Legs"}, {"Head"}, false, function(opt)
+	Settings.TargetPart = opt[1] or "Head"
+	currentTarget = nil
+end)
+
+addSlider(AimTab, "Smoothness", "SmoothSlider", {0, 1}, 0.01, "", 0, function(v)
+	Settings.Smoothness = v
+end)
+
+AimTab:CreateSection("FOV")
+
+addToggle(AimTab, "Aim FOV", "UseFov", false, function(v)
+	Settings.UseFOV = v
+	currentTarget = nil
+	updateCircle()
+end)
+
+addSlider(AimTab, "FOV Size", "FovSlider", {20, 600}, 5, "px", 200, function(v)
+	Settings.FOV = v
+	fovCircle.Size = UDim2.new(0, v * 2, 0, v * 2)
+end)
+
+addColor(AimTab, "FOV Color", "FovColor", PINK, function(c)
+	Settings.FovColor = c
+end)
+
+addToggle(AimTab, "FOV RGB", "FovRGB", false, function(v)
+	Settings.FovRGB = v
+end)
+
+AimTab:CreateSection(T("Checks"))
+
+addToggle(AimTab, "Wallcheck", "WallToggle", true, function(v) Settings.WallCheck = v end)
+addToggle(AimTab, "Teamcheck", "TeamToggle", false, function(v) Settings.TeamCheck = v end)
+
+AimTab:CreateSection(T("Targets"))
+
+addToggle(AimTab, "Ignore Friends", "IgnoreFriends", false, function(v)
+	Settings.IgnoreFriends = v
+	currentTarget = nil
+end)
+
+local function playerNames()
+	local out = {}
+	for _, p in ipairs(Players:GetPlayers()) do
+		if p ~= player then table.insert(out, p.Name) end
+	end
+	table.sort(out)
+	return out
+end
+
+local ignoreDropdown = addDropdown(AimTab, "Ignored Players", "IgnoreList", playerNames(), {}, true, function(opt)
+	local set = {}
+	for _, n in ipairs(opt) do set[n] = true end
+	Settings.IgnoreList = set
+	currentTarget = nil
+end)
+
+AimTab:CreateButton({
+	Name = T("Update Player List"),
+	Callback = function()
+		refreshFriends()
+		pcall(function() ignoreDropdown:Refresh(playerNames()) end)
+		task.spawn(function()
+			task.wait(1.5)
+			local total, friends = 0, 0
+			for _, p in ipairs(Players:GetPlayers()) do
+				if p ~= player then
+					total += 1
+					if friendCache[p.UserId] then friends += 1 end
+				end
+			end
+			notify(string.format(T("Player list updated: %d players, %d friends."), total, friends), "check")
+		end)
+	end,
+})
+
+AimTab:CreateSection(T("Prediction"))
+
+addToggle(AimTab, "Ping Prediction", "PredToggle", false, function(v) Settings.Prediction = v end)
+addSlider(AimTab, "Prediction Strength", "PredStrength", {0.1, 2}, 0.1, "x", 1, function(v) Settings.PredStrength = v end)
+
+-- ---------- VISUAL TAB ----------
+local VisualTab = Window:CreateTab("Visual", "eye")
+
+VisualTab:CreateSection("ESP")
+
+addToggle(VisualTab, "ESP", "ESPMaster", false, function(v) Settings.ESP = v end)
+addToggle(VisualTab, "Highlights", "ESPHighlights", false, function(v) Settings.Highlights = v end)
+addToggle(VisualTab, "Chams", "ESPChams", false, function(v) Settings.Chams = v end)
+addToggle(VisualTab, "Box", "ESPBox", false, function(v) Settings.Box = v end)
+addToggle(VisualTab, "Line", "ESPLine", false, function(v) Settings.Line = v end)
+addToggle(VisualTab, "Tracers", "ESPTracers", false, function(v) Settings.Tracers = v end)
+addToggle(VisualTab, "FOV Arrows", "ESPArrows", false, function(v) Settings.Arrows = v end)
+addToggle(VisualTab, "Name", "ESPName", false, function(v) Settings.ESPName = v end)
+addToggle(VisualTab, "Distance", "ESPDistance", false, function(v) Settings.ESPDistance = v end)
+addToggle(VisualTab, "Skeleton", "ESPSkeleton", false, function(v) Settings.Skeleton = v end)
+
+VisualTab:CreateSection("HP")
+
+addToggle(VisualTab, "HP", "HPMaster", true, function(v) Settings.HP = v end)
+
+addDropdown(VisualTab, "HP Style", "HPStyle", {"Text", "Hearts"}, {"Text"}, true, function(opt)
+	Settings.HPText = table.find(opt, "Text") ~= nil
+	Settings.HPHearts = table.find(opt, "Hearts") ~= nil
+end)
+
+VisualTab:CreateSection(T("Color"))
+
+addColor(VisualTab, "ESP Color", "ESPColor", PINK, function(c) Settings.ESPColor = c end)
+addToggle(VisualTab, "ESP RGB", "ESPRGB", false, function(v) Settings.ESPRGB = v end)
+
+VisualTab:CreateSection(T("Camera"))
+
+addToggle(VisualTab, "Custom Camera FOV", "CamFOVToggle", false, function(v)
+	Settings.CamFOVOn = v
+	if not v then
+		local cam = workspace.CurrentCamera
+		if cam then cam.FieldOfView = 70 end
+	end
+end)
+
+addSlider(VisualTab, "Camera FOV", "CamFOVSlider", {30, 120}, 1, "", 70, function(v)
+	Settings.CamFOV = v
+end)
+
+-- ---------- CUSTOM TAB ----------
+local CustomTab = Window:CreateTab(T("Custom"), "palette")
+
+CustomTab:CreateSection("Crosshair")
+
+addToggle(CustomTab, "Crosshair", "CrosshairToggle", false, function(v)
+	Settings.Crosshair = v
+	updateCrosshair()
+end)
+
+addDropdown(CustomTab, "Crosshair Style", "CrosshairStyle", {"One Piece", "Heart", "Rinnegan", "Dragon Ball", "Anime Girl"}, {"One Piece"}, false, function(opt)
+	Settings.CrosshairStyle = opt[1] or "One Piece"
+	updateCrosshair()
+end)
+
+addSlider(CustomTab, "Crosshair Size", "CrosshairSize", {16, 200}, 2, "px", 30, function(v)
+	Settings.CrosshairSize = v
+	updateCrosshair()
+end)
+
+CustomTab:CreateSection(T("Kill Sound"))
+
+addToggle(CustomTab, "Kill Sound", "KillSoundToggle", true, function(v) Settings.KillSound = v end)
+
+addDropdown(CustomTab, "Sounds", "KillSoundStyle", KILL_ORDER, KILL_ORDER, true, function(opt)
+	Settings.KillSoundSelected = opt
+end)
+
+addSlider(CustomTab, "Volume", "KillSoundVolume", {0, 10}, 0.5, "", 1, function(v)
+	Settings.KillSoundVolume = v
+end)
+
+CustomTab:CreateButton({
+	Name = T("Test Sound"),
+	Callback = function()
+		local id, startAt = pickKillSound()
+		if id then playSound(id, Settings.KillSoundVolume, startAt) end
+	end,
+})
+
+CustomTab:CreateSection(T("Multi Kill"))
+
+addToggle(CustomTab, "Multi Kill (Double / Triple)", "MultiKillToggle", false, function(v)
+	Settings.MultiKill = v
+	multiCount = 0
+end)
+
+addSlider(CustomTab, "Multi Kill Time", "MultiWindow", {2, 15}, 1, "s", 5, function(v)
+	Settings.MultiWindow = v
+end)
+
+CustomTab:CreateSection(T("Kill Streak"))
+
+addToggle(CustomTab, "Kill Streak HUD", "StreakHUDToggle", false, function(v)
+	Settings.StreakHUD = v
+	updateHUD()
+end)
+
+-- ---------- OTHERS TAB ----------
+local OthersTab = Window:CreateTab(T("Others"), "zap")
+
+OthersTab:CreateSection("BunnyHop")
+
+local BhopToggle = addToggle(OthersTab, "BunnyHop", "BhopToggle", false, function(v)
+	Settings.Bhop = v
+	bhopSpeed = 0
+end)
+
+OthersTab:CreateKeybind({
+	Name = T("BunnyHop Keybind"),
+	CurrentKeybind = "B",
+	HoldToInteract = false,
+	Flag = "BhopKey",
+	Callback = function()
+		BhopToggle:Set(not Settings.Bhop)
+	end,
+})
+
+addDropdown(OthersTab, "BunnyHop Style", "BhopStyle", {"Normal", "Call of Duty"}, {"Call of Duty"}, false, function(opt)
+	Settings.BhopStyle = opt[1] or "Call of Duty"
+	bhopSpeed = 0
+end)
+
+addDropdown(OthersTab, "BunnyHop Mode", "BhopMode", {"Auto", "Hold Space"}, {"Auto"}, false, function(opt)
+	Settings.BhopMode = opt[1] or "Auto"
+	bhopSpeed = 0
+end)
+
+OthersTab:CreateSection(T("Call of Duty"))
+
+addSlider(OthersTab, "Speed Gain per Hop", "BhopGain", {0, 10}, 0.5, "", 2, function(v) Settings.BhopGain = v end)
+addSlider(OthersTab, "Max Speed", "BhopMax", {16, 120}, 2, "", 40, function(v) Settings.BhopMax = v end)
+
+OthersTab:CreateSection(T("Performance"))
+
+addToggle(OthersTab, "FPS & Ping", "PerfHUD", false, function(v)
+	Settings.PerfHUD = v
+	updatePerf()
+end)
+
+OthersTab:CreateSection(T("Floating Icon"))
+
+addToggle(OthersTab, "Fade Floating Icon", "IconFade", true, function(v)
+	Settings.IconFade = v
+	if not v and setIconActive then setIconActive(true) end
+end)
+
+-- ---------- MORE TAB ----------
+local MoreTab = Window:CreateTab("More", "layers")
+
+MoreTab:CreateSection("Fly")
+
+local FlyToggle = addToggle(MoreTab, "Fly", "FlyToggle", false, function(v)
+	Settings.Fly = v
+	if not v then stopFly() end
+end)
+
+MoreTab:CreateKeybind({
+	Name = T("Fly Keybind"),
+	CurrentKeybind = "F",
+	HoldToInteract = false,
+	Flag = "FlyKey",
+	Callback = function()
+		FlyToggle:Set(not Settings.Fly)
+	end,
+})
+
+addSlider(MoreTab, "Fly Speed", "FlySpeed", {10, 300}, 5, "", 60, function(v)
+	Settings.FlySpeed = v
+end)
+
+MoreTab:CreateSection(T("Speed"))
+
+addToggle(MoreTab, "Speed", "SpeedToggle", false, function(v)
+	Settings.SpeedOn = v
+	local char = player.Character
+	local hum = char and char:FindFirstChildOfClass("Humanoid")
+	if v then
+		if hum and not origWalkSpeed then origWalkSpeed = hum.WalkSpeed end
+	else
+		if hum and origWalkSpeed then hum.WalkSpeed = origWalkSpeed end
+		origWalkSpeed = nil
+	end
+end)
+
+addSlider(MoreTab, "Speed Value", "SpeedSlider", {16, 200}, 2, "", 32, function(v)
+	Settings.SpeedVal = v
+end)
+
+MoreTab:CreateSection(T("Movement"))
+
+addToggle(MoreTab, "Infinite Jump", "InfJump", false, function(v) Settings.InfJump = v end)
+addToggle(MoreTab, "Noclip", "Noclip", false, function(v) Settings.Noclip = v end)
+
+MoreTab:CreateSection(T("Misc"))
+
+addToggle(MoreTab, "Anti-AFK", "AntiAFK", false, function(v) Settings.AntiAFK = v end)
+
+-- ---------- AJUSTES TAB (idioma, configs, script) ----------
+local SetTab = Window:CreateTab(T("Settings"), "settings")
+
+notify = function(content, image, dur, lang)
+	pcall(function()
+		Rayfield:Notify({
+			Title = "Claude Hub",
+			Content = content,
+			Duration = dur or 5,
+			Image = image or "info",
+		})
+	end)
+end
+
+-- idioma
+SetTab:CreateSection(T("Language"))
+
+local savedLang = LANG
+SetTab:CreateDropdown({
+	Name = T("Language"),
+	Options = {"English", "Português"},
+	CurrentOption = {LANG == "pt" and "Português" or "English"},
+	MultipleOptions = false,
+	Flag = "LangDropdown",
+	Callback = function(opt)
+		local newLang = (opt[1] == "Português") and "pt" or "en"
+		if newLang == savedLang then return end
+		if writeText(LANG_FILE, newLang) then
+			savedLang = newLang
+			notify(T("Language saved! It will apply the next time the Hub loads.", newLang), "check", 6)
+		else
+			notify(T("Could not save: your executor has no file support.", newLang), "x", 6)
+		end
+	end,
+})
+
+-- configurações
+SetTab:CreateSection(T("Configs"))
+
+local function sanitizeName(s)
+	s = trim(s):gsub("[^%w_%- ]", "")
+	s = trim(s)
+	return s:sub(1, 30)
+end
+
+local knownConfigs = {}
+local function cfgPath(name) return CFG_DIR .. "/" .. name .. ".json" end
+
+local function listConfigs()
+	local set = {}
+	for n in pairs(knownConfigs) do set[n] = true end
+	if FS.list and FS.ok then
+		pcall(function()
+			for _, path in ipairs(listfiles(CFG_DIR)) do
+				local n = tostring(path):match("([^/\\]+)%.json$")
+				if n then set[n] = true end
+			end
+		end)
+	end
+	local out = {}
+	for n in pairs(set) do table.insert(out, n) end
+	table.sort(out, function(a, b) return a:lower() < b:lower() end)
+	return out
+end
+
+local function encodeState()
+	local out = {}
+	for flag, v in pairs(State) do
+		if typeof(v) == "Color3" then
+			out[flag] = {__c = true, r = v.R, g = v.G, b = v.B}
+		else
+			out[flag] = v
+		end
+	end
+	return HttpService:JSONEncode(out)
+end
+
+local function saveConfig(name)
+	local ok = writeText(cfgPath(name), encodeState())
+	if ok then knownConfigs[name] = true end
+	return ok
+end
+
+local function loadConfig(name)
+	local raw = readText(cfgPath(name))
+	if not raw or raw == "" then return false end
+	local ok, data = pcall(function() return HttpService:JSONDecode(raw) end)
+	if not ok or type(data) ~= "table" then return false end
+	for flag, val in pairs(data) do
+		local el = Elements[flag]
+		if el then
+			if type(val) == "table" and val.__c then
+				val = Color3.new(val.r, val.g, val.b)
+			end
+			pcall(function() el:Set(val) end)
+		end
+	end
+	return true
+end
+
+local function deleteConfig(name)
+	if FS.del then
+		pcall(function() delfile(cfgPath(name)) end)
+	else
+		writeText(cfgPath(name), "")
+	end
+	knownConfigs[name] = nil
+end
+
+local function setAutoload(name)
+	writeText(AUTO_FILE, name or "")
+	autoloadName = name
+end
+
+-- ===== PRESETS (criados na 1ª vez; podem ser apagados) =====
+local PRESET_ORDER = {"Legit", "Medium", "Full Power"}
+local PRESETS = {
+	["Legit"] = {
+		AimPriority = {"Default"}, AimTarget = {"Torso"}, SmoothSlider = 0.9,
+		UseFov = true, FovSlider = 70, WallToggle = true, TeamToggle = false,
+		PredToggle = true, PredStrength = 0.4, IgnoreFriends = true,
+		ESPMaster = false, SpeedToggle = false, FlyToggle = false, Noclip = false,
+		InfJump = false, BhopToggle = false, CamFOVToggle = false, AntiAFK = true,
+	},
+	["Medium"] = {
+		AimPriority = {"Default"}, AimTarget = {"Head"}, SmoothSlider = 0.5,
+		UseFov = true, FovSlider = 200, WallToggle = true,
+		PredToggle = true, PredStrength = 0.8, IgnoreFriends = true,
+		ESPMaster = true, ESPHighlights = true, ESPChams = false, ESPBox = true,
+		ESPLine = false, ESPTracers = false, ESPName = true, ESPDistance = true, ESPSkeleton = false,
+		SpeedToggle = false, FlyToggle = false, Noclip = false, InfJump = false,
+		BhopToggle = false, CamFOVToggle = false, AntiAFK = true,
+	},
+	["Full Power"] = {
+		AimPriority = {"Default"}, AimTarget = {"Head"}, SmoothSlider = 0,
+		UseFov = false, WallToggle = false,
+		PredToggle = true, PredStrength = 1.2, IgnoreFriends = false,
+		ESPMaster = true, ESPHighlights = true, ESPChams = true, ESPBox = true,
+		ESPLine = false, ESPTracers = true, ESPName = true, ESPDistance = true, ESPSkeleton = true,
+		SpeedToggle = true, SpeedSlider = 50, BhopToggle = true, InfJump = true,
+		FlyToggle = false, Noclip = false, CamFOVToggle = true, CamFOVSlider = 90, AntiAFK = true,
+	},
+}
+
+do
+	local marker = ROOT .. "/presets_v1.txt"
+	if FS.ok and readText(marker) == nil then
+		for _, name in ipairs(PRESET_ORDER) do
+			local okJson, json = pcall(function() return HttpService:JSONEncode(PRESETS[name]) end)
+			if okJson and writeText(cfgPath(name), json) then
+				knownConfigs[name] = true
+			end
+		end
+		writeText(marker, "1")
+	end
+end
+
+local cfgNameInput = ""
+local selectedConfig = nil
+local cfgDropdown
+local autoLabel
+
+local function updateAutoLabel()
+	if autoLabel then
+		pcall(function() autoLabel:Set(T("AutoLoad") .. ": " .. (autoloadName or T("none"))) end)
+	end
+end
+
+local function refreshConfigs(select)
+	local list = listConfigs()
+	pcall(function() cfgDropdown:Refresh(list) end)
+	if select then
+		selectedConfig = select
+		pcall(function() cfgDropdown:Set({select}) end)
+	elseif selectedConfig and not table.find(list, selectedConfig) then
+		selectedConfig = nil
+	end
+end
+
+SetTab:CreateInput({
+	Name = T("Config Name"),
+	CurrentValue = "",
+	PlaceholderText = T("Type a name..."),
+	RemoveTextAfterFocusLost = false,
+	Flag = "CfgNameInput",
+	Callback = function(text)
+		cfgNameInput = text
+	end,
+})
+
+SetTab:CreateButton({
+	Name = T("Save Config"),
+	Callback = function()
+		local name = sanitizeName(cfgNameInput)
+		if name == "" then name = selectedConfig or "" end
+		if name == "" then
+			notify(T("Type a config name first."), "x")
+			return
+		end
+		if not FS.ok then
+			notify(T("Could not save: your executor has no file support."), "x", 6)
+			return
+		end
+		if saveConfig(name) then
+			refreshConfigs(name)
+			notify(string.format(T('Config "%s" saved!'), name), "check")
+		else
+			notify(T("Could not save: your executor has no file support."), "x", 6)
+		end
+	end,
+})
+
+cfgDropdown = SetTab:CreateDropdown({
+	Name = T("Saved Configs"),
+	Options = listConfigs(),
+	CurrentOption = {},
+	MultipleOptions = false,
+	Flag = "SavedConfigs",
+	Callback = function(opt)
+		selectedConfig = opt and opt[1] or nil
+	end,
+})
+
+SetTab:CreateButton({
+	Name = T("Load Config"),
+	Callback = function()
+		if not selectedConfig then
+			notify(T("Select a config first."), "x")
+			return
+		end
+		if loadConfig(selectedConfig) then
+			notify(string.format(T('Your config "%s" was loaded successfully!'), selectedConfig), "check")
+		else
+			notify(string.format(T('Could not load config "%s".'), selectedConfig), "x")
+		end
+	end,
+})
+
+SetTab:CreateButton({
+	Name = T("Delete Config"),
+	Callback = function()
+		if not selectedConfig then
+			notify(T("Select a config first."), "x")
+			return
+		end
+		local name = selectedConfig
+		deleteConfig(name)
+		if autoloadName == name then
+			setAutoload(nil)
+			updateAutoLabel()
+		end
+		selectedConfig = nil
+		refreshConfigs()
+		notify(string.format(T('Config "%s" deleted.'), name), "trash-2")
+	end,
+})
+
+SetTab:CreateButton({
+	Name = T("Set as AutoLoad"),
+	Callback = function()
+		if not selectedConfig then
+			notify(T("Select a config first."), "x")
+			return
+		end
+		if not FS.ok then
+			notify(T("Could not save: your executor has no file support."), "x", 6)
+			return
+		end
+		setAutoload(selectedConfig)
+		updateAutoLabel()
+		notify(string.format(T('"%s" will load automatically next time.'), selectedConfig), "check")
+	end,
+})
+
+SetTab:CreateButton({
+	Name = T("Clear AutoLoad"),
+	Callback = function()
+		setAutoload(nil)
+		updateAutoLabel()
+		notify(T("AutoLoad cleared."), "check")
+	end,
+})
+
+autoLabel = SetTab:CreateLabel(T("AutoLoad") .. ": " .. (autoloadName or T("none")))
+
+-- script
+SetTab:CreateSection(T("Script"))
+
+local function resetAll()
+	for flag, el in pairs(Elements) do
+		pcall(function() el:Set(copyVal(Defaults[flag])) end)
+	end
+	notify(T("All settings were reset to default."), "check")
+end
+
+local function checkUpdate(manual)
+	if UPDATE_URL == "" then
+		if manual then notify(T("Update check is not set up. Put a link in UPDATE_URL at the top of the script."), "info", 7) end
+		return
+	end
+	local ok, res = pcall(function() return game:HttpGet(UPDATE_URL) end)
+	if not ok or type(res) ~= "string" then
+		if manual then notify(T("Could not check for updates."), "x") end
+		return
+	end
+	local latest = trim(res)
+	if latest ~= "" and latest ~= VERSION then
+		notify(string.format(T("Update available: v%s (you have v%s)."), latest, VERSION), "download", 8)
+	elseif manual then
+		notify(T("You are on the latest version."), "check")
+	end
+end
+
+SetTab:CreateButton({
+	Name = T("Reset All Settings"),
+	Callback = resetAll,
+})
+
+SetTab:CreateButton({
+	Name = T("Check for Updates"),
+	Callback = function() task.spawn(checkUpdate, true) end,
+})
+
+local function rejoin()
+	notify(T("Rejoining..."), "refresh-cw", 4)
+	task.spawn(function()
+		pcall(function()
+			local isPrivate = game.PrivateServerId ~= ""
+			if #Players:GetPlayers() <= 1 and not isPrivate then
+				TeleportService:Teleport(game.PlaceId, player)
+			else
+				TeleportService:TeleportToPlaceInstance(game.PlaceId, game.JobId, player)
+			end
+		end)
+	end)
+end
+
+local function serverHop()
+	if game.PrivateServerId ~= "" then
+		notify(T("Server Hop doesn't work in private servers."), "x", 6)
+		return
+	end
+	notify(T("Hopping to another server..."), "shuffle", 4)
+	task.spawn(function()
+		local ok, body = pcall(function()
+			return game:HttpGet(("https://games.roblox.com/v1/games/%d/servers/Public?sortOrder=Asc&limit=100"):format(game.PlaceId))
+		end)
+		if not ok then
+			notify(T("Could not get the server list."), "x", 6)
+			return
+		end
+		local ok2, data = pcall(function() return HttpService:JSONDecode(body) end)
+		if not ok2 or type(data) ~= "table" or type(data.data) ~= "table" then
+			notify(T("Could not get the server list."), "x", 6)
+			return
+		end
+		local candidates = {}
+		for _, s in ipairs(data.data) do
+			if s.id ~= game.JobId and (s.playing or 0) < (s.maxPlayers or 0) then
+				table.insert(candidates, s)
+			end
+		end
+		if #candidates == 0 then
+			notify(T("No other server found."), "x", 6)
+			return
+		end
+		local pick = candidates[math.random(1, #candidates)]
+		pcall(function()
+			TeleportService:TeleportToPlaceInstance(game.PlaceId, pick.id, player)
+		end)
+	end)
+end
+
+SetTab:CreateButton({
+	Name = T("Server Hop"),
+	Callback = serverHop,
+})
+
+SetTab:CreateButton({
+	Name = T("Rejoin"),
+	Callback = rejoin,
+})
+
+SetTab:CreateLabel(T("Version") .. ": v" .. VERSION)
+
+-- o botão Unload é criado depois que a função unload existir (mais abaixo)
+
+-- ===== ÍCONE FLUTUANTE =====
+task.spawn(function()
+	for _ = 1, 60 do
+		if unloaded then return end
+		for _, d in ipairs(CoreGui:GetDescendants()) do
+			if d:IsA("TextLabel") and d.Text:find("Show Rayfield") then
+				d.Visible = false
+				if d.Parent and d.Parent:IsA("GuiObject") then
+					d.Parent.Visible = false
+				end
+			end
+		end
+		task.wait(0.25)
+	end
+end)
+
+local toggleGui = Instance.new("ScreenGui")
+toggleGui.Name = "ClaudeHubToggle"
+toggleGui.ResetOnSpawn = false
+toggleGui.IgnoreGuiInset = true
+toggleGui.DisplayOrder = 999
+toggleGui.Parent = player:WaitForChild("PlayerGui")
+
+local iconBtn = Instance.new("ImageButton")
+iconBtn.Size = UDim2.new(0, 48, 0, 48)
+iconBtn.Position = UDim2.new(0, 14, 0, math.floor(camera.ViewportSize.Y * 0.4))
+iconBtn.BackgroundColor3 = Color3.fromRGB(25, 25, 32)
+iconBtn.AutoButtonColor = false
+iconBtn.Image = LOGO
+iconBtn.ScaleType = Enum.ScaleType.Fit
+iconBtn.Parent = toggleGui
+Instance.new("UICorner", iconBtn).CornerRadius = UDim.new(1, 0)
+
+local iconStroke = Instance.new("UIStroke", iconBtn)
+iconStroke.Color = PINK
+iconStroke.Thickness = 2
+
+-- transparência quando ninguém está mexendo
+local ICON_IDLE = 0.6
+local iconActive = true
+local lastTouch = tick()
+
+setIconActive = function(active)
+	if iconActive == active then return end
+	iconActive = active
+	local t = active and 0 or ICON_IDLE
+	local info = TweenInfo.new(0.35)
+	TweenService:Create(iconBtn, info, {BackgroundTransparency = t, ImageTransparency = t}):Play()
+	TweenService:Create(iconStroke, info, {Transparency = t}):Play()
+end
+
+local function poke()
+	lastTouch = tick()
+	setIconActive(true)
+end
+
+local hubVisible = true
+local function toggleHub()
+	hubVisible = not hubVisible
+	Rayfield:SetVisibility(hubVisible)
+	playWelcomeOnce(1)
+end
+
+local dragging, moved = false, false
+local dragStart, startPos
+
+task.spawn(function()
+	while not unloaded do
+		task.wait(0.3)
+		if Settings.IconFade and not dragging and tick() - lastTouch > 3 then
+			setIconActive(false)
+		end
+	end
+end)
+
+track(iconBtn.MouseEnter:Connect(poke))
+
+track(iconBtn.InputBegan:Connect(function(i)
+	if i.UserInputType == Enum.UserInputType.MouseButton1 or i.UserInputType == Enum.UserInputType.Touch then
+		dragging, moved = true, false
+		dragStart, startPos = i.Position, iconBtn.Position
+		poke()
+	end
+end))
+
+track(UIS.InputChanged:Connect(function(i)
+	if not dragging then return end
+	if i.UserInputType == Enum.UserInputType.MouseMovement or i.UserInputType == Enum.UserInputType.Touch then
+		local d = i.Position - dragStart
+		if d.Magnitude > 6 then moved = true end
+		if moved then
+			poke()
+			local vp = workspace.CurrentCamera.ViewportSize
+			local x = math.clamp(startPos.X.Offset + d.X, 0, vp.X - 48)
+			local y = math.clamp(startPos.Y.Offset + d.Y, 0, vp.Y - 48)
+			iconBtn.Position = UDim2.new(0, x, 0, y)
+		end
+	end
+end))
+
+track(UIS.InputEnded:Connect(function(i)
+	if not dragging then return end
+	if i.UserInputType == Enum.UserInputType.MouseButton1 or i.UserInputType == Enum.UserInputType.Touch then
+		dragging = false
+		lastTouch = tick()
+		if not moved then
+			toggleHub()
+			iconBtn.Size = UDim2.new(0, 40, 0, 40)
+			TweenService:Create(iconBtn, TweenInfo.new(0.2, Enum.EasingStyle.Back), {Size = UDim2.new(0, 48, 0, 48)}):Play()
+		end
+	end
+end))
+
+-- ===== UNLOAD =====
+local function unload()
+	if unloaded then return end
+	unloaded = true
+
+	for _, name in ipairs({"ClaudeHubAim", "ClaudeHubESP", "ClaudeHubHP", "ClaudeHubMove"}) do
+		pcall(function() RunService:UnbindFromRenderStep(name) end)
+	end
+	for _, c in ipairs(conns) do
+		pcall(function() c:Disconnect() end)
+	end
+	table.clear(conns)
+
+	for p in pairs(espObjects) do removeESP(p) end
+	for p in pairs(hpObjects) do removeHP(p) end
+
+	Settings.Aimlock = false
+	Settings.Bhop = false
+	Settings.Fly = false
+	Settings.Noclip = false
+	Settings.SpeedOn = false
+	pcall(moveCleanup)
+
+	for _, g in ipairs({gui, crossGui, toggleGui, loadGuiRef}) do
+		pcall(function() g:Destroy() end)
+	end
+	pcall(function() Rayfield:Destroy() end)
+
+	if env.ClaudeHubUnload == unload then
+		env.ClaudeHubUnload = nil
+	end
+end
+env.ClaudeHubUnload = unload
+
+SetTab:CreateButton({
+	Name = T("Unload Hub"),
+	Callback = unload,
+})
+
+-- ===== PRONTO =====
+uiReady = true
+
+task.spawn(function()
+	while not loadingDone and not unloaded do
+		task.wait(0.2)
+	end
+	if unloaded then return end
+
+	lastTouch = tick()
+
+	pcall(function()
+		Rayfield:Notify({
+			Title = T("Welcome, ") .. player.DisplayName .. "!",
+			Content = T("Claude Hub loaded successfully. Enjoy!"),
+			Duration = 8,
+			Image = "hand",
+		})
+	end)
+
+	if not hasDrawing then
+		pcall(function()
+			Rayfield:Notify({
+				Title = T("Heads up"),
+				Content = T("Your executor has no Drawing API. Box, Line, Tracers and Arrows won't show, but Highlights, Chams and HP still work."),
+				Duration = 8,
+			})
+		end)
+	end
+
+	-- AutoLoad: carrega a configuração escolhida
+	local name = getAutoload()
+	if name then
+		task.wait(1)
+		if loadConfig(name) then
+			refreshConfigs(name)
+			notify(string.format(T('Your config "%s" was loaded successfully!'), name), "check", 6)
+		else
+			notify(string.format(T('AutoLoad config "%s" was not found.'), name), "x", 6)
+		end
+	end
+
+	-- verifica atualização
+	checkUpdate(false)
+end)
